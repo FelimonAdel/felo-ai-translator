@@ -92,7 +92,7 @@ const neg={it:/\b(non|senza|nessun[ao]?|mai|né)\b/i,eg:/(?:^|\s)(مش|ما\S*ش
 // Compare named weekdays and relative dates in the primary pair.
 const timeWords=[
  ['السبت|سبت','sabato'],['الاحد','domenica'],['الاثنين|الاتنين','lunedi'],['الثلاثاء|التلات|الثلاث','martedi'],['الاربعاء|الاربع','mercoledi'],['الخميس|خميس','giovedi'],['الجمعة|الجمعه','venerdi'],
- ['بكره|بكرة|غدا','domani'],['النهاردة|النهارده|اليوم','oggi'],['امبارح|امس','ieri']]
+ ['بكره|بكرة|لبكرة|لبكره|غدا|لغد|لغدا','domani'],['النهاردة|النهارده|اليوم|نهاردة|نهارده','oggi'],['امبارح|امس','ieri']]
 function dates(text,code){
  const it=code==='it'
  const v=norm(text).normalize('NFD').replace(/[\u0300-\u036f]/gu,'').replace(/بعد (بكره|بكرة|غد)/g,'dopodomani')
@@ -103,13 +103,13 @@ function dates(text,code){
 export function review(source,out,from,to,terms=[]){
  const warnings=[]
  if(!out?.trim()||!/\p{L}|\p{N}/u.test(out))throw Error('empty')
- const compare=from==='eg'?source.replace(/[a-z0-9]+/gi,w=>Object.hasOwn(franco,w.toLowerCase())?franco[w.toLowerCase()]:w):source
+ const compare=from==='eg'&&(count(norm(source).split(' '),franco)>=2||norm(source).split(' ').some(w=>Object.hasOwn(franco,w)&&/\d/.test(w)))?source.replace(/[a-z0-9]+/gi,w=>Object.hasOwn(franco,w.toLowerCase())?franco[w.toLowerCase()]:w):source
  if([from,to].every(k=>['eg','ar','it'].includes(k))&&dates(compare,from)!==dates(out,to))warnings.push('dates')
  if(quantities(compare)!==quantities(out))warnings.push('numbers')
  if(codes(source).some(x=>!out.includes(x)))warnings.push('names')
  if(neg[from]&&neg[to]&&neg[from].test(compare)!==neg[to].test(out))warnings.push('negation')
  if(terms.some(t=>!norm(out).includes(norm(t.b))))warnings.push('terms')
- if([/€|يورو|\beur[o]?\b/i,/\$|دولار|\b(?:dollar[oi]?|usd)\b/i,/\bmg\b|مجم|ملغ/i,/\bml\b|(?:^|\s)مل(?:\s|[.،]|$)/i].some(r=>r.test(source)!==r.test(out)))warnings.push('units')
+ if([/€|يورو|\beur[o]?\b/i,/\$|دولار|\b(?:dollar[oi]?|usd)\b/i,/\bmg\b|(?:^|[\s\d٠-٩])(?:مجم|ملغ)(?=\s|[.،]|$)/i,/\bml\b|(?:^|\s)مل(?:\s|[.،]|$)/i].some(r=>r.test(source)!==r.test(out)))warnings.push('units')
  if(source.length>35&&(out.length<source.length/6||out.length>source.length*5)||/[\p{L}]{1,}/u.test(source)&&norm(out)===norm(source))warnings.push('meaning')
  if(!scripts[languages[to].nllb.split('_')[1]].test(out))warnings.push('script')
  for(const r of Object.values(scripts))r.lastIndex=0
@@ -139,4 +139,16 @@ export const capRows=rows=>rows.slice(-200)
 export function makePayload(data){
  const {text,from,to,mode,tone,history=[],terms=[]}=data
  return {text,from:languages[from].english,to:languages[to].english,mode,tone,context:memory(history),terms:terms.filter(t=>t.from===from&&t.to===to&&norm(text).includes(norm(t.a))).slice(0,24).map(t=>[t.a,t.b])}
+}
+// Restore written ml only next to the identical numeric token and only for
+// attested ASR/MT spelling errors. Do not convert quantities or infer units.
+export function preserveUnits(source,text,from,to){
+ if(!['eg','ar','it'].includes(from)||!['eg','ar','it'].includes(to))return text
+ const units=new Set([...source.matchAll(/(?:^|\s)(\d+(?:[.,]\d+)?)\s*(?:ml|مل)(?=\s|[.،,]|$)/gi)].map(x=>x[1]))
+ if(!units.size)return text
+ return text.replace(/(^|\s)(\d+(?:[.,]\d+)?)\s+(mil|ميل|ملي)(?=\s|[.،,]|$)/gi,(all,space,n,u)=>{
+   if(!units.has(n))return all
+   if(to==='it'&&u.toLowerCase()==='mil')return space+n+' ml'
+   return to!=='it'&&/^م/u.test(u)?space+n+' مل':all
+ })
 }

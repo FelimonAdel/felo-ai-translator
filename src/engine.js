@@ -1,4 +1,4 @@
-import {languages,prepare,review,chunks,sensitive,makePayload} from './core.js'
+import {languages,prepare,review,chunks,sensitive,makePayload,preserveUnits} from './core.js'
 let worker,seq=0,controller
 const pending=new Map()
 const endpoint=import.meta.env?.VITE_FELO_ENDPOINT||''
@@ -71,6 +71,11 @@ export async function translate(args,engine=run){
         if(review(part,retry,from,to,prep.matches).length<review(part,out,from,to,prep.matches).length)out=retry
       }
     }
+   }
+   if(kind==='mt'){
+    const restored=preserveUnits(part,out,from,to)
+    if(restored!==out)warnings.add('units')
+    out=restored
    }
    for(const flag of review(part,out,from,to,prep.matches))warnings.add(flag)
    if(sensitive(mode)||/دواء|جرع|حبوب|عقد|طبيب|محام|polizia|medicin|farmac|dose|contratto|avvocat|\bmg\b/i.test(part))warnings.add('expert')

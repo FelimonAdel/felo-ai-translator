@@ -5,7 +5,7 @@ import sharp from 'sharp'
 await build()
 await mkdir('dist/runtime',{recursive:true})
 for(const filename of ['ort-wasm-simd-threaded.wasm','ort-wasm-simd-threaded.mjs','pdf.worker.min.mjs','worker.min.js','tesseract-core-lstm.wasm.js']){
- const lib=filename.startsWith('ort-')?'onnxruntime-web/dist':filename.startsWith('pdf')?'pdfjs-dist/build':filename==='worker.min.js'?'tesseract.js/dist':'tesseract.js-core'
+ const lib=filename.startsWith('ort-')?'onnxruntime-web/dist':filename.startsWith('pdf')?'pdfjs-dist/legacy/build':filename==='worker.min.js'?'tesseract.js/dist':'tesseract.js-core'
  await copyFile('node_modules/'+lib+'/'+filename,'dist/runtime/'+filename)
 }
 for(const size of [192,512])await sharp('public/mark.svg').resize(size).png().toFile('dist/icon-'+size+'.png')

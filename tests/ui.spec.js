@@ -61,6 +61,7 @@ test('unavailable model never creates a translation',async({page:p})=>{
  await expect(p.locator('#draft')).toHaveValue('Vorrei cambiare giorno')
 })
 test('extracts selectable PDF text before translation',async({page:p,context})=>{
+ p.on('console',m=>{if(m.type()==='error'||m.type()==='warning')console.log(m.text().slice(0,200))})
  const blank=await context.newPage()
  await blank.setContent('<p>Milano fattura 42</p>')
  const buffer=await blank.pdf()

@@ -108,8 +108,8 @@
 {"id":108,"auto":"it","calls":["replay"],"text":"عايز اروح للمحطة.","flags":[],"kind":"mt","exact":false}
 {"id":109,"auto":"eg","calls":["replay"],"text":"Potresti ripetere l'altro?","flags":[],"kind":"mt","exact":false}
 {"id":110,"auto":"it","calls":["replay"],"text":"ممكن تكرر الجزء الأخير؟","flags":[],"kind":"mt","exact":false}
-{"id":111,"auto":"eg","calls":["new","replay"],"text":"Voglio cambiare il retro alla bicicletta","flags":[],"kind":"mt","exact":false}
-{"id":112,"auto":"it","calls":[],"text":"عايز أغيّر الميعاد لبكرة","flags":["dates"],"kind":"idiom","exact":false}
+{"id":111,"auto":"eg","calls":["new"],"text":"Voglio rinviare l'appuntamento a domani","flags":[],"kind":"mt","exact":false}
+{"id":112,"auto":"it","calls":[],"text":"عايز أغيّر الميعاد لبكرة","flags":[],"kind":"idiom","exact":false}
 {"id":113,"auto":"eg","calls":["replay"],"text":"Dov'è la stazione, per favore?","flags":[],"kind":"mt","exact":true}
 {"id":114,"auto":"it","calls":["replay"],"text":"فين المحطة، لو سمحت؟","flags":[],"kind":"mt","exact":false}
 {"id":115,"auto":"eg","calls":["replay"],"text":"Potrebbe essere il periodo","flags":[],"kind":"mt","exact":false}
@@ -126,7 +126,7 @@
 {"id":126,"auto":"it","calls":["replay"],"text":"مش فهمت.","flags":[],"kind":"mt","exact":false}
 {"id":127,"auto":"eg","calls":[],"text":"Come stai, amico mio?","flags":[],"kind":"idiom","exact":false}
 {"id":128,"auto":"it","calls":["replay"],"text":"كيف حالك يا صاح؟","flags":[],"kind":"mt","exact":false}
-{"id":129,"auto":"eg","calls":["new","replay"],"text":"Ho un incontro oggi.","flags":["dates"],"kind":"mt","exact":false}
+{"id":129,"auto":"eg","calls":["new"],"text":"Ho un incontro oggi.","flags":[],"kind":"mt","exact":false}
 {"id":130,"auto":"it","calls":["replay"],"text":"عندي اجتماع اليوم.","flags":[],"kind":"mt","exact":false}
 {"id":131,"auto":"eg","calls":["new"],"text":"Potrebbe spiegare i documenti necessari?","flags":[],"kind":"mt","exact":false}
 {"id":132,"auto":"it","calls":["replay"],"text":"ممكن تدلني على الوثائق اللي لازمة؟","flags":[],"kind":"mt","exact":false}
@@ -182,8 +182,8 @@
 {"id":182,"auto":"it","calls":["replay"],"text":"عايز احصاء نقل بارد.","flags":[],"kind":"mt","exact":false}
 {"id":183,"auto":"eg","calls":["replay"],"text":"Il prezzo è EXW dalla fabbrica.","flags":[],"kind":"mt","exact":false}
 {"id":184,"auto":"it","calls":["replay"],"text":"السعر هو EXW من المصنع.","flags":[],"kind":"mt","exact":false}
-{"id":185,"auto":"eg","calls":["replay"],"text":"Il carico è di 24 tonnellate di fragole congelate.","flags":["units"],"kind":"mt","exact":false}
-{"id":186,"auto":"it","calls":["replay"],"text":"الشحنة هي 24 طن من الفراولة المجمدة.","flags":["units"],"kind":"mt","exact":false}
+{"id":185,"auto":"eg","calls":["replay"],"text":"Il carico è di 24 tonnellate di fragole congelate.","flags":[],"kind":"mt","exact":false}
+{"id":186,"auto":"it","calls":["replay"],"text":"الشحنة هي 24 طن من الفراولة المجمدة.","flags":[],"kind":"mt","exact":false}
 {"id":187,"auto":"eg","calls":["replay"],"text":"Posso mandarti il certificato di origine?","flags":[],"kind":"mt","exact":false}
 {"id":188,"auto":"it","calls":["replay"],"text":"ممكن ترسل شهادة المأصل؟","flags":[],"kind":"mt","exact":false}
 {"id":189,"auto":"eg","calls":["replay"],"text":"Vorrei una copia della polizza di spedizione.","flags":[],"kind":"mt","exact":false}
@@ -419,14 +419,14 @@
 {"id":419,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 27 euro.","flags":["expert"],"kind":"mt","exact":true}
 {"id":420,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 27 يورو بعد.","flags":["expert"],"kind":"mt","exact":false}
 {"id":421,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 27 ml.","flags":["expert"],"kind":"mt","exact":false}
-{"id":422,"auto":"it","calls":["replay"],"text":"على العلبة كتب 27 ميل.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":422,"auto":"it","calls":["replay"],"text":"على العلبة كتب 27 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":423,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-27 non FE-28.","flags":[],"kind":"mt","exact":false}
 {"id":424,"auto":"it","calls":["replay"],"text":"الرمز هو FE-27, مش FE-28.","flags":[],"kind":"mt","exact":false}
 {"id":425,"auto":"eg","calls":["replay"],"text":"Il sconto è di 34 euro.","flags":[],"kind":"mt","exact":false}
 {"id":426,"auto":"it","calls":["replay"],"text":"الخصم 34 يورو.","flags":[],"kind":"mt","exact":true}
 {"id":427,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 34 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":428,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 34 يورو بعد.","flags":["expert"],"kind":"mt","exact":false}
-{"id":429,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 34 mil.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":429,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 34 ml.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":430,"auto":"it","calls":["replay"],"text":"على العلبة كتب 34 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":431,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta è FE-34 non FE-35.","flags":[],"kind":"mt","exact":false}
 {"id":432,"auto":"it","calls":["replay"],"text":"الرمز هو FE-34، مش FE-35.","flags":[],"kind":"mt","exact":false}
@@ -435,7 +435,7 @@
 {"id":435,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 48 euro.","flags":["expert"],"kind":"mt","exact":true}
 {"id":436,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 48 يورو بعد.","flags":["expert"],"kind":"mt","exact":false}
 {"id":437,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 48 ml.","flags":["expert"],"kind":"mt","exact":false}
-{"id":438,"auto":"it","calls":["replay"],"text":"على العلبة كتب 48 ملي.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":438,"auto":"it","calls":["replay"],"text":"على العلبة كتب 48 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":439,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-48 non FE-49.","flags":[],"kind":"mt","exact":false}
 {"id":440,"auto":"it","calls":["replay"],"text":"الرمز ده FE-48 مش FE-49.","flags":[],"kind":"mt","exact":false}
 {"id":441,"auto":"eg","calls":["replay"],"text":"Il sconto è di 51 euro.","flags":[],"kind":"mt","exact":false}
@@ -443,7 +443,7 @@
 {"id":443,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 51 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":444,"auto":"it","calls":["replay"],"text":"انا ما حصلتش على تحويل 51 يورو.","flags":["expert"],"kind":"mt","exact":false}
 {"id":445,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 51 ml.","flags":["expert"],"kind":"mt","exact":false}
-{"id":446,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 51 ميل.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":446,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 51 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":447,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-51 non FE-52.","flags":[],"kind":"mt","exact":false}
 {"id":448,"auto":"it","calls":["replay"],"text":"الرمز ده FE-51، مش FE-52.","flags":[],"kind":"mt","exact":false}
 {"id":449,"auto":"eg","calls":["replay"],"text":"Il sconto è di 60 euro.","flags":[],"kind":"mt","exact":false}
@@ -451,23 +451,23 @@
 {"id":451,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 60 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":452,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل ال60 يورو بعد.","flags":["expert"],"kind":"mt","exact":false}
 {"id":453,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 60 ml.","flags":["expert"],"kind":"mt","exact":false}
-{"id":454,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 60 ميل.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":454,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 60 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":455,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta è FE-60 non FE-61.","flags":[],"kind":"mt","exact":false}
 {"id":456,"auto":"it","calls":["replay"],"text":"الرمز ده FE-60, مش FE-61.","flags":[],"kind":"mt","exact":false}
 {"id":457,"auto":"eg","calls":["replay"],"text":"Il sconto è di 78 euro.","flags":[],"kind":"mt","exact":false}
 {"id":458,"auto":"it","calls":["replay"],"text":"الخصم 78 يورو.","flags":[],"kind":"mt","exact":true}
 {"id":459,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 78 euro.","flags":["expert"],"kind":"mt","exact":true}
 {"id":460,"auto":"it","calls":["replay"],"text":"ما حصلتش على تحويل 78 يورو.","flags":["expert"],"kind":"mt","exact":false}
-{"id":461,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 78 mil.","flags":["units","expert"],"kind":"mt","exact":false}
-{"id":462,"auto":"it","calls":["replay"],"text":"على العلبة كتب 78 ميل.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":461,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 78 ml.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":462,"auto":"it","calls":["replay"],"text":"على العلبة كتب 78 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":463,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-78 non FE-79.","flags":[],"kind":"mt","exact":false}
 {"id":464,"auto":"it","calls":["replay"],"text":"الرمز ده FE-78، مش FE-79.","flags":[],"kind":"mt","exact":false}
 {"id":465,"auto":"eg","calls":["replay"],"text":"Il sconto è di 83 euro.","flags":[],"kind":"mt","exact":false}
 {"id":466,"auto":"it","calls":["replay"],"text":"الخصم بتبلغ 83 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":467,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 83 euro.","flags":["expert"],"kind":"mt","exact":true}
 {"id":468,"auto":"it","calls":["replay"],"text":"ما حصلتش على تحويل 83 يورو.","flags":["expert"],"kind":"mt","exact":false}
-{"id":469,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 83 mil.","flags":["units","expert"],"kind":"mt","exact":false}
-{"id":470,"auto":"it","calls":["replay"],"text":"على العلبة كتب 83 ميل.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":469,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 83 ml.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":470,"auto":"it","calls":["replay"],"text":"على العلبة كتب 83 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":471,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-83 non FE-84.","flags":[],"kind":"mt","exact":false}
 {"id":472,"auto":"it","calls":["replay"],"text":"الرمز هو FE-83، مش FE-84.","flags":[],"kind":"mt","exact":false}
 {"id":473,"auto":"eg","calls":["replay"],"text":"Il sconto è di 99 euro.","flags":[],"kind":"mt","exact":false}
@@ -482,8 +482,8 @@
 {"id":482,"auto":"it","calls":["replay"],"text":"خصم 102 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":483,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 102 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":484,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 102 يورو.","flags":["expert"],"kind":"mt","exact":false}
-{"id":485,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 102 mil.","flags":["units","expert"],"kind":"mt","exact":false}
-{"id":486,"auto":"it","calls":["replay"],"text":"على العلبة كتب عليها 102 ملي.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":485,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 102 ml.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":486,"auto":"it","calls":["replay"],"text":"على العلبة كتب عليها 102 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":487,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-102 non è FE-103.","flags":[],"kind":"mt","exact":false}
 {"id":488,"auto":"it","calls":["replay"],"text":"الرمز هو FE-102 مش FE-103.","flags":[],"kind":"mt","exact":false}
 {"id":489,"auto":"eg","calls":["replay"],"text":"Il sconto è di 115 euro.","flags":[],"kind":"mt","exact":false}
@@ -491,7 +491,7 @@
 {"id":491,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto un bonifico di 115 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":492,"auto":"it","calls":["replay"],"text":"ما حصلتش على تحويل 115 يورو.","flags":["expert"],"kind":"mt","exact":false}
 {"id":493,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 115 ml.","flags":["expert"],"kind":"mt","exact":false}
-{"id":494,"auto":"it","calls":["replay"],"text":"على العلبة كتب 115 ميل.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":494,"auto":"it","calls":["replay"],"text":"على العلبة كتب 115 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":495,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-115 non è FE-116.","flags":[],"kind":"mt","exact":false}
 {"id":496,"auto":"it","calls":["replay"],"text":"الرمز ده FE-115, مش FE-116.","flags":[],"kind":"mt","exact":false}
 {"id":497,"auto":"eg","calls":["replay"],"text":"Il sconto è di 230 euro.","flags":[],"kind":"mt","exact":false}
@@ -506,7 +506,7 @@
 {"id":506,"auto":"it","calls":["replay"],"text":"الخصم هو 375 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":507,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 375 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":508,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 375 يورو بعد.","flags":["expert"],"kind":"mt","exact":false}
-{"id":509,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 375 mil.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":509,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 375 ml.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":510,"auto":"it","calls":["replay"],"text":"على العلبة كتب 375 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":511,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-375 non è FE-376.","flags":[],"kind":"mt","exact":false}
 {"id":512,"auto":"it","calls":["replay"],"text":"الرمز ده FE-375, مش FE-376.","flags":[],"kind":"mt","exact":false}
@@ -514,7 +514,7 @@
 {"id":514,"auto":"it","calls":["replay"],"text":"خصم 490 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":515,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 490 euro.","flags":["expert"],"kind":"mt","exact":true}
 {"id":516,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 490 يورو.","flags":["expert"],"kind":"mt","exact":false}
-{"id":517,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 490 mil.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":517,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 490 ml.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":518,"auto":"it","calls":["replay"],"text":"على العلبة كتب 490 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":519,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-490 non FE-491.","flags":[],"kind":"mt","exact":false}
 {"id":520,"auto":"it","calls":["replay"],"text":"الرمز ده FE-490، مش FE-491.","flags":[],"kind":"mt","exact":false}
@@ -522,8 +522,8 @@
 {"id":522,"auto":"it","calls":["replay"],"text":"تخفيض 525 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":523,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 525 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":524,"auto":"it","calls":["replay"],"text":"انا ما حصلتش على ترانسفورت 525 يورو.","flags":["expert"],"kind":"mt","exact":false}
-{"id":525,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 525 mil.","flags":["units","expert"],"kind":"mt","exact":false}
-{"id":526,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 525 ملي.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":525,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 525 ml.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":526,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 525 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":527,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-525 non FE-526.","flags":[],"kind":"mt","exact":false}
 {"id":528,"auto":"it","calls":["replay"],"text":"الرمز ده FE-525, مش FE-526.","flags":[],"kind":"mt","exact":false}
 {"id":529,"auto":"eg","calls":["replay"],"text":"Il sconto è di 650 euro.","flags":[],"kind":"mt","exact":false}
@@ -531,7 +531,7 @@
 {"id":531,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 650 euro.","flags":["expert"],"kind":"mt","exact":true}
 {"id":532,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 650 يورو.","flags":["expert"],"kind":"mt","exact":false}
 {"id":533,"auto":"eg","calls":["replay"],"text":"Sul cartone c'è scritto 650 ml.","flags":["expert"],"kind":"mt","exact":false}
-{"id":534,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 650 ملي.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":534,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 650 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":535,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-650 non FE-651.","flags":[],"kind":"mt","exact":false}
 {"id":536,"auto":"it","calls":["replay"],"text":"الرمز ده FE-650, مش FE-651.","flags":[],"kind":"mt","exact":false}
 {"id":537,"auto":"eg","calls":["replay"],"text":"Il sconto è di 800 euro.","flags":[],"kind":"mt","exact":false}
@@ -539,14 +539,14 @@
 {"id":539,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 800 euro.","flags":["expert"],"kind":"mt","exact":true}
 {"id":540,"auto":"it","calls":["replay"],"text":"انا ما حصلتش على ترسيف 800 يورو.","flags":["expert"],"kind":"mt","exact":false}
 {"id":541,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 800 ml.","flags":["expert"],"kind":"mt","exact":false}
-{"id":542,"auto":"it","calls":["replay"],"text":"على العلبة كتب 800 ميل.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":542,"auto":"it","calls":["replay"],"text":"على العلبة كتب 800 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":543,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-800 non FE-801.","flags":[],"kind":"mt","exact":false}
 {"id":544,"auto":"it","calls":["replay"],"text":"الرمز ده FE-800, مش FE-801.","flags":[],"kind":"mt","exact":false}
 {"id":545,"auto":"eg","calls":["replay"],"text":"Il sconto è di 910 euro.","flags":[],"kind":"mt","exact":false}
 {"id":546,"auto":"it","calls":["replay"],"text":"خصم 910 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":547,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 910 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":548,"auto":"it","calls":["replay"],"text":"ما حصلتش على ترسيف 910 يورو.","flags":["expert"],"kind":"mt","exact":false}
-{"id":549,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 910 mil.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":549,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 910 ml.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":550,"auto":"it","calls":["replay"],"text":"على العلبة كتب 910 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":551,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-910 non FE-911.","flags":[],"kind":"mt","exact":false}
 {"id":552,"auto":"it","calls":["replay"],"text":"الرمز ده FE-910, مش FE-911.","flags":[],"kind":"mt","exact":false}
@@ -554,7 +554,7 @@
 {"id":554,"auto":"it","calls":["replay"],"text":"تخفيض 1300 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":555,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 1300 euro.","flags":["expert"],"kind":"mt","exact":false}
 {"id":556,"auto":"it","calls":["replay"],"text":"انا ما حصلش على تحويل 1300 يورو.","flags":["expert"],"kind":"mt","exact":false}
-{"id":557,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 1300 mil.","flags":["units","expert"],"kind":"mt","exact":false}
-{"id":558,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 1300 ملي.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":557,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 1300 ml.","flags":["units","expert"],"kind":"mt","exact":false}
+{"id":558,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 1300 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":559,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-1300 non FE-1301.","flags":[],"kind":"mt","exact":false}
 {"id":560,"auto":"it","calls":["replay"],"text":"الرمز ده FE-1300، مش FE-1301.","flags":[],"kind":"mt","exact":false}

@@ -4,8 +4,13 @@ const url=x=>new URL('runtime/'+x,document.baseURI).href
 export async function readDocument(file,pair,signal,progress,decode){
  if(!file?.size||file.size>25*1024*1024)throw Error('size')
  const stop=()=>{if(signal.aborted)throw Error('cancelled')}
- let ocr,pdf
- const abort=()=>{ocr?.terminate();pdf?.destroy()}
+ let ocr,pdfTask
+ const abort=()=>{
+   const job=pdfTask,w=ocr
+   pdfTask=ocr=null
+   job?.destroy().catch(()=>{})
+   w?.terminate().catch(()=>{})
+ }
  signal.addEventListener('abort',abort)
  const recognize=async img=>{
    stop()
@@ -29,10 +34,11 @@ export async function readDocument(file,pair,signal,progress,decode){
     return await recognize(canvas)
   }
   if(file.type==='application/pdf'||/\.pdf$/i.test(file.name)){
-    const lib=await import('pdfjs-dist')
+    const lib=await import('pdfjs-dist/legacy/build/pdf.mjs')
     lib.GlobalWorkerOptions.workerSrc=url('pdf.worker.min.mjs')
     const data=new Uint8Array(await file.arrayBuffer());stop()
-    pdf=await lib.getDocument({data,isEvalSupported:false,useSystemFonts:true,enableXfa:false,useWasm:false,disableFontFace:true}).promise
+    pdfTask=lib.getDocument({data,isEvalSupported:false,useSystemFonts:true,enableXfa:false,useWasm:false,disableFontFace:true})
+    const pdf=await pdfTask.promise
     if(pdf.numPages>30)throw Error('size')
     const pages=[]
     for(let i=1;i<=pdf.numPages;i++){
@@ -71,5 +77,5 @@ export async function readDocument(file,pair,signal,progress,decode){
   }
   if(/\.txt$/i.test(file.name)||file.type==='text/plain')return await file.text()
   throw Error('file')
- }finally{signal.removeEventListener('abort',abort);if(!signal.aborted)abort()}
+ }finally{signal.removeEventListener('abort',abort);abort()}
 }

@@ -88,3 +88,10 @@ test('weekdays added in speech or moved between days are flagged before playback
  assert.ok(review('بكرة','Oggi','eg','it').includes('dates'))
  assert.ok(!review('يوم الاتنين','Lunedì','eg','it').includes('dates'))
 })
+test('restore ml only on exact quantity, keep review flag and ignore food terms',async()=>{
+ const row=await translate({...ar,text:'على العلبة 24 مل.',mode:'pharmacy'},async()=>'Sulla confezione 24 mil.')
+ assert.equal(row.text,'Sulla confezione 24 ml.');assert.ok(row.warnings.includes('units'))
+ const other=await translate({...ar,text:'على العلبة 24 مل.'},async()=>'Sulla confezione 25 mil.')
+ assert.ok(other.text.endsWith('25 mil.'));assert.ok(other.warnings.includes('numbers'))
+ assert.deepEqual(review('فراولة مجمدة','Fragole surgelate','eg','it'),[])
+})
