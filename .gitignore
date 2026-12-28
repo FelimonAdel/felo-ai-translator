@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.cache/
+models/
+local-models/
+*.onnx*
+*.wav
+*.webm
+playwright-report/
+test-results/
+.wrangler/
+.dev.vars
+*.log
+.DS_Store

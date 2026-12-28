@@ -1,0 +1,560 @@
+{"id":1,"tag":"idiom","from":"eg","to":"it","source":"أنا هظبطلك الدنيا","ref":"Ci penso io a sistemare tutto.","context":"","text":"Ti faccio il mondo","ms":2697}
+{"id":2,"tag":"idiom","from":"it","to":"eg","source":"Ci penso io a sistemare tutto.","ref":"أنا هظبطلك الدنيا","context":"","text":"أنا حأصل كل شئ.","ms":1408}
+{"id":3,"tag":"idiom","from":"eg","to":"it","source":"يا عم فكك","ref":"Dai, lascia perdere.","context":"","text":"Oh, mio zio!","ms":803}
+{"id":4,"tag":"idiom","from":"it","to":"eg","source":"Dai, lascia perdere.","ref":"يا عم فكك","context":"","text":"ادي، اتركها.","ms":1290}
+{"id":5,"tag":"idiom","from":"eg","to":"it","source":"ده بيشتغلني","ref":"Mi sta prendendo in giro.","context":"قال لي إن القطر بيطير وضحك","text":"Questo mi fa funzionare","ms":824}
+{"id":6,"tag":"idiom","from":"it","to":"eg","source":"Mi sta prendendo in giro.","ref":"ده بيشتغلني","context":"قال لي إن القطر بيطير وضحك","text":"ده بيضحك علي.","ms":809}
+{"id":7,"tag":"idiom","from":"eg","to":"it","source":"إنت على راسي","ref":"Ti rispetto tantissimo.","context":"","text":"Sei sulla mia testa","ms":708}
+{"id":8,"tag":"idiom","from":"it","to":"eg","source":"Ti rispetto tantissimo.","ref":"إنت على راسي","context":"","text":"أنا أحترمك كتير.","ms":1008}
+{"id":9,"tag":"idiom","from":"eg","to":"it","source":"ربنا يخليك","ref":"Grazie di cuore.","context":"وصلني لحد البيت وشكرته","text":"Ti prego di lasciarci","ms":890}
+{"id":10,"tag":"idiom","from":"it","to":"eg","source":"Grazie di cuore.","ref":"ربنا يخليك","context":"وصلني لحد البيت وشكرته","text":"شكراً جزيلاً.","ms":927}
+{"id":11,"tag":"idiom","from":"eg","to":"it","source":"أنا مش ناقص","ref":"Ci mancava solo questa!","context":"","text":"Non sono meno","ms":586}
+{"id":12,"tag":"idiom","from":"it","to":"eg","source":"Ci mancava solo questa!","ref":"أنا مش ناقص","context":"","text":"ده كده بس اللي بفتقنا!","ms":1424}
+{"id":13,"tag":"idiom","from":"eg","to":"it","source":"خلاص ماشي","ref":"Va bene, d'accordo.","context":"اتفقنا نتقابل بكرة","text":"Tutto bene","ms":494}
+{"id":14,"tag":"idiom","from":"it","to":"eg","source":"Va bene, d'accordo.","ref":"خلاص ماشي","context":"اتفقنا نتقابل بكرة","text":"تمام، تمام.","ms":1018}
+{"id":15,"tag":"idiom","from":"eg","to":"it","source":"على عيني وراسي","ref":"Con molto piacere.","context":"","text":"sugli occhi e sulla testa","ms":1009}
+{"id":16,"tag":"idiom","from":"it","to":"eg","source":"Con molto piacere.","ref":"على عيني وراسي","context":"","text":"مع مناشد جداً.","ms":1141}
+{"id":17,"tag":"idiom","from":"eg","to":"it","source":"دي جت في وقتها","ref":"Ci voleva proprio.","context":"","text":"Questo è il momento giusto","ms":925}
+{"id":18,"tag":"idiom","from":"it","to":"eg","source":"Ci voleva proprio.","ref":"دي جت في وقتها","context":"","text":"عايزنا كتير.","ms":948}
+{"id":19,"tag":"idiom","from":"eg","to":"it","source":"الحكاية مش مستاهلة","ref":"Non ne vale la pena.","context":"","text":"La storia non è comparabile","ms":974}
+{"id":20,"tag":"idiom","from":"it","to":"eg","source":"Non ne vale la pena.","ref":"الحكاية مش مستاهلة","context":"","text":"مش بيوف.","ms":1000}
+{"id":21,"tag":"idiom","from":"eg","to":"it","source":"واحدة واحدة عليا","ref":"Vai piano, per favore.","context":"","text":"Una su di me","ms":810}
+{"id":22,"tag":"idiom","from":"it","to":"eg","source":"Vai piano, per favore.","ref":"واحدة واحدة عليا","context":"","text":"اذهبي ببطء، لو سمحت.","ms":1590}
+{"id":23,"tag":"idiom","from":"eg","to":"it","source":"هو واخدها على أعصابه","ref":"È molto teso.","context":"","text":"Lui la prese con le sue nervi","ms":1139}
+{"id":24,"tag":"idiom","from":"it","to":"eg","source":"È molto teso.","ref":"هو واخدها على أعصابه","context":"","text":"ده مشوي جدا.","ms":1244}
+{"id":25,"tag":"idiom","from":"eg","to":"it","source":"عندك حق","ref":"Hai ragione.","context":"","text":"Hai ragione","ms":555}
+{"id":26,"tag":"idiom","from":"it","to":"eg","source":"Hai ragione.","ref":"عندك حق","context":"","text":"انت محقه.","ms":949}
+{"id":27,"tag":"idiom","from":"eg","to":"it","source":"حصل خير","ref":"Non fa niente.","context":"","text":"Ha avuto un buon risultato","ms":1075}
+{"id":28,"tag":"idiom","from":"it","to":"eg","source":"Non fa niente.","ref":"حصل خير","context":"","text":"ده ده ده بس.","ms":903}
+{"id":29,"tag":"idiom","from":"eg","to":"it","source":"متشيلش هم","ref":"Non ti preoccupare.","context":"","text":"Sono meschele","ms":746}
+{"id":30,"tag":"idiom","from":"it","to":"eg","source":"Non ti preoccupare.","ref":"متشيلش هم","context":"","text":"ما عليك.","ms":616}
+{"id":31,"tag":"italian","from":"eg","to":"it","source":"على مهلك","ref":"Fai con calma.","context":"","text":"Per favore","ms":508}
+{"id":32,"tag":"italian","from":"it","to":"eg","source":"Fai con calma.","ref":"على مهلك","context":"","text":"خلي نفسك.","ms":827}
+{"id":33,"tag":"italian","from":"eg","to":"it","source":"كفاية كده","ref":"Basta così.","context":"","text":"Basta così","ms":493}
+{"id":34,"tag":"italian","from":"it","to":"eg","source":"Basta così.","ref":"كفاية كده","context":"","text":"كفى كده.","ms":906}
+{"id":35,"tag":"italian","from":"eg","to":"it","source":"أنا مش فاهم حاجة","ref":"Non ci capisco niente.","context":"","text":"Non capisco niente","ms":751}
+{"id":36,"tag":"italian","from":"it","to":"eg","source":"Non ci capisco niente.","ref":"أنا مش فاهم حاجة","context":"","text":"أنا مش فهمش حاجة.","ms":1016}
+{"id":37,"tag":"italian","from":"eg","to":"it","source":"ولا يهمك","ref":"Figurati!","context":"","text":"Non ti interessa","ms":647}
+{"id":38,"tag":"italian","from":"it","to":"eg","source":"Figurati!","ref":"ولا يهمك","context":"","text":"اتصور!","ms":912}
+{"id":39,"tag":"italian","from":"eg","to":"it","source":"أنا معاك","ref":"Ci sto.","context":"","text":"Sono con te","ms":665}
+{"id":40,"tag":"italian","from":"it","to":"eg","source":"Ci sto.","ref":"أنا معاك","context":"","text":"أنا في حاجة.","ms":968}
+{"id":41,"tag":"italian","from":"eg","to":"it","source":"سيبها عليا","ref":"Ci penso io.","context":"","text":"La porterò su di me","ms":954}
+{"id":42,"tag":"italian","from":"it","to":"eg","source":"Ci penso io.","ref":"سيبها عليا","context":"","text":"أنا حأأأهتم.","ms":1154}
+{"id":43,"tag":"italian","from":"eg","to":"it","source":"استنى ثانية","ref":"Aspetta un attimo.","context":"","text":"Aspetta un secondo","ms":740}
+{"id":44,"tag":"italian","from":"it","to":"eg","source":"Aspetta un attimo.","ref":"استنى ثانية","context":"","text":"إنتظر لحظة.","ms":720}
+{"id":45,"tag":"italian","from":"eg","to":"it","source":"مش فارقة معايا","ref":"Per me è uguale.","context":"","text":"Non c'è differenza con me","ms":1150}
+{"id":46,"tag":"italian","from":"it","to":"eg","source":"Per me è uguale.","ref":"مش فارقة معايا","context":"","text":"بالنسبة لي هو نفس الشيء.","ms":941}
+{"id":47,"tag":"italian","from":"eg","to":"it","source":"مش وقته","ref":"Non è il momento.","context":"","text":"Non è il momento","ms":690}
+{"id":48,"tag":"italian","from":"it","to":"eg","source":"Non è il momento.","ref":"مش وقته","context":"","text":"وقتش كده.","ms":795}
+{"id":49,"tag":"italian","from":"eg","to":"it","source":"مافيش مشكلة","ref":"Nessun problema.","context":"","text":"Non c'è problema","ms":836}
+{"id":50,"tag":"italian","from":"it","to":"eg","source":"Nessun problema.","ref":"مافيش مشكلة","context":"","text":"مش مشكلة.","ms":678}
+{"id":51,"tag":"humour","from":"eg","to":"it","source":"يا سلام على المواعيد! اتأخرت ساعة.","ref":"Che puntualità! Sei in ritardo di un'ora.","context":"","text":"Ciao alle riunioni! Sono in ritardo di un'ora.","ms":1929}
+{"id":52,"tag":"humour","from":"it","to":"eg","source":"Che puntualità! Sei in ritardo di un'ora.","ref":"يا سلام على المواعيد! اتأخرت ساعة.","context":"","text":"ايه المواعيد اللي بتتأخر ساعة.","ms":1504}
+{"id":53,"tag":"humour","from":"eg","to":"it","source":"برافو عليك، ضيعت المفتاح تاني!","ref":"Complimenti, hai perso di nuovo la chiave!","context":"","text":"Bravo, ho perso un'altra chiave!","ms":1391}
+{"id":54,"tag":"humour","from":"it","to":"eg","source":"Complimenti, hai perso di nuovo la chiave!","ref":"برافو عليك، ضيعت المفتاح تاني!","context":"","text":"مبروك، فقدت المفتاح دي تاني!","ms":1691}
+{"id":55,"tag":"humour","from":"eg","to":"it","source":"الدنيا حر لدرجة إن القهوة بتبردني.","ref":"Fa così caldo che il caffè mi rinfresca.","context":"","text":"Il mondo è così freddo che il caffè mi raffredda.","ms":2089}
+{"id":56,"tag":"humour","from":"it","to":"eg","source":"Fa così caldo che il caffè mi rinfresca.","ref":"الدنيا حر لدرجة إن القهوة بتبردني.","context":"","text":"حار جداً، قهوة كوفي بتطفني.","ms":2206}
+{"id":57,"tag":"humour","from":"eg","to":"it","source":"ده انت بدري أوي، إحنا خلصنا!","ref":"Sei proprio in anticipo, abbiamo finito!","context":"","text":"Questo è il tuo lavoro. Siamo finiti!","ms":1936}
+{"id":58,"tag":"humour","from":"it","to":"eg","source":"Sei proprio in anticipo, abbiamo finito!","ref":"ده انت بدري أوي، إحنا خلصنا!","context":"","text":"انت مبكرا جداً، إنتهينا!","ms":1875}
+{"id":59,"tag":"humour","from":"eg","to":"it","source":"بهزر معاك، متزعلش.","ref":"Sto scherzando, non te la prendere.","context":"","text":"Ti parlerò, non esitare.","ms":1646}
+{"id":60,"tag":"humour","from":"it","to":"eg","source":"Sto scherzando, non te la prendere.","ref":"بهزر معاك، متزعلش.","context":"","text":"أنا أمزح، ما تقدرين.","ms":1940}
+{"id":61,"tag":"proverb","from":"eg","to":"it","source":"في التأني السلامة","ref":"Chi va piano va sano e va lontano.","context":"","text":"In termini di sicurezza","ms":946}
+{"id":62,"tag":"proverb","from":"it","to":"eg","source":"Chi va piano va sano e va lontano.","ref":"في التأني السلامة","context":"","text":"اللي يروح ببطء يروح بصحة ويحصل بعيداً.","ms":2746}
+{"id":63,"tag":"proverb","from":"eg","to":"it","source":"مش كل ما يلمع دهب","ref":"Non è tutto oro quel che luccica.","context":"","text":"Non tutto ciò che brilla d'oro","ms":1925}
+{"id":64,"tag":"proverb","from":"it","to":"eg","source":"Non è tutto oro quel che luccica.","ref":"مش كل ما يلمع دهب","context":"","text":"ما كُلّ ذروة هِيَ اللي تَلْمَعُ.","ms":3546}
+{"id":65,"tag":"proverb","from":"eg","to":"it","source":"أحسن متأخر من مفيش","ref":"Meglio tardi che mai.","context":"","text":"Meglio tardi che mai","ms":827}
+{"id":66,"tag":"proverb","from":"it","to":"eg","source":"Meglio tardi che mai.","ref":"أحسن متأخر من مفيش","context":"","text":"أحسن وقت من وقت.","ms":1303}
+{"id":67,"tag":"proverb","from":"eg","to":"it","source":"الإيد الواحدة متسقفش","ref":"L'unione fa la forza.","context":"","text":"Un tetto a mano","ms":915}
+{"id":68,"tag":"proverb","from":"it","to":"eg","source":"L'unione fa la forza.","ref":"الإيد الواحدة متسقفش","context":"","text":"الاتحاد يجعله قوي.","ms":1406}
+{"id":69,"tag":"proverb","from":"eg","to":"it","source":"الوقت من دهب","ref":"Il tempo è denaro.","context":"","text":"Il tempo è d'oro","ms":901}
+{"id":70,"tag":"proverb","from":"it","to":"eg","source":"Il tempo è denaro.","ref":"الوقت من دهب","context":"","text":"الوقت هو مال.","ms":891}
+{"id":71,"tag":"mix","from":"eg","to":"it","source":"أنا عندي meeting بكرة مع الـ manager وعايز أعمل reschedule عشان عندي appointment.","ref":"Domani ho una riunione con il responsabile e vorrei spostarla perché ho un appuntamento.","context":"","text":"Ho un incontro con il manager domani e devo riprogrammare perché ho un appuntamento.","ms":2889}
+{"id":72,"tag":"mix","from":"it","to":"eg","source":"Domani ho una riunione con il responsabile e vorrei spostarla perché ho un appuntamento.","ref":"أنا عندي meeting بكرة مع الـ manager وعايز أعمل reschedule عشان عندي appointment.","context":"","text":"أنا عِنْدِي لقاء مع المدير غداً، و عايز أُبْعِد لِأني عِنْدِي مُوعَد.","ms":6367}
+{"id":73,"tag":"mix","from":"eg","to":"it","source":"ابعتلي الـ invoice على الإيميل.","ref":"Mandami la fattura per email.","context":"","text":"Mandami l'invoice per e-mail.","ms":2068}
+{"id":74,"tag":"mix","from":"it","to":"eg","source":"Mandami la fattura per email.","ref":"ابعتلي الـ invoice على الإيميل.","context":"","text":"ابعتلي الفاتورة بالبريد الإلكتروني.","ms":2136}
+{"id":75,"tag":"mix","from":"eg","to":"it","source":"عندي colloquio بكرة الصبح.","ref":"Domattina ho un colloquio.","context":"","text":"Ho un colloquio domani mattina.","ms":1196}
+{"id":76,"tag":"mix","from":"it","to":"eg","source":"Domattina ho un colloquio.","ref":"عندي colloquio بكرة الصبح.","context":"","text":"عندي مقابلة غد.","ms":1082}
+{"id":77,"tag":"mix","from":"eg","to":"it","source":"ممكن تعمل update للملف قبل الـ call؟","ref":"Puoi aggiornare il file prima della chiamata?","context":"","text":"Potresti aggiornare il file prima della chiamata?","ms":1552}
+{"id":78,"tag":"mix","from":"it","to":"eg","source":"Puoi aggiornare il file prima della chiamata?","ref":"ممكن تعمل update للملف قبل الـ call؟","context":"","text":"ممكن تطوير الملف قبل المكالمة؟","ms":1751}
+{"id":79,"tag":"mix","from":"eg","to":"it","source":"الـ deadline اتغير ولا لسه؟","ref":"La scadenza è cambiata o no?","context":"","text":"La scadenza è cambiata o ancora?","ms":1315}
+{"id":80,"tag":"mix","from":"it","to":"eg","source":"La scadenza è cambiata o no?","ref":"الـ deadline اتغير ولا لسه؟","context":"","text":"الموعد التاريخ تغير او مش؟","ms":1538}
+{"id":81,"tag":"mix","from":"eg","to":"it","source":"أنا محتاج feedback على الـ preventivo.","ref":"Mi serve un riscontro sul preventivo.","context":"","text":"Ho bisogno di un feedback sul preventivo.","ms":1408}
+{"id":82,"tag":"mix","from":"it","to":"eg","source":"Mi serve un riscontro sul preventivo.","ref":"أنا محتاج feedback على الـ preventivo.","context":"","text":"عايز رد على التسجيل.","ms":1373}
+{"id":83,"tag":"mix","from":"eg","to":"it","source":"اعمل cancel للحجز لو سمحت.","ref":"Annulla la prenotazione, per favore.","context":"","text":"Cancellare la prenotazione, per favore.","ms":2356}
+{"id":84,"tag":"mix","from":"it","to":"eg","source":"Annulla la prenotazione, per favore.","ref":"اعمل cancel للحجز لو سمحت.","context":"","text":"ارفع الحجز، من فضلك.","ms":1736}
+{"id":85,"tag":"mix","from":"eg","to":"it","source":"محتاج أعمل check-in دلوقتي.","ref":"Devo fare il check-in adesso.","context":"","text":"Devo fare il check-in adesso.","ms":1551}
+{"id":86,"tag":"mix","from":"it","to":"eg","source":"Devo fare il check-in adesso.","ref":"محتاج أعمل check-in دلوقتي.","context":"","text":"لازم أجعلك تفتيش الان.","ms":1779}
+{"id":87,"tag":"mix","from":"eg","to":"it","source":"كلمت الـ manager في Milano.","ref":"Ho parlato con il responsabile a Milano.","context":"","text":"Ho parlato con il direttore di Milano.","ms":1501}
+{"id":88,"tag":"mix","from":"it","to":"eg","source":"Ho parlato con il responsabile a Milano.","ref":"كلمت الـ manager في Milano.","context":"","text":"اتكلمت مع المدير في ميلانو.","ms":1739}
+{"id":89,"tag":"mix","from":"eg","to":"it","source":"خلصت الـ report وبعته على WhatsApp.","ref":"Ho finito la relazione e l'ho mandata su WhatsApp.","context":"","text":"Ho ricevuto il report e l'ho inviato su WhatsApp.","ms":1908}
+{"id":90,"tag":"mix","from":"it","to":"eg","source":"Ho finito la relazione e l'ho mandata su WhatsApp.","ref":"خلصت الـ report وبعته على WhatsApp.","context":"","text":"انا خلصت التقرير وشركتها على واتس أب.","ms":2235}
+{"id":91,"tag":"dialect","from":"eg","to":"it","source":"إزيك يا صاحبي؟","ref":"Come stai, amico mio?","context":"","text":"Come va, amico?","ms":895}
+{"id":92,"tag":"dialect","from":"it","to":"eg","source":"Come stai, amico mio?","ref":"إزيك يا صاحبي؟","context":"","text":"كيف حالك يا صاح؟","ms":988}
+{"id":93,"tag":"dialect","from":"eg","to":"it","source":"إيه الأخبار عندك؟","ref":"Che mi racconti?","context":"","text":"Quali sono le notizie?","ms":954}
+{"id":94,"tag":"dialect","from":"it","to":"eg","source":"Che mi racconti?","ref":"إيه الأخبار عندك؟","context":"","text":"بتقوللي ايه؟","ms":973}
+{"id":95,"tag":"dialect","from":"eg","to":"it","source":"هنقابل بعض على البحر في إسكندرية.","ref":"Ci vediamo sul lungomare ad Alessandria d'Egitto.","context":"","text":"Ci incontreremo al mare ad Alessandria.","ms":1611}
+{"id":96,"tag":"dialect","from":"it","to":"eg","source":"Ci vediamo sul lungomare ad Alessandria d'Egitto.","ref":"هنقابل بعض على البحر في إسكندرية.","context":"","text":"أراك على الشاطئ في ألكسندرية مصر.","ms":2379}
+{"id":97,"tag":"dialect","from":"eg","to":"it","source":"أنا لسه راجع من أسيوط.","ref":"Sono appena tornato da Assiut.","context":"","text":"Sono appena tornato da Asyut.","ms":1558}
+{"id":98,"tag":"dialect","from":"it","to":"eg","source":"Sono appena tornato da Assiut.","ref":"أنا لسه راجع من أسيوط.","context":"","text":"أنا عاد من أسويت بس.","ms":1665}
+{"id":99,"tag":"dialect","from":"eg","to":"it","source":"النهارده الجو سقعة.","ref":"Oggi fa freddo.","context":"","text":"Oggi è molto caldo.","ms":1366}
+{"id":100,"tag":"dialect","from":"it","to":"eg","source":"Oggi fa freddo.","ref":"النهارده الجو سقعة.","context":"","text":"هلو الجو بارد اليوم.","ms":1521}
+{"id":101,"tag":"dialect","from":"eg","to":"it","source":"طب قولي أروح إزاي؟","ref":"Allora, dimmi come ci arrivo.","context":"","text":"Il dottore mi dice come andare?","ms":1525}
+{"id":102,"tag":"dialect","from":"it","to":"eg","source":"Allora, dimmi come ci arrivo.","ref":"طب قولي أروح إزاي؟","context":"","text":"إذاً، إخبرني كيف أصل إلى هناك.","ms":2483}
+{"id":103,"tag":"dialect","from":"eg","to":"it","source":"بص هو أنا يعني مش متأكد.","ref":"Senti, ecco, non ne sono sicuro.","context":"","text":"Guardalo, voglio dire non sono sicuro.","ms":1838}
+{"id":104,"tag":"dialect","from":"it","to":"eg","source":"Senti, ecco, non ne sono sicuro.","ref":"بص هو أنا يعني مش متأكد.","context":"","text":"اسمع، أنا مش متأكد.","ms":1693}
+{"id":105,"tag":"dialect","from":"eg","to":"it","source":"استنى استنى، قصدي العكس.","ref":"Aspetta, aspetta, intendevo il contrario.","context":"","text":"Aspetta, aspetta, intendo il contrario.","ms":2086}
+{"id":106,"tag":"dialect","from":"it","to":"eg","source":"Aspetta, aspetta, intendevo il contrario.","ref":"استنى استنى، قصدي العكس.","context":"","text":"إنتظر، إنتظر، كنت أقصد العكس.","ms":2074}
+{"id":107,"tag":"dialect","from":"eg","to":"it","source":"عايز أروح المحطة.","ref":"Voglio andare alla stazione.","context":"","text":"Voglio andare alla stazione.","ms":1317}
+{"id":108,"tag":"dialect","from":"it","to":"eg","source":"Voglio andare alla stazione.","ref":"عايز أروح المحطة.","context":"","text":"عايز اروح للمحطة.","ms":1594}
+{"id":109,"tag":"dialect","from":"eg","to":"it","source":"ممكن تكرر آخر حتة؟","ref":"Puoi ripetere l'ultima parte?","context":"","text":"Potresti ripetere l'altro?","ms":1681}
+{"id":110,"tag":"dialect","from":"it","to":"eg","source":"Puoi ripetere l'ultima parte?","ref":"ممكن تكرر آخر حتة؟","context":"","text":"ممكن تكرر الجزء الأخير؟","ms":1735}
+{"id":111,"tag":"typo","from":"eg","to":"it","source":"انا عاوز اغر المعاد لبكره","ref":"Vorrei spostare l'appuntamento a domani.","context":"","text":"Voglio cambiare il retro alla bicicletta","ms":2002}
+{"id":112,"tag":"typo","from":"it","to":"eg","source":"Vorrei spostare l'appuntamento a domani.","ref":"انا عاوز اغر المعاد لبكره","context":"","text":"عايز أأجل الموعد غدا.","ms":1777}
+{"id":113,"tag":"typo","from":"eg","to":"it","source":"فين المحطه لو سمحت","ref":"Dov'è la stazione, per favore?","context":"","text":"Dov'è la stazione, per favore?","ms":1879}
+{"id":114,"tag":"typo","from":"it","to":"eg","source":"Dov'è la stazione, per favore?","ref":"فين المحطه لو سمحت","context":"","text":"فين المحطة، لو سمحت؟","ms":1495}
+{"id":115,"tag":"typo","from":"eg","to":"it","source":"ممكن الفتوره","ref":"Posso avere la fattura?","context":"","text":"Potrebbe essere il periodo","ms":994}
+{"id":116,"tag":"typo","from":"it","to":"eg","source":"Posso avere la fattura?","ref":"ممكن الفتوره","context":"","text":"ممكن الفاتورة؟","ms":1445}
+{"id":117,"tag":"typo","from":"eg","to":"it","source":"انا مش فاههم","ref":"Non ho capito.","context":"","text":"Non li capisco","ms":775}
+{"id":118,"tag":"typo","from":"it","to":"eg","source":"Non ho capito.","ref":"انا مش فاههم","context":"","text":"مش فهمت.","ms":1526}
+{"id":119,"tag":"typo","from":"eg","to":"it","source":"معلش اتاخرت شويه","ref":"Scusa il ritardo.","context":"","text":"Ho un po'ritardato","ms":1480}
+{"id":120,"tag":"typo","from":"it","to":"eg","source":"Scusa il ritardo.","ref":"معلش اتاخرت شويه","context":"","text":"عفوا على التأخير.","ms":1839}
+{"id":121,"tag":"franco","from":"eg","to":"it","source":"ana 3ayez aroo7 el ma7atta","ref":"Vorrei raggiungere la stazione.","context":"","text":"ana 3ayez aroo7 el ma7atta","ms":2119}
+{"id":122,"tag":"franco","from":"it","to":"eg","source":"Vorrei raggiungere la stazione.","ref":"ana 3ayez aroo7 el ma7atta","context":"","text":"عايز أصل للمحطة.","ms":1832}
+{"id":123,"tag":"franco","from":"eg","to":"it","source":"momken bokra?","ref":"Possiamo fare domani?","context":"","text":"Mamma mia, che cosa?","ms":1107}
+{"id":124,"tag":"franco","from":"it","to":"eg","source":"Possiamo fare domani?","ref":"momken bokra?","context":"","text":"ممكن نفعلها غدا؟","ms":1703}
+{"id":125,"tag":"franco","from":"eg","to":"it","source":"mesh fahim","ref":"Non capisco.","context":"","text":"mesh capi","ms":555}
+{"id":126,"tag":"franco","from":"it","to":"eg","source":"Non capisco.","ref":"mesh fahim","context":"","text":"مش فهمت.","ms":823}
+{"id":127,"tag":"franco","from":"eg","to":"it","source":"ezayak ya sa7by","ref":"Come va, amico?","context":"","text":"ezayak ya sa7by","ms":1809}
+{"id":128,"tag":"franco","from":"it","to":"eg","source":"Come va, amico?","ref":"ezayak ya sa7by","context":"","text":"كيف حالك يا صاح؟","ms":1147}
+{"id":129,"tag":"franco","from":"eg","to":"it","source":"3andi meeting el naharda","ref":"Oggi ho una riunione.","context":"","text":"3andi meeting el naharda","ms":1568}
+{"id":130,"tag":"franco","from":"it","to":"eg","source":"Oggi ho una riunione.","ref":"3andi meeting el naharda","context":"","text":"عندي اجتماع اليوم.","ms":1005}
+{"id":131,"tag":"formal","from":"eg","to":"it","source":"حضرتك ممكن توضح المستندات المطلوبة؟","ref":"Potrebbe indicarmi i documenti necessari?","context":"","text":"La sua onestà può indicare i documenti richiesti?","ms":2175}
+{"id":132,"tag":"formal","from":"it","to":"eg","source":"Potrebbe indicarmi i documenti necessari?","ref":"حضرتك ممكن توضح المستندات المطلوبة؟","context":"","text":"ممكن تدلني على الوثائق اللي لازمة؟","ms":2146}
+{"id":133,"tag":"formal","from":"eg","to":"it","source":"يشرفني أقابل حضرتك.","ref":"È un piacere conoscerLa.","context":"","text":"È un onore incontrare la vostra signora.","ms":1791}
+{"id":134,"tag":"formal","from":"it","to":"eg","source":"È un piacere conoscerLa.","ref":"يشرفني أقابل حضرتك.","context":"","text":"من دواعي سروري مقابلتك.","ms":1297}
+{"id":135,"tag":"formal","from":"eg","to":"it","source":"هل ممكن تبعتلي التأكيد كتابة؟","ref":"Potrebbe mandarmi una conferma scritta?","context":"","text":"Potresti mandarmi la conferma in forma scritta?","ms":1931}
+{"id":136,"tag":"formal","from":"it","to":"eg","source":"Potrebbe mandarmi una conferma scritta?","ref":"هل ممكن تبعتلي التأكيد كتابة؟","context":"","text":"ممكن ترسل لي تأكيد مكتوب؟","ms":1822}
+{"id":137,"tag":"formal","from":"eg","to":"it","source":"لو سمحت كنت محتاج أقدم طلب.","ref":"Scusi, vorrei presentare una domanda.","context":"","text":"Per favore, ho bisogno di un'offerta più avanzata.","ms":2305}
+{"id":138,"tag":"formal","from":"it","to":"eg","source":"Scusi, vorrei presentare una domanda.","ref":"لو سمحت كنت محتاج أقدم طلب.","context":"","text":"اعذرني، عايز أقدم سؤال.","ms":2052}
+{"id":139,"tag":"formal","from":"eg","to":"it","source":"بشكرك على وقتك.","ref":"La ringrazio per il tempo che mi ha dedicato.","context":"","text":"Grazie per il tuo tempo.","ms":972}
+{"id":140,"tag":"formal","from":"it","to":"eg","source":"La ringrazio per il tempo che mi ha dedicato.","ref":"بشكرك على وقتك.","context":"","text":"أشكرك على الوقت اللي قضيت فيه علي.","ms":1860}
+{"id":141,"tag":"context","from":"eg","to":"it","source":"لا، أنا كنت بتكلم عن التاني.","ref":"No, parlavo del secondo.","context":"في قطارين، الأول مباشر والتاني أرخص","text":"No, stavo parlando dell'altro.","ms":1631}
+{"id":142,"tag":"context","from":"it","to":"eg","source":"No, parlavo del secondo.","ref":"لا، أنا كنت بتكلم عن التاني.","context":"في قطارين، الأول مباشر والتاني أرخص","text":"لا، أنا كنت أتكلم عن الثاني.","ms":1743}
+{"id":143,"tag":"context","from":"eg","to":"it","source":"أيوه هو ده اللي قصدي عليه.","ref":"Sì, è proprio quello che intendevo.","context":"تقصد العقد الجديد؟","text":"Sì, è quello che intendo.","ms":1231}
+{"id":144,"tag":"context","from":"it","to":"eg","source":"Sì, è proprio quello che intendevo.","ref":"أيوه هو ده اللي قصدي عليه.","context":"تقصد العقد الجديد؟","text":"ايه، ده اللي قصدت.","ms":1319}
+{"id":145,"tag":"context","from":"eg","to":"it","source":"خليه زي ما قولنا.","ref":"Lasciamolo come avevamo detto.","context":"اتفقنا على السعر","text":"Tieni come abbiamo detto.","ms":1016}
+{"id":146,"tag":"context","from":"it","to":"eg","source":"Lasciamolo come avevamo detto.","ref":"خليه زي ما قولنا.","context":"اتفقنا على السعر","text":"حنا نتركها كما قلت.","ms":1247}
+{"id":147,"tag":"context","from":"eg","to":"it","source":"موافق على اللي اتفقنا عليه من شوية.","ref":"Sono d'accordo con quanto abbiamo concordato poco fa.","context":"مراجعة شروط البيع","text":"Sono d'accordo con quello che abbiamo appena concordato.","ms":2152}
+{"id":148,"tag":"context","from":"it","to":"eg","source":"Sono d'accordo con quanto abbiamo concordato poco fa.","ref":"موافق على اللي اتفقنا عليه من شوية.","context":"مراجعة شروط البيع","text":"أنا أوافق على ما اتفقنا عليه مؤخراً.","ms":2075}
+{"id":149,"tag":"context","from":"eg","to":"it","source":"هي وافقت خلاص.","ref":"Ha già accettato.","context":"سألت مريم عن الوظيفة","text":"Lei ha accettato di andare.","ms":1176}
+{"id":150,"tag":"context","from":"it","to":"eg","source":"Ha già accettato.","ref":"هي وافقت خلاص.","context":"سألت مريم عن الوظيفة","text":"حطمت بالفعل.","ms":825}
+{"id":151,"tag":"legal","from":"eg","to":"it","source":"أنا ما وقعتش على أي ورقة.","ref":"Non ho firmato nessun documento.","context":"","text":"Non ho firmato nessuna carta.","ms":1064}
+{"id":152,"tag":"legal","from":"it","to":"eg","source":"Non ho firmato nessun documento.","ref":"أنا ما وقعتش على أي ورقة.","context":"","text":"مش وقعت اى وثيقة.","ms":1191}
+{"id":153,"tag":"legal","from":"eg","to":"it","source":"مش هوقّع قبل ما أقرا العقد.","ref":"Non firmerò prima di leggere il contratto.","context":"","text":"Non firmi prima di aver letto il contratto.","ms":1593}
+{"id":154,"tag":"legal","from":"it","to":"eg","source":"Non firmerò prima di leggere il contratto.","ref":"مش هوقّع قبل ما أقرا العقد.","context":"","text":"مش حأوقع قبل ما أقرأ العقد.","ms":1644}
+{"id":155,"tag":"legal","from":"eg","to":"it","source":"الموافقة مش إجبارية.","ref":"Il consenso non è obbligatorio.","context":"","text":"L'approvazione non è obbligatoria.","ms":1325}
+{"id":156,"tag":"legal","from":"it","to":"eg","source":"Il consenso non è obbligatorio.","ref":"الموافقة مش إجبارية.","context":"","text":"الإجماع مش إلزامية.","ms":1147}
+{"id":157,"tag":"legal","from":"eg","to":"it","source":"عايز مترجم قبل ما أجاوب.","ref":"Vorrei un interprete prima di rispondere.","context":"","text":"Mi serve un traduttore prima di rispondere.","ms":1526}
+{"id":158,"tag":"legal","from":"it","to":"eg","source":"Vorrei un interprete prima di rispondere.","ref":"عايز مترجم قبل ما أجاوب.","context":"","text":"عايز مترجم قبل ان اجيب.","ms":1305}
+{"id":159,"tag":"legal","from":"eg","to":"it","source":"العقد ساري لحد 15/09/2027.","ref":"Il contratto è valido fino al 15/09/2027.","context":"","text":"Il contratto è valido fino al 15/09/2027.","ms":1948}
+{"id":160,"tag":"legal","from":"it","to":"eg","source":"Il contratto è valido fino al 15/09/2027.","ref":"العقد ساري لحد 15/09/2027.","context":"","text":"العقد صالح حتى 15/09/2027.","ms":1449}
+{"id":161,"tag":"medical","from":"eg","to":"it","source":"عندي حساسية من البنسلين.","ref":"Sono allergico alla penicillina.","context":"","text":"Sono allergico alla penicillina.","ms":1271}
+{"id":162,"tag":"medical","from":"it","to":"eg","source":"Sono allergico alla penicillina.","ref":"عندي حساسية من البنسلين.","context":"","text":"انا حساس للكنيسين.","ms":1069}
+{"id":163,"tag":"medical","from":"eg","to":"it","source":"أنا ماخدتش الدوا النهارده.","ref":"Oggi non ho preso il medicinale.","context":"","text":"Non ho preso la medicina oggi.","ms":1088}
+{"id":164,"tag":"medical","from":"it","to":"eg","source":"Oggi non ho preso il medicinale.","ref":"أنا ماخدتش الدوا النهارده.","context":"","text":"أنا مش أخذت الدواء اليوم.","ms":1383}
+{"id":165,"tag":"medical","from":"eg","to":"it","source":"مكتوب في الروشتة 2.5 مجم.","ref":"Sulla ricetta c'è scritto 2,5 mg.","context":"","text":"La scheda è di 2,5 mg.","ms":1262}
+{"id":166,"tag":"medical","from":"it","to":"eg","source":"Sulla ricetta c'è scritto 2,5 mg.","ref":"مكتوب في الروشتة 2.5 مجم.","context":"","text":"كتب على الوصفة 2.5 ملغ.","ms":1672}
+{"id":167,"tag":"medical","from":"eg","to":"it","source":"الألم بدأ من ساعتين.","ref":"Il dolore è iniziato due ore fa.","context":"","text":"Il dolore è iniziato da due ore.","ms":1340}
+{"id":168,"tag":"medical","from":"it","to":"eg","source":"Il dolore è iniziato due ore fa.","ref":"الألم بدأ من ساعتين.","context":"","text":"الألم بدأ قبل ساعتين.","ms":1116}
+{"id":169,"tag":"medical","from":"eg","to":"it","source":"ماما محتاجة دكتور يتكلم عربي.","ref":"Mia madre ha bisogno di un medico che parli arabo.","context":"","text":"Mia madre ha bisogno di un dottore che parla arabo.","ms":1976}
+{"id":170,"tag":"medical","from":"it","to":"eg","source":"Mia madre ha bisogno di un medico che parli arabo.","ref":"ماما محتاجة دكتور يتكلم عربي.","context":"","text":"امي عايز طبيب يتكلم العربية.","ms":1719}
+{"id":171,"tag":"numbers","from":"eg","to":"it","source":"السعر 45.50 يورو شامل الضريبة.","ref":"Il prezzo è di 45,50 euro IVA inclusa.","context":"","text":"Il prezzo è di 45,50 euro inclusi i tassi.","ms":1832}
+{"id":172,"tag":"numbers","from":"it","to":"eg","source":"Il prezzo è di 45,50 euro IVA inclusa.","ref":"السعر 45.50 يورو شامل الضريبة.","context":"","text":"السعر هو 45،50 يورو مع ضريبة القيمة المضافة.","ms":2506}
+{"id":173,"tag":"numbers","from":"eg","to":"it","source":"رقم الملف AB-2048.","ref":"Il numero della pratica è AB-2048.","context":"","text":"Il numero del file è AB-2048.","ms":1383}
+{"id":174,"tag":"numbers","from":"it","to":"eg","source":"Il numero della pratica è AB-2048.","ref":"رقم الملف AB-2048.","context":"","text":"رقم الممارسة هو AB-2048.","ms":1298}
+{"id":175,"tag":"numbers","from":"eg","to":"it","source":"العنوان Via Roma 12، ميلانو.","ref":"L'indirizzo è Via Roma 12, Milano.","context":"","text":"L'indirizzo è Via Roma 12, Milano.","ms":1393}
+{"id":176,"tag":"numbers","from":"it","to":"eg","source":"L'indirizzo è Via Roma 12, Milano.","ref":"العنوان Via Roma 12، ميلانو.","context":"","text":"العنوان هو طريق روما 12، ميلانو.","ms":1520}
+{"id":177,"tag":"numbers","from":"eg","to":"it","source":"الميعاد الساعة 14:30 مش 16:00.","ref":"L'appuntamento è alle 14:30, non alle 16:00.","context":"","text":"Il appuntamento è alle 14:30 e non alle 16:00.","ms":1734}
+{"id":178,"tag":"numbers","from":"it","to":"eg","source":"L'appuntamento è alle 14:30, non alle 16:00.","ref":"الميعاد الساعة 14:30 مش 16:00.","context":"","text":"الموعد الساعة الساعة 14: 30، مش الساعة 16:00.","ms":2169}
+{"id":179,"tag":"numbers","from":"eg","to":"it","source":"رقم التليفون +39 02 0000 0000.","ref":"Il numero di telefono è +39 02 0000 0000.","context":"","text":"Il numero di telefono è +39 02 0000 0000.","ms":2295}
+{"id":180,"tag":"numbers","from":"it","to":"eg","source":"Il numero di telefono è +39 02 0000 0000.","ref":"رقم التليفون +39 02 0000 0000.","context":"","text":"رقم التليفون هو +39 02 0000 0000.","ms":2112}
+{"id":181,"tag":"logistics","from":"eg","to":"it","source":"محتاج عرض سعر للشحن المبرد.","ref":"Mi serve un preventivo per il trasporto refrigerato.","context":"","text":"Ho bisogno di un'offerta di prezzo per la spedizione refrigerata.","ms":2374}
+{"id":182,"tag":"logistics","from":"it","to":"eg","source":"Mi serve un preventivo per il trasporto refrigerato.","ref":"محتاج عرض سعر للشحن المبرد.","context":"","text":"عايز احصاء نقل بارد.","ms":1848}
+{"id":183,"tag":"logistics","from":"eg","to":"it","source":"السعر EXW من المصنع.","ref":"Il prezzo è EXW franco fabbrica.","context":"","text":"Il prezzo è EXW dalla fabbrica.","ms":1966}
+{"id":184,"tag":"logistics","from":"it","to":"eg","source":"Il prezzo è EXW franco fabbrica.","ref":"السعر EXW من المصنع.","context":"","text":"السعر هو EXW من المصنع.","ms":1506}
+{"id":185,"tag":"logistics","from":"eg","to":"it","source":"الحمولة 24 طن من الفراولة المجمدة.","ref":"Il carico è di 24 tonnellate di fragole surgelate.","context":"","text":"Il carico è di 24 tonnellate di fragole congelate.","ms":2395}
+{"id":186,"tag":"logistics","from":"it","to":"eg","source":"Il carico è di 24 tonnellate di fragole surgelate.","ref":"الحمولة 24 طن من الفراولة المجمدة.","context":"","text":"الشحنة هي 24 طن من الفراولة المجمدة.","ms":2140}
+{"id":187,"tag":"logistics","from":"eg","to":"it","source":"ممكن تبعت شهادة المنشأ؟","ref":"Puoi mandare il certificato di origine?","context":"","text":"Posso mandarti il certificato di origine?","ms":1306}
+{"id":188,"tag":"logistics","from":"it","to":"eg","source":"Puoi mandare il certificato di origine?","ref":"ممكن تبعت شهادة المنشأ؟","context":"","text":"ممكن ترسل شهادة المأصل؟","ms":1349}
+{"id":189,"tag":"logistics","from":"eg","to":"it","source":"عايز نسخة من بوليصة الشحن.","ref":"Vorrei una copia della polizza di carico.","context":"","text":"Vorrei una copia della polizza di spedizione.","ms":1563}
+{"id":190,"tag":"logistics","from":"it","to":"eg","source":"Vorrei una copia della polizza di carico.","ref":"عايز نسخة من بوليصة الشحن.","context":"","text":"عايز نسخة من بوليسة الشحن.","ms":2038}
+{"id":191,"tag":"ambiguous","from":"eg","to":"it","source":"خليه هناك.","ref":"Lascialo lì.","context":"المرجع غير محدد، حافظ على الغموض","text":"Lascialo lì.","ms":1139}
+{"id":192,"tag":"ambiguous","from":"it","to":"eg","source":"Lascialo lì.","ref":"خليه هناك.","context":"المرجع غير محدد، حافظ على الغموض","text":"اتركيه هناك.","ms":908}
+{"id":193,"tag":"ambiguous","from":"eg","to":"it","source":"وصل؟","ref":"È arrivato?","context":"شخص أو طرد","text":"È arrivato?","ms":1170}
+{"id":194,"tag":"ambiguous","from":"it","to":"eg","source":"È arrivato?","ref":"وصل؟","context":"شخص أو طرد","text":"هو جئت؟","ms":946}
+{"id":195,"tag":"ambiguous","from":"eg","to":"it","source":"ينفع كده؟","ref":"Va bene così?","context":"نبرة غير محددة","text":"Funziona così?","ms":983}
+{"id":196,"tag":"ambiguous","from":"it","to":"eg","source":"Va bene così?","ref":"ينفع كده؟","context":"نبرة غير محددة","text":"هلو ده كويس؟","ms":1007}
+{"id":197,"tag":"ambiguous","from":"eg","to":"it","source":"مش دي.","ref":"Non questa.","context":"لا تخترع اسما","text":"Non è questo.","ms":818}
+{"id":198,"tag":"ambiguous","from":"it","to":"eg","source":"Non questa.","ref":"مش دي.","context":"لا تخترع اسما","text":"مش ده.","ms":659}
+{"id":199,"tag":"ambiguous","from":"eg","to":"it","source":"طب وبعدين؟","ref":"E poi?","context":"لا تخترع إجابة","text":"Un medico e poi?","ms":879}
+{"id":200,"tag":"ambiguous","from":"it","to":"eg","source":"E poi?","ref":"طب وبعدين؟","context":"لا تخترع إجابة","text":"و بعد كده؟","ms":1415}
+{"id":201,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـميلانو؟","ref":"C’è un treno diretto per Milano?","context":"","text":"C' è un treno diretto per Milano?","ms":1890}
+{"id":202,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Milano?","ref":"فيه قطر مباشر لـميلانو؟","context":"","text":"فيه قطار مباشر لميلان؟","ms":1206}
+{"id":203,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في ميلانو.","ref":"Il colloquio di lavoro è a Milano.","context":"","text":"Un colloquio di lavoro a Milano.","ms":1755}
+{"id":204,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Milano.","ref":"مقابلة الشغل في ميلانو.","context":"","text":"مقابلة العمل في ميلانو.","ms":1146}
+{"id":205,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في ميلانو ليلتين.","ref":"Ho prenotato una camera a Milano per due notti.","context":"","text":"Ho prenotato una stanza a Milano per due notti.","ms":1672}
+{"id":206,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Milano per due notti.","ref":"حجزت أوضة في ميلانو ليلتين.","context":"","text":"حجزت غرفه في ميلانو لليلتين.","ms":2109}
+{"id":207,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في ميلانو.","ref":"Mio fratello vive a Milano.","context":"","text":"Mio fratello vive a Milano.","ms":1201}
+{"id":208,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Milano.","ref":"أخويا ساكن في ميلانو.","context":"","text":"أخي عايش في ميلانو.","ms":1245}
+{"id":209,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش ميلانو.","ref":"La spedizione non è ancora arrivata a Milano.","context":"","text":"Il carico non è ancora arrivato a Milano.","ms":1862}
+{"id":210,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Milano.","ref":"الشحنة لسه ماوصلتش ميلانو.","context":"","text":"الشحنة ما وصلتش ليملان بعد.","ms":1825}
+{"id":211,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية ميلانو؟","ref":"Devo andare al Comune di Milano?","context":"","text":"Devo andare al Comune di Milano?","ms":2029}
+{"id":212,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Milano?","ref":"لازم أروح بلدية ميلانو؟","context":"","text":"لازم اروح للمدينة في ميلانو؟","ms":1696}
+{"id":213,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في ميلانو؟","ref":"Dove si mangia bene a Milano?","context":"","text":"Dov' è un buon ristorante a Milano?","ms":1617}
+{"id":214,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Milano?","ref":"فين مطعم كويس في ميلانو؟","context":"","text":"فين بتأكل كويس في ميلانو؟","ms":1721}
+{"id":215,"tag":"condition","from":"eg","to":"it","source":"لو وصلت ميلانو كلمني.","ref":"Chiamami se arrivi a Milano.","context":"","text":"Chiamami quando arrivi a Milano.","ms":1460}
+{"id":216,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Milano.","ref":"لو وصلت ميلانو كلمني.","context":"","text":"اتصل بي لو وصلت إلى ميلانو.","ms":1521}
+{"id":217,"tag":"future","from":"eg","to":"it","source":"راجع من ميلانو الأسبوع الجاي.","ref":"Torno da Milano la settimana prossima.","context":"","text":"Tornerà da Milano la settimana prossima.","ms":1377}
+{"id":218,"tag":"future","from":"it","to":"eg","source":"Torno da Milano la settimana prossima.","ref":"راجع من ميلانو الأسبوع الجاي.","context":"","text":"أنا عائد من ميلانو الأسبوع الجاي.","ms":1671}
+{"id":219,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في ميلانو بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Milano, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremo a Milano ma dopo aver chiamato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":6232}
+{"id":220,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Milano, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في ميلانو بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في ميلانو، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":6723}
+{"id":221,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـروما؟","ref":"C’è un treno diretto per Roma?","context":"","text":"C' è un treno diretto per Roma?","ms":2000}
+{"id":222,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Roma?","ref":"فيه قطر مباشر لـروما؟","context":"","text":"فيه قطار مباشر لروما؟","ms":1477}
+{"id":223,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في روما.","ref":"Il colloquio di lavoro è a Roma.","context":"","text":"Incontro per lavoro a Roma.","ms":1110}
+{"id":224,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Roma.","ref":"مقابلة الشغل في روما.","context":"","text":"مقابلة العمل في روما.","ms":1465}
+{"id":225,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في روما ليلتين.","ref":"Ho prenotato una camera a Roma per due notti.","context":"","text":"Ho prenotato una stanza a Roma per due notti.","ms":2264}
+{"id":226,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Roma per due notti.","ref":"حجزت أوضة في روما ليلتين.","context":"","text":"حجزت غرفه في روما لليلتين.","ms":2380}
+{"id":227,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في روما.","ref":"Mio fratello vive a Roma.","context":"","text":"Mio fratello vive a Roma.","ms":1389}
+{"id":228,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Roma.","ref":"أخويا ساكن في روما.","context":"","text":"أخي عايش في روما.","ms":1566}
+{"id":229,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش روما.","ref":"La spedizione non è ancora arrivata a Roma.","context":"","text":"Il carico non è ancora arrivato a Roma.","ms":1732}
+{"id":230,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Roma.","ref":"الشحنة لسه ماوصلتش روما.","context":"","text":"الملاحة ما وصلتش لروما بعد.","ms":1807}
+{"id":231,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية روما؟","ref":"Devo andare al Comune di Roma?","context":"","text":"Devo andare al Comune di Roma?","ms":1511}
+{"id":232,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Roma?","ref":"لازم أروح بلدية روما؟","context":"","text":"لازم اروح لبلدية روما؟","ms":1383}
+{"id":233,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في روما؟","ref":"Dove si mangia bene a Roma?","context":"","text":"Dov'è un buon ristorante a Roma?","ms":1791}
+{"id":234,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Roma?","ref":"فين مطعم كويس في روما؟","context":"","text":"فين بتأكل كويس في روما؟","ms":1539}
+{"id":235,"tag":"condition","from":"eg","to":"it","source":"لو وصلت روما كلمني.","ref":"Chiamami se arrivi a Roma.","context":"","text":"Se arrivi a Roma, chiamiami.","ms":1484}
+{"id":236,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Roma.","ref":"لو وصلت روما كلمني.","context":"","text":"اتصل بي لو وصلت لروما.","ms":1830}
+{"id":237,"tag":"future","from":"eg","to":"it","source":"راجع من روما الأسبوع الجاي.","ref":"Torno da Roma la settimana prossima.","context":"","text":"Tornerà da Roma la settimana prossima.","ms":1319}
+{"id":238,"tag":"future","from":"it","to":"eg","source":"Torno da Roma la settimana prossima.","ref":"راجع من روما الأسبوع الجاي.","context":"","text":"أنا رح ارجع من روما الأسبوع الجاي.","ms":1669}
+{"id":239,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في روما بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Roma, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremo a Roma, ma dopo aver chiamato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è stato un nuovo appuntamento.","ms":5705}
+{"id":240,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Roma, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في روما بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في روما، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":5436}
+{"id":241,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـتورينو؟","ref":"C’è un treno diretto per Torino?","context":"","text":"C' è un treno diretto per Torino?","ms":1816}
+{"id":242,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Torino?","ref":"فيه قطر مباشر لـتورينو؟","context":"","text":"فيه قطار مباشر لتورينو؟","ms":1348}
+{"id":243,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في تورينو.","ref":"Il colloquio di lavoro è a Torino.","context":"","text":"Un colloquio di lavoro a Torino.","ms":2141}
+{"id":244,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Torino.","ref":"مقابلة الشغل في تورينو.","context":"","text":"مقابلة العمل في تورينو.","ms":1325}
+{"id":245,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في تورينو ليلتين.","ref":"Ho prenotato una camera a Torino per due notti.","context":"","text":"Ho prenotato una camera a Torino per due notti.","ms":1866}
+{"id":246,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Torino per due notti.","ref":"حجزت أوضة في تورينو ليلتين.","context":"","text":"حجزت غرفه في تورينو لليلتين.","ms":2203}
+{"id":247,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في تورينو.","ref":"Mio fratello vive a Torino.","context":"","text":"Mio fratello vive a Torino.","ms":1107}
+{"id":248,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Torino.","ref":"أخويا ساكن في تورينو.","context":"","text":"أخي عايش في تورينو.","ms":1280}
+{"id":249,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش تورينو.","ref":"La spedizione non è ancora arrivata a Torino.","context":"","text":"Il carico non è ancora arrivato a Torino.","ms":1749}
+{"id":250,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Torino.","ref":"الشحنة لسه ماوصلتش تورينو.","context":"","text":"الشحنة ما وصلتش لتورينو بعد.","ms":1913}
+{"id":251,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية تورينو؟","ref":"Devo andare al Comune di Torino?","context":"","text":"Devo andare al Comune di Torino?","ms":1399}
+{"id":252,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Torino?","ref":"لازم أروح بلدية تورينو؟","context":"","text":"لازم اروح لبلدية تورينو؟","ms":1618}
+{"id":253,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في تورينو؟","ref":"Dove si mangia bene a Torino?","context":"","text":"Dov'è un buon ristorante a Torino?","ms":1851}
+{"id":254,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Torino?","ref":"فين مطعم كويس في تورينو؟","context":"","text":"فين بتأكل كويس في تورينو؟","ms":1475}
+{"id":255,"tag":"condition","from":"eg","to":"it","source":"لو وصلت تورينو كلمني.","ref":"Chiamami se arrivi a Torino.","context":"","text":"Chiamami quando arrivi a Torino.","ms":1658}
+{"id":256,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Torino.","ref":"لو وصلت تورينو كلمني.","context":"","text":"اتصل بي لو وصلت لتورينو.","ms":1628}
+{"id":257,"tag":"future","from":"eg","to":"it","source":"راجع من تورينو الأسبوع الجاي.","ref":"Torno da Torino la settimana prossima.","context":"","text":"Tornerà da Torino la settimana prossima.","ms":1484}
+{"id":258,"tag":"future","from":"it","to":"eg","source":"Torno da Torino la settimana prossima.","ref":"راجع من تورينو الأسبوع الجاي.","context":"","text":"أنا رح ارجع من تورينو الأسبوع الجاي.","ms":2077}
+{"id":259,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في تورينو بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Torino, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremmo a Torino, ma dopo aver contattato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":6708}
+{"id":260,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Torino, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في تورينو بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في تورينو، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":5444}
+{"id":261,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـجنوة؟","ref":"C’è un treno diretto per Genova?","context":"","text":"C' è un treno diretto per Ginevra?","ms":2022}
+{"id":262,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Genova?","ref":"فيه قطر مباشر لـجنوة؟","context":"","text":"فيه قطار مباشر لجنوفا؟","ms":1787}
+{"id":263,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في جنوة.","ref":"Il colloquio di lavoro è a Genova.","context":"","text":"Un incontro di lavoro a Ginevra.","ms":1842}
+{"id":264,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Genova.","ref":"مقابلة الشغل في جنوة.","context":"","text":"مقابلة العمل في جينوفا.","ms":1772}
+{"id":265,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في جنوة ليلتين.","ref":"Ho prenotato una camera a Genova per due notti.","context":"","text":"Ho prenotato una stanza a Genoa per due notti.","ms":2192}
+{"id":266,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Genova per due notti.","ref":"حجزت أوضة في جنوة ليلتين.","context":"","text":"حجزت غرفة في جينوفا لليلتين.","ms":2187}
+{"id":267,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في جنوة.","ref":"Mio fratello vive a Genova.","context":"","text":"Mio fratello vive a Ginevra.","ms":1188}
+{"id":268,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Genova.","ref":"أخويا ساكن في جنوة.","context":"","text":"أخي عايش في جينوفا.","ms":1598}
+{"id":269,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش جنوة.","ref":"La spedizione non è ancora arrivata a Genova.","context":"","text":"Il carico non è ancora arrivato a Genoa.","ms":1880}
+{"id":270,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Genova.","ref":"الشحنة لسه ماوصلتش جنوة.","context":"","text":"الشحنة ما وصلتش لجنوا بعد.","ms":1912}
+{"id":271,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية جنوة؟","ref":"Devo andare al Comune di Genova?","context":"","text":"Devo andare in un comune di Genoa?","ms":1430}
+{"id":272,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Genova?","ref":"لازم أروح بلدية جنوة؟","context":"","text":"لازم اروح لبلدية جينوا؟","ms":1568}
+{"id":273,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في جنوة؟","ref":"Dove si mangia bene a Genova?","context":"","text":"Dov' è un buon ristorante a Genova?","ms":1796}
+{"id":274,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Genova?","ref":"فين مطعم كويس في جنوة؟","context":"","text":"فين بتأكل كويس في جينوفا؟","ms":1814}
+{"id":275,"tag":"condition","from":"eg","to":"it","source":"لو وصلت جنوة كلمني.","ref":"Chiamami se arrivi a Genova.","context":"","text":"Se arrivi una genova, chiamiami.","ms":1905}
+{"id":276,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Genova.","ref":"لو وصلت جنوة كلمني.","context":"","text":"اتصل بي لو وصلت جينوفا.","ms":1862}
+{"id":277,"tag":"future","from":"eg","to":"it","source":"راجع من جنوة الأسبوع الجاي.","ref":"Torno da Genova la settimana prossima.","context":"","text":"Tornerà da Genoa la settimana prossima.","ms":1680}
+{"id":278,"tag":"future","from":"it","to":"eg","source":"Torno da Genova la settimana prossima.","ref":"راجع من جنوة الأسبوع الجاي.","context":"","text":"أنا عائد من جينوفا الأسبوع الجاي.","ms":1855}
+{"id":279,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في جنوة بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Genova, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremmo a Genoa, ma dopo aver chiamato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":6227}
+{"id":280,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Genova, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في جنوة بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في جينوفا، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":5456}
+{"id":281,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـنابولي؟","ref":"C’è un treno diretto per Napoli?","context":"","text":"C' è un treno diretto per Napoli?","ms":1588}
+{"id":282,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Napoli?","ref":"فيه قطر مباشر لـنابولي؟","context":"","text":"فيه قطار مباشر لناوليس؟","ms":1334}
+{"id":283,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في نابولي.","ref":"Il colloquio di lavoro è a Napoli.","context":"","text":"Un colloquio di lavoro a Napoli.","ms":1514}
+{"id":284,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Napoli.","ref":"مقابلة الشغل في نابولي.","context":"","text":"مقابلة العمل في نابولي.","ms":1131}
+{"id":285,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في نابولي ليلتين.","ref":"Ho prenotato una camera a Napoli per due notti.","context":"","text":"Ho prenotato una stanza a Napoli per due notti.","ms":1855}
+{"id":286,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Napoli per due notti.","ref":"حجزت أوضة في نابولي ليلتين.","context":"","text":"حجزت غرفه في نابولي لليلتين.","ms":2267}
+{"id":287,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في نابولي.","ref":"Mio fratello vive a Napoli.","context":"","text":"Mio fratello vive a Napoli.","ms":1437}
+{"id":288,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Napoli.","ref":"أخويا ساكن في نابولي.","context":"","text":"أخي عايش في نابولي.","ms":1542}
+{"id":289,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش نابولي.","ref":"La spedizione non è ancora arrivata a Napoli.","context":"","text":"Il carico non è ancora arrivato a Napoli.","ms":1791}
+{"id":290,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Napoli.","ref":"الشحنة لسه ماوصلتش نابولي.","context":"","text":"الشحنة ما وصلتش لنهابول.","ms":1969}
+{"id":291,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية نابولي؟","ref":"Devo andare al Comune di Napoli?","context":"","text":"Devo andare al Comune di Napoli?","ms":1552}
+{"id":292,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Napoli?","ref":"لازم أروح بلدية نابولي؟","context":"","text":"لازم اروح لبلدية نابولي؟","ms":1496}
+{"id":293,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في نابولي؟","ref":"Dove si mangia bene a Napoli?","context":"","text":"Dov' è un buon ristorante a Napoli?","ms":1787}
+{"id":294,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Napoli?","ref":"فين مطعم كويس في نابولي؟","context":"","text":"فين بتأكل كويس في نابولي؟","ms":1853}
+{"id":295,"tag":"condition","from":"eg","to":"it","source":"لو وصلت نابولي كلمني.","ref":"Chiamami se arrivi a Napoli.","context":"","text":"Se arrivi a Napoli, chiamiami.","ms":1832}
+{"id":296,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Napoli.","ref":"لو وصلت نابولي كلمني.","context":"","text":"اتصل بي لو وصلت لنافول.","ms":1754}
+{"id":297,"tag":"future","from":"eg","to":"it","source":"راجع من نابولي الأسبوع الجاي.","ref":"Torno da Napoli la settimana prossima.","context":"","text":"Tornerà da Napoli la settimana prossima.","ms":1580}
+{"id":298,"tag":"future","from":"it","to":"eg","source":"Torno da Napoli la settimana prossima.","ref":"راجع من نابولي الأسبوع الجاي.","context":"","text":"أنا عايتى من نابولي الأسبوع الجاي.","ms":1979}
+{"id":299,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في نابولي بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Napoli, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremo a Napoli, ma dopo aver contattato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":5643}
+{"id":300,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Napoli, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في نابولي بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في نابولي، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":5234}
+{"id":301,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـفلورنسا؟","ref":"C’è un treno diretto per Firenze?","context":"","text":"C' è un treno diretto per Firenze?","ms":1805}
+{"id":302,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Firenze?","ref":"فيه قطر مباشر لـفلورنسا؟","context":"","text":"فيه قطار مباشر لفلورنسا؟","ms":1407}
+{"id":303,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في فلورنسا.","ref":"Il colloquio di lavoro è a Firenze.","context":"","text":"Incontro per lavoro a Firenze.","ms":1185}
+{"id":304,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Firenze.","ref":"مقابلة الشغل في فلورنسا.","context":"","text":"مقابلة العمل في فلورنسا.","ms":1232}
+{"id":305,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في فلورنسا ليلتين.","ref":"Ho prenotato una camera a Firenze per due notti.","context":"","text":"Ho prenotato una stanza a Firenze per due notti.","ms":1944}
+{"id":306,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Firenze per due notti.","ref":"حجزت أوضة في فلورنسا ليلتين.","context":"","text":"حجزت غرفه في فلورنسا لليلتين.","ms":2165}
+{"id":307,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في فلورنسا.","ref":"Mio fratello vive a Firenze.","context":"","text":"Mio fratello vive a Firenze.","ms":1142}
+{"id":308,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Firenze.","ref":"أخويا ساكن في فلورنسا.","context":"","text":"أخي عايش في فلورنسا.","ms":1361}
+{"id":309,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش فلورنسا.","ref":"La spedizione non è ancora arrivata a Firenze.","context":"","text":"Il carico non è ancora arrivato a Firenze.","ms":1664}
+{"id":310,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Firenze.","ref":"الشحنة لسه ماوصلتش فلورنسا.","context":"","text":"الشفينة ما وصلتش لفلورنس بعد.","ms":1888}
+{"id":311,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية فلورنسا؟","ref":"Devo andare al Comune di Firenze?","context":"","text":"Devo andare in Comune di Firenze?","ms":1388}
+{"id":312,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Firenze?","ref":"لازم أروح بلدية فلورنسا؟","context":"","text":"لازم اروح لبلدية فلورنسا؟","ms":1478}
+{"id":313,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في فلورنسا؟","ref":"Dove si mangia bene a Firenze?","context":"","text":"Dov' è un buon ristorante a Firenze?","ms":1790}
+{"id":314,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Firenze?","ref":"فين مطعم كويس في فلورنسا؟","context":"","text":"فين بتأكل كويس في فلورنسا؟","ms":1737}
+{"id":315,"tag":"condition","from":"eg","to":"it","source":"لو وصلت فلورنسا كلمني.","ref":"Chiamami se arrivi a Firenze.","context":"","text":"Chiamami quando arrivi a Firenze.","ms":1441}
+{"id":316,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Firenze.","ref":"لو وصلت فلورنسا كلمني.","context":"","text":"اتصل بي لو وصلت فلورنس.","ms":1445}
+{"id":317,"tag":"future","from":"eg","to":"it","source":"راجع من فلورنسا الأسبوع الجاي.","ref":"Torno da Firenze la settimana prossima.","context":"","text":"Tornerà da Firenze la settimana prossima.","ms":1510}
+{"id":318,"tag":"future","from":"it","to":"eg","source":"Torno da Firenze la settimana prossima.","ref":"راجع من فلورنسا الأسبوع الجاي.","context":"","text":"أنا عائد من فلورنسا الأسبوع الجاي.","ms":1697}
+{"id":319,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في فلورنسا بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Firenze, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremmo a Firenze ma dopo aver chiamato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":5363}
+{"id":320,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Firenze, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في فلورنسا بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في فلورنسا، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":4960}
+{"id":321,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـبولونيا؟","ref":"C’è un treno diretto per Bologna?","context":"","text":"C'è un treno diretto per la Polonia?","ms":1641}
+{"id":322,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Bologna?","ref":"فيه قطر مباشر لـبولونيا؟","context":"","text":"فيه قطار مباشر لبلونيا؟","ms":1320}
+{"id":323,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في بولونيا.","ref":"Il colloquio di lavoro è a Bologna.","context":"","text":"Incontro di lavoro in Polonia.","ms":1139}
+{"id":324,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Bologna.","ref":"مقابلة الشغل في بولونيا.","context":"","text":"مقابلة العمل في بولونيا.","ms":1200}
+{"id":325,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في بولونيا ليلتين.","ref":"Ho prenotato una camera a Bologna per due notti.","context":"","text":"Ho prenotato una stanza in Polonia per due notti.","ms":1699}
+{"id":326,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Bologna per due notti.","ref":"حجزت أوضة في بولونيا ليلتين.","context":"","text":"حجزت غرفه في بولونيا لليلتين.","ms":2094}
+{"id":327,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في بولونيا.","ref":"Mio fratello vive a Bologna.","context":"","text":"Mio fratello vive in Polonia.","ms":1121}
+{"id":328,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Bologna.","ref":"أخويا ساكن في بولونيا.","context":"","text":"أخي عايش في بولونيا.","ms":1716}
+{"id":329,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش بولونيا.","ref":"La spedizione non è ancora arrivata a Bologna.","context":"","text":"Il carico non è ancora arrivato in Polonia.","ms":1666}
+{"id":330,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Bologna.","ref":"الشحنة لسه ماوصلتش بولونيا.","context":"","text":"الموفد ما وصلش لبلونيا بعد.","ms":1741}
+{"id":331,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية بولونيا؟","ref":"Devo andare al Comune di Bologna?","context":"","text":"Devo andare in Polonia?","ms":965}
+{"id":332,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Bologna?","ref":"لازم أروح بلدية بولونيا؟","context":"","text":"لازم اروح لبلدية بولونيا؟","ms":1529}
+{"id":333,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في بولونيا؟","ref":"Dove si mangia bene a Bologna?","context":"","text":"Dov'è un buon ristorante in Polonia?","ms":1614}
+{"id":334,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Bologna?","ref":"فين مطعم كويس في بولونيا؟","context":"","text":"فين بتأكل كويس في بولونيا؟","ms":1528}
+{"id":335,"tag":"condition","from":"eg","to":"it","source":"لو وصلت بولونيا كلمني.","ref":"Chiamami se arrivi a Bologna.","context":"","text":"Chiamami se arrivi in Polonia.","ms":1322}
+{"id":336,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Bologna.","ref":"لو وصلت بولونيا كلمني.","context":"","text":"اتصل بي لو وصلت لبلونيا.","ms":1507}
+{"id":337,"tag":"future","from":"eg","to":"it","source":"راجع من بولونيا الأسبوع الجاي.","ref":"Torno da Bologna la settimana prossima.","context":"","text":"Tornerà dalla Polonia la settimana prossima.","ms":1329}
+{"id":338,"tag":"future","from":"it","to":"eg","source":"Torno da Bologna la settimana prossima.","ref":"راجع من بولونيا الأسبوع الجاي.","context":"","text":"أنا عائد من بولونيا الأسبوع الجاي.","ms":1784}
+{"id":339,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في بولونيا بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Bologna, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremmo in Polonia, ma dopo aver chiamato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":6481}
+{"id":340,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Bologna, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في بولونيا بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في بولونيا، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":6023}
+{"id":341,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـفيرونا؟","ref":"C’è un treno diretto per Verona?","context":"","text":"C' è un treno diretto per Verona?","ms":1936}
+{"id":342,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Verona?","ref":"فيه قطر مباشر لـفيرونا؟","context":"","text":"فيه قطار للفيرونا؟","ms":1130}
+{"id":343,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في فيرونا.","ref":"Il colloquio di lavoro è a Verona.","context":"","text":"Un colloquio di lavoro a Verona.","ms":1433}
+{"id":344,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Verona.","ref":"مقابلة الشغل في فيرونا.","context":"","text":"مقابلة العمل في فيرونا.","ms":1815}
+{"id":345,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في فيرونا ليلتين.","ref":"Ho prenotato una camera a Verona per due notti.","context":"","text":"Ho prenotato una stanza a Verona per due notti.","ms":2200}
+{"id":346,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Verona per due notti.","ref":"حجزت أوضة في فيرونا ليلتين.","context":"","text":"حجزت غرفه في فيرونا لليلتين.","ms":2723}
+{"id":347,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في فيرونا.","ref":"Mio fratello vive a Verona.","context":"","text":"Mio fratello vive a Verona.","ms":1828}
+{"id":348,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Verona.","ref":"أخويا ساكن في فيرونا.","context":"","text":"أخي عايش في فيرونا.","ms":1505}
+{"id":349,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش فيرونا.","ref":"La spedizione non è ancora arrivata a Verona.","context":"","text":"Il carico non è ancora arrivato a Verona.","ms":1841}
+{"id":350,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Verona.","ref":"الشحنة لسه ماوصلتش فيرونا.","context":"","text":"الموفد ما وصلش لـ (فيرونا) بعد.","ms":2392}
+{"id":351,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية فيرونا؟","ref":"Devo andare al Comune di Verona?","context":"","text":"Devo andare in comune di Verona?","ms":1315}
+{"id":352,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Verona?","ref":"لازم أروح بلدية فيرونا؟","context":"","text":"لازم اروح للمدينة فيرونا؟","ms":1528}
+{"id":353,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في فيرونا؟","ref":"Dove si mangia bene a Verona?","context":"","text":"Dov' è un buon ristorante a Verona?","ms":1931}
+{"id":354,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Verona?","ref":"فين مطعم كويس في فيرونا؟","context":"","text":"فين بتأكل كويس في فيرونا؟","ms":1507}
+{"id":355,"tag":"condition","from":"eg","to":"it","source":"لو وصلت فيرونا كلمني.","ref":"Chiamami se arrivi a Verona.","context":"","text":"Se arrivi Verona, chiamiami.","ms":1431}
+{"id":356,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Verona.","ref":"لو وصلت فيرونا كلمني.","context":"","text":"اتصل بي لو وصلت فيرونا.","ms":1470}
+{"id":357,"tag":"future","from":"eg","to":"it","source":"راجع من فيرونا الأسبوع الجاي.","ref":"Torno da Verona la settimana prossima.","context":"","text":"Tornerà da Verona la settimana prossima.","ms":1436}
+{"id":358,"tag":"future","from":"it","to":"eg","source":"Torno da Verona la settimana prossima.","ref":"راجع من فيرونا الأسبوع الجاي.","context":"","text":"انا راجع لفرونا الاسبوع الجاي.","ms":2066}
+{"id":359,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في فيرونا بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Verona, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremo a Verona ma dopo aver chiamato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":10468}
+{"id":360,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Verona, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في فيرونا بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في فيرونا، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":6741}
+{"id":361,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـباري؟","ref":"C’è un treno diretto per Bari?","context":"","text":"C' è un treno diretto per Bari?","ms":1987}
+{"id":362,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Bari?","ref":"فيه قطر مباشر لـباري؟","context":"","text":"فيه قطار مباشر لبارى؟","ms":1593}
+{"id":363,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في باري.","ref":"Il colloquio di lavoro è a Bari.","context":"","text":"Un incontro di lavoro a Bar.","ms":1338}
+{"id":364,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Bari.","ref":"مقابلة الشغل في باري.","context":"","text":"مقابلة العمل في باري.","ms":971}
+{"id":365,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في باري ليلتين.","ref":"Ho prenotato una camera a Bari per due notti.","context":"","text":"Ho prenotato una stanza in un bar per due notti.","ms":1735}
+{"id":366,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Bari per due notti.","ref":"حجزت أوضة في باري ليلتين.","context":"","text":"حجزت غرفه في باري لليلتين.","ms":1935}
+{"id":367,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في باري.","ref":"Mio fratello vive a Bari.","context":"","text":"Mio fratello vive a Bari.","ms":945}
+{"id":368,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Bari.","ref":"أخويا ساكن في باري.","context":"","text":"أخي عايش في باري.","ms":1311}
+{"id":369,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش باري.","ref":"La spedizione non è ancora arrivata a Bari.","context":"","text":"Il carico non è ancora arrivato a Bari.","ms":1602}
+{"id":370,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Bari.","ref":"الشحنة لسه ماوصلتش باري.","context":"","text":"مش وصل الشحنة لسه لبارى.","ms":2186}
+{"id":371,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية باري؟","ref":"Devo andare al Comune di Bari?","context":"","text":"Devo andare al Comune di Bari?","ms":1696}
+{"id":372,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Bari?","ref":"لازم أروح بلدية باري؟","context":"","text":"لازم اروح لبلدية باري؟","ms":1456}
+{"id":373,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في باري؟","ref":"Dove si mangia bene a Bari?","context":"","text":"Dov'è un buon ristorante a Barri?","ms":1916}
+{"id":374,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Bari?","ref":"فين مطعم كويس في باري؟","context":"","text":"فين بتأكل كويس في باري؟","ms":1332}
+{"id":375,"tag":"condition","from":"eg","to":"it","source":"لو وصلت باري كلمني.","ref":"Chiamami se arrivi a Bari.","context":"","text":"Chiamami quando arrivi Barry.","ms":1408}
+{"id":376,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Bari.","ref":"لو وصلت باري كلمني.","context":"","text":"اتصل بي لو وصلت لبارى.","ms":1545}
+{"id":377,"tag":"future","from":"eg","to":"it","source":"راجع من باري الأسبوع الجاي.","ref":"Torno da Bari la settimana prossima.","context":"","text":"Tornerà da Bari la settimana prossima.","ms":1275}
+{"id":378,"tag":"future","from":"it","to":"eg","source":"Torno da Bari la settimana prossima.","ref":"راجع من باري الأسبوع الجاي.","context":"","text":"أنا رح أعود من باري الأسبوع المقبل.","ms":1549}
+{"id":379,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في باري بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Bari, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremmo a Barre ma dopo aver contattato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è ancora un nuovo appuntamento.","ms":5793}
+{"id":380,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Bari, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في باري بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في باري، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":5002}
+{"id":381,"tag":"travel","from":"eg","to":"it","source":"فيه قطر مباشر لـبارما؟","ref":"C’è un treno diretto per Parma?","context":"","text":"C' è un treno diretto per Parma?","ms":1869}
+{"id":382,"tag":"travel","from":"it","to":"eg","source":"C’è un treno diretto per Parma?","ref":"فيه قطر مباشر لـبارما؟","context":"","text":"فيه قطار مباشر لبارما؟","ms":1251}
+{"id":383,"tag":"work","from":"eg","to":"it","source":"مقابلة الشغل في بارما.","ref":"Il colloquio di lavoro è a Parma.","context":"","text":"Un colloquio di lavoro a Parma.","ms":1549}
+{"id":384,"tag":"work","from":"it","to":"eg","source":"Il colloquio di lavoro è a Parma.","ref":"مقابلة الشغل في بارما.","context":"","text":"مقابلة العمل في بارما.","ms":1132}
+{"id":385,"tag":"hotel","from":"eg","to":"it","source":"حجزت أوضة في بارما ليلتين.","ref":"Ho prenotato una camera a Parma per due notti.","context":"","text":"Ho prenotato una camera a Parma per due notti.","ms":2039}
+{"id":386,"tag":"hotel","from":"it","to":"eg","source":"Ho prenotato una camera a Parma per due notti.","ref":"حجزت أوضة في بارما ليلتين.","context":"","text":"حجزت غرفه في بارما لليلتين.","ms":2222}
+{"id":387,"tag":"family","from":"eg","to":"it","source":"أخويا ساكن في بارما.","ref":"Mio fratello vive a Parma.","context":"","text":"Mio fratello vive a Parma.","ms":1073}
+{"id":388,"tag":"family","from":"it","to":"eg","source":"Mio fratello vive a Parma.","ref":"أخويا ساكن في بارما.","context":"","text":"أخي عايش في بارما.","ms":1515}
+{"id":389,"tag":"shipping","from":"eg","to":"it","source":"الشحنة لسه ماوصلتش بارما.","ref":"La spedizione non è ancora arrivata a Parma.","context":"","text":"Il carico non è ancora arrivato in Parma.","ms":1779}
+{"id":390,"tag":"shipping","from":"it","to":"eg","source":"La spedizione non è ancora arrivata a Parma.","ref":"الشحنة لسه ماوصلتش بارما.","context":"","text":"الشحنة ما وصلتش لبارما بعد.","ms":2001}
+{"id":391,"tag":"official","from":"eg","to":"it","source":"لازم أروح بلدية بارما؟","ref":"Devo andare al Comune di Parma?","context":"","text":"Devo andare in Parma?","ms":963}
+{"id":392,"tag":"official","from":"it","to":"eg","source":"Devo andare al Comune di Parma?","ref":"لازم أروح بلدية بارما؟","context":"","text":"لازم اروح لبلدية بارما؟","ms":1526}
+{"id":393,"tag":"restaurant","from":"eg","to":"it","source":"فين مطعم كويس في بارما؟","ref":"Dove si mangia bene a Parma?","context":"","text":"Dov' è un buon ristorante a Parma?","ms":1891}
+{"id":394,"tag":"restaurant","from":"it","to":"eg","source":"Dove si mangia bene a Parma?","ref":"فين مطعم كويس في بارما؟","context":"","text":"فين بتأكل كويس في بارما؟","ms":1950}
+{"id":395,"tag":"condition","from":"eg","to":"it","source":"لو وصلت بارما كلمني.","ref":"Chiamami se arrivi a Parma.","context":"","text":"Chiamami quando arrivi a Parma.","ms":1791}
+{"id":396,"tag":"condition","from":"it","to":"eg","source":"Chiamami se arrivi a Parma.","ref":"لو وصلت بارما كلمني.","context":"","text":"اتصل بي لو وصلت لبارما.","ms":1768}
+{"id":397,"tag":"future","from":"eg","to":"it","source":"راجع من بارما الأسبوع الجاي.","ref":"Torno da Parma la settimana prossima.","context":"","text":"Tornerà da Parma la settimana prossima.","ms":1859}
+{"id":398,"tag":"future","from":"it","to":"eg","source":"Torno da Parma la settimana prossima.","ref":"راجع من بارما الأسبوع الجاي.","context":"","text":"أنا عائد من بارما الأسبوع المقبل.","ms":1832}
+{"id":399,"tag":"long","from":"eg","to":"it","source":"كنت فاكر إننا هنتقابل في بارما بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","ref":"Pensavo che ci saremmo visti a Parma, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","context":"","text":"Pensavo che ci incontreremmo a Parma, ma dopo aver chiamato l'ufficio mi hanno detto che l'incontro era stato cancellato e non c'è stato un nuovo appuntamento.","ms":6359}
+{"id":400,"tag":"long","from":"it","to":"eg","source":"Pensavo che ci saremmo visti a Parma, ma quando ho chiamato l’ufficio mi hanno detto che la riunione è stata annullata e non c’è ancora una nuova data.","ref":"كنت فاكر إننا هنتقابل في بارما بس بعد ما كلمت المكتب قالوا لي إن الاجتماع اتلغى ولسه مفيش ميعاد جديد.","context":"","text":"كنت اعتقد اننا سنلاقي في بارما، بس لما اتصلت بالمكتب قالوا لي ان الاجتماع قد تم إلغاءه و ما كان هناك تاريخ جديد بعد.","ms":5781}
+{"id":401,"tag":"price","from":"eg","to":"it","source":"الخصم 12 يورو.","ref":"Lo sconto è di 12 euro.","context":"","text":"Il sconto è di 12 euro.","ms":1714}
+{"id":402,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 12 euro.","ref":"الخصم 12 يورو.","context":"","text":"خصم 12 يورو.","ms":1211}
+{"id":403,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 12 يورو.","ref":"Non ho ancora ricevuto il bonifico di 12 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 12 euro.","ms":1523}
+{"id":404,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 12 euro.","ref":"لسه ما استلمتش تحويل 12 يورو.","context":"","text":"انا ما حصلش على تحويل 12 يورو بعد.","ms":2138}
+{"id":405,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 12 مل.","ref":"Sulla confezione c’è scritto 12 ml.","context":"","text":"Sul contenitore c'è scritto 12 ml.","ms":1735}
+{"id":406,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 12 ml.","ref":"على العلبة مكتوب 12 مل.","context":"","text":"على العلبة كتب 12 ml.","ms":1599}
+{"id":407,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-12 مش FE-13.","ref":"Il codice è FE-12, non FE-13.","context":"","text":"Il codice di richiesta FE-12 non FE-13.","ms":1943}
+{"id":408,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-12, non FE-13.","ref":"كود الطلب FE-12 مش FE-13.","context":"","text":"الرمز ده FE-12 مش FE-13.","ms":1352}
+{"id":409,"tag":"price","from":"eg","to":"it","source":"الخصم 16 يورو.","ref":"Lo sconto è di 16 euro.","context":"","text":"Il sconto è di 16 euro.","ms":1376}
+{"id":410,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 16 euro.","ref":"الخصم 16 يورو.","context":"","text":"خصم 16 يورو.","ms":1151}
+{"id":411,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 16 يورو.","ref":"Non ho ancora ricevuto il bonifico di 16 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 16 euro.","ms":1889}
+{"id":412,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 16 euro.","ref":"لسه ما استلمتش تحويل 16 يورو.","context":"","text":"انا ما حصلش على تحويل 16 يورو بعد.","ms":2091}
+{"id":413,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 16 مل.","ref":"Sulla confezione c’è scritto 16 ml.","context":"","text":"Sul contenitore c'è scritto 16 ml.","ms":1722}
+{"id":414,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 16 ml.","ref":"على العلبة مكتوب 16 مل.","context":"","text":"كتب على العلبة 16 ml.","ms":1397}
+{"id":415,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-16 مش FE-17.","ref":"Il codice è FE-16, non FE-17.","context":"","text":"Il codice di richiesta è FE-16 non FE-17.","ms":1724}
+{"id":416,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-16, non FE-17.","ref":"كود الطلب FE-16 مش FE-17.","context":"","text":"الرمز ده FE-16, مش FE-17.","ms":1510}
+{"id":417,"tag":"price","from":"eg","to":"it","source":"الخصم 27 يورو.","ref":"Lo sconto è di 27 euro.","context":"","text":"Il sconto è di 27 euro.","ms":1295}
+{"id":418,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 27 euro.","ref":"الخصم 27 يورو.","context":"","text":"خصم 27 يورو.","ms":1030}
+{"id":419,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 27 يورو.","ref":"Non ho ancora ricevuto il bonifico di 27 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 27 euro.","ms":1708}
+{"id":420,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 27 euro.","ref":"لسه ما استلمتش تحويل 27 يورو.","context":"","text":"انا ما حصلش على تحويل 27 يورو بعد.","ms":2162}
+{"id":421,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 27 مل.","ref":"Sulla confezione c’è scritto 27 ml.","context":"","text":"Sul contenitore c'è scritto 27 ml.","ms":1567}
+{"id":422,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 27 ml.","ref":"على العلبة مكتوب 27 مل.","context":"","text":"على العلبة كتب 27 ميل.","ms":1577}
+{"id":423,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-27 مش FE-28.","ref":"Il codice è FE-27, non FE-28.","context":"","text":"Il codice di richiesta FE-27 non FE-28.","ms":1544}
+{"id":424,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-27, non FE-28.","ref":"كود الطلب FE-27 مش FE-28.","context":"","text":"الرمز هو FE-27, مش FE-28.","ms":1418}
+{"id":425,"tag":"price","from":"eg","to":"it","source":"الخصم 34 يورو.","ref":"Lo sconto è di 34 euro.","context":"","text":"Il sconto è di 34 euro.","ms":1261}
+{"id":426,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 34 euro.","ref":"الخصم 34 يورو.","context":"","text":"الخصم 34 يورو.","ms":1183}
+{"id":427,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 34 يورو.","ref":"Non ho ancora ricevuto il bonifico di 34 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 34 euro.","ms":1732}
+{"id":428,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 34 euro.","ref":"لسه ما استلمتش تحويل 34 يورو.","context":"","text":"انا ما حصلش على تحويل 34 يورو بعد.","ms":2344}
+{"id":429,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 34 مل.","ref":"Sulla confezione c’è scritto 34 ml.","context":"","text":"Sul contenitore c'è scritto 34 mil.","ms":1590}
+{"id":430,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 34 ml.","ref":"على العلبة مكتوب 34 مل.","context":"","text":"على العلبة كتب 34 ml.","ms":1303}
+{"id":431,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-34 مش FE-35.","ref":"Il codice è FE-34, non FE-35.","context":"","text":"Il codice di richiesta è FE-34 non FE-35.","ms":1641}
+{"id":432,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-34, non FE-35.","ref":"كود الطلب FE-34 مش FE-35.","context":"","text":"الرمز هو FE-34، مش FE-35.","ms":1801}
+{"id":433,"tag":"price","from":"eg","to":"it","source":"الخصم 48 يورو.","ref":"Lo sconto è di 48 euro.","context":"","text":"Il sconto è di 48 euro.","ms":1607}
+{"id":434,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 48 euro.","ref":"الخصم 48 يورو.","context":"","text":"الخصم 48 يورو.","ms":1298}
+{"id":435,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 48 يورو.","ref":"Non ho ancora ricevuto il bonifico di 48 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 48 euro.","ms":2150}
+{"id":436,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 48 euro.","ref":"لسه ما استلمتش تحويل 48 يورو.","context":"","text":"انا ما حصلش على تحويل 48 يورو بعد.","ms":2316}
+{"id":437,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 48 مل.","ref":"Sulla confezione c’è scritto 48 ml.","context":"","text":"Sul contenitore c'è scritto 48 ml.","ms":1785}
+{"id":438,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 48 ml.","ref":"على العلبة مكتوب 48 مل.","context":"","text":"على العلبة كتب 48 ملي.","ms":1748}
+{"id":439,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-48 مش FE-49.","ref":"Il codice è FE-48, non FE-49.","context":"","text":"Il codice di richiesta FE-48 non FE-49.","ms":1834}
+{"id":440,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-48, non FE-49.","ref":"كود الطلب FE-48 مش FE-49.","context":"","text":"الرمز ده FE-48 مش FE-49.","ms":1634}
+{"id":441,"tag":"price","from":"eg","to":"it","source":"الخصم 51 يورو.","ref":"Lo sconto è di 51 euro.","context":"","text":"Il sconto è di 51 euro.","ms":1403}
+{"id":442,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 51 euro.","ref":"الخصم 51 يورو.","context":"","text":"الخصم 51 يورو.","ms":1555}
+{"id":443,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 51 يورو.","ref":"Non ho ancora ricevuto il bonifico di 51 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 51 euro.","ms":2153}
+{"id":444,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 51 euro.","ref":"لسه ما استلمتش تحويل 51 يورو.","context":"","text":"انا ما حصلتش على تحويل 51 يورو.","ms":1724}
+{"id":445,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 51 مل.","ref":"Sulla confezione c’è scritto 51 ml.","context":"","text":"Sul contenitore c'è scritto 51 ml.","ms":1776}
+{"id":446,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 51 ml.","ref":"على العلبة مكتوب 51 مل.","context":"","text":"على العلبة كتبت 51 ميل.","ms":1633}
+{"id":447,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-51 مش FE-52.","ref":"Il codice è FE-51, non FE-52.","context":"","text":"Il codice di richiesta FE-51 non FE-52.","ms":1839}
+{"id":448,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-51, non FE-52.","ref":"كود الطلب FE-51 مش FE-52.","context":"","text":"الرمز ده FE-51، مش FE-52.","ms":2451}
+{"id":449,"tag":"price","from":"eg","to":"it","source":"الخصم 60 يورو.","ref":"Lo sconto è di 60 euro.","context":"","text":"Il sconto è di 60 euro.","ms":1249}
+{"id":450,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 60 euro.","ref":"الخصم 60 يورو.","context":"","text":"الخصم هو 60 يورو.","ms":1636}
+{"id":451,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 60 يورو.","ref":"Non ho ancora ricevuto il bonifico di 60 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 60 euro.","ms":1613}
+{"id":452,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 60 euro.","ref":"لسه ما استلمتش تحويل 60 يورو.","context":"","text":"انا ما حصلش على تحويل ال60 يورو بعد.","ms":1997}
+{"id":453,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 60 مل.","ref":"Sulla confezione c’è scritto 60 ml.","context":"","text":"Sul contenitore c'è scritto 60 ml.","ms":1494}
+{"id":454,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 60 ml.","ref":"على العلبة مكتوب 60 مل.","context":"","text":"على العلبة كتبت 60 ميل.","ms":1432}
+{"id":455,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-60 مش FE-61.","ref":"Il codice è FE-60, non FE-61.","context":"","text":"Il codice di richiesta è FE-60 non FE-61.","ms":1536}
+{"id":456,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-60, non FE-61.","ref":"كود الطلب FE-60 مش FE-61.","context":"","text":"الرمز ده FE-60, مش FE-61.","ms":1442}
+{"id":457,"tag":"price","from":"eg","to":"it","source":"الخصم 78 يورو.","ref":"Lo sconto è di 78 euro.","context":"","text":"Il sconto è di 78 euro.","ms":1176}
+{"id":458,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 78 euro.","ref":"الخصم 78 يورو.","context":"","text":"الخصم 78 يورو.","ms":1025}
+{"id":459,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 78 يورو.","ref":"Non ho ancora ricevuto il bonifico di 78 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 78 euro.","ms":1608}
+{"id":460,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 78 euro.","ref":"لسه ما استلمتش تحويل 78 يورو.","context":"","text":"ما حصلتش على تحويل 78 يورو.","ms":1612}
+{"id":461,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 78 مل.","ref":"Sulla confezione c’è scritto 78 ml.","context":"","text":"Sul contenitore c'è scritto 78 mil.","ms":1455}
+{"id":462,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 78 ml.","ref":"على العلبة مكتوب 78 مل.","context":"","text":"على العلبة كتب 78 ميل.","ms":1515}
+{"id":463,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-78 مش FE-79.","ref":"Il codice è FE-78, non FE-79.","context":"","text":"Il codice di richiesta FE-78 non FE-79.","ms":1569}
+{"id":464,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-78, non FE-79.","ref":"كود الطلب FE-78 مش FE-79.","context":"","text":"الرمز ده FE-78، مش FE-79.","ms":1688}
+{"id":465,"tag":"price","from":"eg","to":"it","source":"الخصم 83 يورو.","ref":"Lo sconto è di 83 euro.","context":"","text":"Il sconto è di 83 euro.","ms":1381}
+{"id":466,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 83 euro.","ref":"الخصم 83 يورو.","context":"","text":"الخصم بتبلغ 83 يورو.","ms":1413}
+{"id":467,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 83 يورو.","ref":"Non ho ancora ricevuto il bonifico di 83 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 83 euro.","ms":1593}
+{"id":468,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 83 euro.","ref":"لسه ما استلمتش تحويل 83 يورو.","context":"","text":"ما حصلتش على تحويل 83 يورو.","ms":1510}
+{"id":469,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 83 مل.","ref":"Sulla confezione c’è scritto 83 ml.","context":"","text":"Sul contenitore c'è scritto 83 mil.","ms":1409}
+{"id":470,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 83 ml.","ref":"على العلبة مكتوب 83 مل.","context":"","text":"على العلبة كتب 83 ميل.","ms":1405}
+{"id":471,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-83 مش FE-84.","ref":"Il codice è FE-83, non FE-84.","context":"","text":"Il codice di richiesta FE-83 non FE-84.","ms":1625}
+{"id":472,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-83, non FE-84.","ref":"كود الطلب FE-83 مش FE-84.","context":"","text":"الرمز هو FE-83، مش FE-84.","ms":1538}
+{"id":473,"tag":"price","from":"eg","to":"it","source":"الخصم 99 يورو.","ref":"Lo sconto è di 99 euro.","context":"","text":"Il sconto è di 99 euro.","ms":1207}
+{"id":474,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 99 euro.","ref":"الخصم 99 يورو.","context":"","text":"تخفيض 99 يورو.","ms":1183}
+{"id":475,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 99 يورو.","ref":"Non ho ancora ricevuto il bonifico di 99 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 99 euro.","ms":1723}
+{"id":476,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 99 euro.","ref":"لسه ما استلمتش تحويل 99 يورو.","context":"","text":"انا ما حصلش على تحويل 99 يورو بعد.","ms":2295}
+{"id":477,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 99 مل.","ref":"Sulla confezione c’è scritto 99 ml.","context":"","text":"Sul contenitore c'è scritto 99 ml.","ms":1627}
+{"id":478,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 99 ml.","ref":"على العلبة مكتوب 99 مل.","context":"","text":"كتب على العلبة 99 ml.","ms":1355}
+{"id":479,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-99 مش FE-100.","ref":"Il codice è FE-99, non FE-100.","context":"","text":"Il codice di richiesta FE-99 non è FE-100.","ms":1731}
+{"id":480,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-99, non FE-100.","ref":"كود الطلب FE-99 مش FE-100.","context":"","text":"الرمز هو FE-99، مش FE-100.","ms":1804}
+{"id":481,"tag":"price","from":"eg","to":"it","source":"الخصم 102 يورو.","ref":"Lo sconto è di 102 euro.","context":"","text":"Il sconto è di 102 euro.","ms":1295}
+{"id":482,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 102 euro.","ref":"الخصم 102 يورو.","context":"","text":"خصم 102 يورو.","ms":1126}
+{"id":483,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 102 يورو.","ref":"Non ho ancora ricevuto il bonifico di 102 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 102 euro.","ms":1832}
+{"id":484,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 102 euro.","ref":"لسه ما استلمتش تحويل 102 يورو.","context":"","text":"انا ما حصلش على تحويل 102 يورو.","ms":1863}
+{"id":485,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 102 مل.","ref":"Sulla confezione c’è scritto 102 ml.","context":"","text":"Sul contenitore c'è scritto 102 mil.","ms":1515}
+{"id":486,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 102 ml.","ref":"على العلبة مكتوب 102 مل.","context":"","text":"على العلبة كتب عليها 102 ملي.","ms":1629}
+{"id":487,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-102 مش FE-103.","ref":"Il codice è FE-102, non FE-103.","context":"","text":"Il codice di richiesta FE-102 non è FE-103.","ms":1731}
+{"id":488,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-102, non FE-103.","ref":"كود الطلب FE-102 مش FE-103.","context":"","text":"الرمز هو FE-102 مش FE-103.","ms":1493}
+{"id":489,"tag":"price","from":"eg","to":"it","source":"الخصم 115 يورو.","ref":"Lo sconto è di 115 euro.","context":"","text":"Il sconto è di 115 euro.","ms":1214}
+{"id":490,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 115 euro.","ref":"الخصم 115 يورو.","context":"","text":"الخصم هو 115 يورو.","ms":1192}
+{"id":491,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 115 يورو.","ref":"Non ho ancora ricevuto il bonifico di 115 euro.","context":"","text":"Non ho ancora ricevuto un bonifico di 115 euro.","ms":1639}
+{"id":492,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 115 euro.","ref":"لسه ما استلمتش تحويل 115 يورو.","context":"","text":"ما حصلتش على تحويل 115 يورو.","ms":1603}
+{"id":493,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 115 مل.","ref":"Sulla confezione c’è scritto 115 ml.","context":"","text":"Sul contenitore c'è scritto 115 ml.","ms":1474}
+{"id":494,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 115 ml.","ref":"على العلبة مكتوب 115 مل.","context":"","text":"على العلبة كتب 115 ميل.","ms":1457}
+{"id":495,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-115 مش FE-116.","ref":"Il codice è FE-115, non FE-116.","context":"","text":"Il codice di richiesta FE-115 non è FE-116.","ms":1808}
+{"id":496,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-115, non FE-116.","ref":"كود الطلب FE-115 مش FE-116.","context":"","text":"الرمز ده FE-115, مش FE-116.","ms":1559}
+{"id":497,"tag":"price","from":"eg","to":"it","source":"الخصم 230 يورو.","ref":"Lo sconto è di 230 euro.","context":"","text":"Il sconto è di 230 euro.","ms":1225}
+{"id":498,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 230 euro.","ref":"الخصم 230 يورو.","context":"","text":"تخفيض 230 يورو.","ms":1127}
+{"id":499,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 230 يورو.","ref":"Non ho ancora ricevuto il bonifico di 230 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 230 euro.","ms":1639}
+{"id":500,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 230 euro.","ref":"لسه ما استلمتش تحويل 230 يورو.","context":"","text":"انا ما حصلتش على ترانسفورت 230 يورو.","ms":1926}
+{"id":501,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 230 مل.","ref":"Sulla confezione c’è scritto 230 ml.","context":"","text":"Sul contenitore c'è scritto 230 ml.","ms":1345}
+{"id":502,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 230 ml.","ref":"على العلبة مكتوب 230 مل.","context":"","text":"على العلبة كتب 230 ml.","ms":1487}
+{"id":503,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-230 مش FE-231.","ref":"Il codice è FE-230, non FE-231.","context":"","text":"Il codice di richiesta FE-230 non FE-231.","ms":1543}
+{"id":504,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-230, non FE-231.","ref":"كود الطلب FE-230 مش FE-231.","context":"","text":"الرمز ده FE-230، مش FE-231.","ms":1525}
+{"id":505,"tag":"price","from":"eg","to":"it","source":"الخصم 375 يورو.","ref":"Lo sconto è di 375 euro.","context":"","text":"Il sconto è di 375 euro.","ms":1315}
+{"id":506,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 375 euro.","ref":"الخصم 375 يورو.","context":"","text":"الخصم هو 375 يورو.","ms":1434}
+{"id":507,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 375 يورو.","ref":"Non ho ancora ricevuto il bonifico di 375 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 375 euro.","ms":1898}
+{"id":508,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 375 euro.","ref":"لسه ما استلمتش تحويل 375 يورو.","context":"","text":"انا ما حصلش على تحويل 375 يورو بعد.","ms":2069}
+{"id":509,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 375 مل.","ref":"Sulla confezione c’è scritto 375 ml.","context":"","text":"Sul contenitore c'è scritto 375 mil.","ms":1629}
+{"id":510,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 375 ml.","ref":"على العلبة مكتوب 375 مل.","context":"","text":"على العلبة كتب 375 ml.","ms":1417}
+{"id":511,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-375 مش FE-376.","ref":"Il codice è FE-375, non FE-376.","context":"","text":"Il codice di richiesta FE-375 non è FE-376.","ms":1775}
+{"id":512,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-375, non FE-376.","ref":"كود الطلب FE-375 مش FE-376.","context":"","text":"الرمز ده FE-375, مش FE-376.","ms":1720}
+{"id":513,"tag":"price","from":"eg","to":"it","source":"الخصم 490 يورو.","ref":"Lo sconto è di 490 euro.","context":"","text":"Il sconto è di 490 euro.","ms":1311}
+{"id":514,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 490 euro.","ref":"الخصم 490 يورو.","context":"","text":"خصم 490 يورو.","ms":1081}
+{"id":515,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 490 يورو.","ref":"Non ho ancora ricevuto il bonifico di 490 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 490 euro.","ms":1952}
+{"id":516,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 490 euro.","ref":"لسه ما استلمتش تحويل 490 يورو.","context":"","text":"انا ما حصلش على تحويل 490 يورو.","ms":1993}
+{"id":517,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 490 مل.","ref":"Sulla confezione c’è scritto 490 ml.","context":"","text":"Sul contenitore c'è scritto 490 mil.","ms":1757}
+{"id":518,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 490 ml.","ref":"على العلبة مكتوب 490 مل.","context":"","text":"على العلبة كتب 490 ml.","ms":1710}
+{"id":519,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-490 مش FE-491.","ref":"Il codice è FE-490, non FE-491.","context":"","text":"Il codice di richiesta FE-490 non FE-491.","ms":2091}
+{"id":520,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-490, non FE-491.","ref":"كود الطلب FE-490 مش FE-491.","context":"","text":"الرمز ده FE-490، مش FE-491.","ms":1688}
+{"id":521,"tag":"price","from":"eg","to":"it","source":"الخصم 525 يورو.","ref":"Lo sconto è di 525 euro.","context":"","text":"Il sconto è di 525 euro.","ms":1491}
+{"id":522,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 525 euro.","ref":"الخصم 525 يورو.","context":"","text":"تخفيض 525 يورو.","ms":1414}
+{"id":523,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 525 يورو.","ref":"Non ho ancora ricevuto il bonifico di 525 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 525 euro.","ms":1910}
+{"id":524,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 525 euro.","ref":"لسه ما استلمتش تحويل 525 يورو.","context":"","text":"انا ما حصلتش على ترانسفورت 525 يورو.","ms":2286}
+{"id":525,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 525 مل.","ref":"Sulla confezione c’è scritto 525 ml.","context":"","text":"Sul contenitore c'è scritto 525 mil.","ms":1905}
+{"id":526,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 525 ml.","ref":"على العلبة مكتوب 525 مل.","context":"","text":"على العلبة كتبت 525 ملي.","ms":1902}
+{"id":527,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-525 مش FE-526.","ref":"Il codice è FE-525, non FE-526.","context":"","text":"Il codice di richiesta FE-525 non FE-526.","ms":2016}
+{"id":528,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-525, non FE-526.","ref":"كود الطلب FE-525 مش FE-526.","context":"","text":"الرمز ده FE-525, مش FE-526.","ms":1854}
+{"id":529,"tag":"price","from":"eg","to":"it","source":"الخصم 650 يورو.","ref":"Lo sconto è di 650 euro.","context":"","text":"Il sconto è di 650 euro.","ms":1360}
+{"id":530,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 650 euro.","ref":"الخصم 650 يورو.","context":"","text":"الخصم هو 650 يورو.","ms":1305}
+{"id":531,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 650 يورو.","ref":"Non ho ancora ricevuto il bonifico di 650 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 650 euro.","ms":1871}
+{"id":532,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 650 euro.","ref":"لسه ما استلمتش تحويل 650 يورو.","context":"","text":"انا ما حصلش على تحويل 650 يورو.","ms":1961}
+{"id":533,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 650 مل.","ref":"Sulla confezione c’è scritto 650 ml.","context":"","text":"Sul cartone c'è scritto 650 ml.","ms":1628}
+{"id":534,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 650 ml.","ref":"على العلبة مكتوب 650 مل.","context":"","text":"على العلبة كتبت 650 ملي.","ms":1520}
+{"id":535,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-650 مش FE-651.","ref":"Il codice è FE-650, non FE-651.","context":"","text":"Il codice di richiesta FE-650 non FE-651.","ms":1598}
+{"id":536,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-650, non FE-651.","ref":"كود الطلب FE-650 مش FE-651.","context":"","text":"الرمز ده FE-650, مش FE-651.","ms":1879}
+{"id":537,"tag":"price","from":"eg","to":"it","source":"الخصم 800 يورو.","ref":"Lo sconto è di 800 euro.","context":"","text":"Il sconto è di 800 euro.","ms":1420}
+{"id":538,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 800 euro.","ref":"الخصم 800 يورو.","context":"","text":"الخصم هو 800 يورو.","ms":1163}
+{"id":539,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 800 يورو.","ref":"Non ho ancora ricevuto il bonifico di 800 euro.","context":"","text":"Non ho ancora ricevuto il bonifico di 800 euro.","ms":1733}
+{"id":540,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 800 euro.","ref":"لسه ما استلمتش تحويل 800 يورو.","context":"","text":"انا ما حصلتش على ترسيف 800 يورو.","ms":1852}
+{"id":541,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 800 مل.","ref":"Sulla confezione c’è scritto 800 ml.","context":"","text":"Sul contenitore c'è scritto 800 ml.","ms":1408}
+{"id":542,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 800 ml.","ref":"على العلبة مكتوب 800 مل.","context":"","text":"على العلبة كتب 800 ميل.","ms":1616}
+{"id":543,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-800 مش FE-801.","ref":"Il codice è FE-800, non FE-801.","context":"","text":"Il codice di richiesta FE-800 non FE-801.","ms":1537}
+{"id":544,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-800, non FE-801.","ref":"كود الطلب FE-800 مش FE-801.","context":"","text":"الرمز ده FE-800, مش FE-801.","ms":1432}
+{"id":545,"tag":"price","from":"eg","to":"it","source":"الخصم 910 يورو.","ref":"Lo sconto è di 910 euro.","context":"","text":"Il sconto è di 910 euro.","ms":1278}
+{"id":546,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 910 euro.","ref":"الخصم 910 يورو.","context":"","text":"خصم 910 يورو.","ms":1081}
+{"id":547,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 910 يورو.","ref":"Non ho ancora ricevuto il bonifico di 910 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 910 euro.","ms":1683}
+{"id":548,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 910 euro.","ref":"لسه ما استلمتش تحويل 910 يورو.","context":"","text":"ما حصلتش على ترسيف 910 يورو.","ms":1794}
+{"id":549,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 910 مل.","ref":"Sulla confezione c’è scritto 910 ml.","context":"","text":"Sul contenitore c'è scritto 910 mil.","ms":1520}
+{"id":550,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 910 ml.","ref":"على العلبة مكتوب 910 مل.","context":"","text":"على العلبة كتب 910 ml.","ms":1426}
+{"id":551,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-910 مش FE-911.","ref":"Il codice è FE-910, non FE-911.","context":"","text":"Il codice di richiesta FE-910 non FE-911.","ms":1571}
+{"id":552,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-910, non FE-911.","ref":"كود الطلب FE-910 مش FE-911.","context":"","text":"الرمز ده FE-910, مش FE-911.","ms":1449}
+{"id":553,"tag":"price","from":"eg","to":"it","source":"الخصم 1300 يورو.","ref":"Lo sconto è di 1300 euro.","context":"","text":"Il sconto è di 1300 euro.","ms":1139}
+{"id":554,"tag":"price","from":"it","to":"eg","source":"Lo sconto è di 1300 euro.","ref":"الخصم 1300 يورو.","context":"","text":"تخفيض 1300 يورو.","ms":1045}
+{"id":555,"tag":"bank","from":"eg","to":"it","source":"لسه ما استلمتش تحويل 1300 يورو.","ref":"Non ho ancora ricevuto il bonifico di 1300 euro.","context":"","text":"Non ho ancora ricevuto il trasferimento di 1300 euro.","ms":1468}
+{"id":556,"tag":"bank","from":"it","to":"eg","source":"Non ho ancora ricevuto il bonifico di 1300 euro.","ref":"لسه ما استلمتش تحويل 1300 يورو.","context":"","text":"انا ما حصلش على تحويل 1300 يورو.","ms":1614}
+{"id":557,"tag":"pharmacy","from":"eg","to":"it","source":"على العلبة مكتوب 1300 مل.","ref":"Sulla confezione c’è scritto 1300 ml.","context":"","text":"Sul contenitore c'è scritto 1300 mil.","ms":1430}
+{"id":558,"tag":"pharmacy","from":"it","to":"eg","source":"Sulla confezione c’è scritto 1300 ml.","ref":"على العلبة مكتوب 1300 مل.","context":"","text":"على العلبة كتبت 1300 ملي.","ms":1412}
+{"id":559,"tag":"code","from":"eg","to":"it","source":"كود الطلب FE-1300 مش FE-1301.","ref":"Il codice è FE-1300, non FE-1301.","context":"","text":"Il codice di richiesta FE-1300 non FE-1301.","ms":1645}
+{"id":560,"tag":"code","from":"it","to":"eg","source":"Il codice è FE-1300, non FE-1301.","ref":"كود الطلب FE-1300 مش FE-1301.","context":"","text":"الرمز ده FE-1300، مش FE-1301.","ms":1683}
