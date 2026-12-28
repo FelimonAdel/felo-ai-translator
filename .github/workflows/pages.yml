@@ -1,0 +1,57 @@
+name: Test and publish FELO
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: felo-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+        env:
+          VITE_FELO_ENDPOINT: ${{ vars.VITE_FELO_ENDPOINT }}
+      - run: npx playwright install --with-deps chromium --only-shell
+      - run: npm run test:ui
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          path: ./dist
+      - name: On-device models and generated microphone input
+        if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[voice-test]')
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends espeak-ng sox
+          espeak-ng -v it -s 140 -w line.wav 'Buongiorno, dove si trova la stazione?'
+          sox line.wav -r 48000 -b 16 voice.wav pad 0.6 3.2
+          FELO_MODEL_TEST=1 npm run test:ui
+  deploy:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish static site
+        id: publish
+        uses: actions/deploy-pages@v4
