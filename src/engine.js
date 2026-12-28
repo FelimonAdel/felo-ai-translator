@@ -1,3 +1,4 @@
+import {localizeArabic} from './terms.js'
 import {languages,prepare,review,chunks,needsExpert,makePayload,preserveUnits} from './core.js'
 let worker,seq=0,controller
 const pending=new Map()
@@ -66,13 +67,20 @@ export async function translate(args,engine=run){
       out=await engine('mt',opt,progress)
       kind='mt'
       if(prep.formal&&to==='it')out=out.replace(/^(Puoi|Potresti) /i,'Potrebbe ').replace(/^Scusa([, !])/i,'Scusi$1')
-      if(review(part,out,from,to,prep.matches).length&&prep.clean!==part&&active()){
+      const flags=review(part,out,from,to,prep.matches)
+      if(from==='it'&&to==='eg'&&flags.includes('terms')&&active()){
+        // One alternative decode using the same cached weights. Refuse it if
+        // any existing check worsens or the concept is still missing.
+        const retry=localizeArabic(await engine('mt',{...opt,to:'arb_Arab'},progress))
+        const next=review(part,retry,from,to,prep.matches)
+        if(!next.includes('terms')&&next.every(flag=>flags.includes(flag))){out=retry;kind='altArabic'}
+      }else if(flags.length&&prep.clean!==part&&active()){
         const retry=await engine('mt',{...opt,text:part,from:languages[from].nllb},progress)
         if(review(part,retry,from,to,prep.matches).length<review(part,out,from,to,prep.matches).length)out=retry
       }
     }
    }
-   if(kind==='mt'){
+   if(kind==='mt'||kind==='altArabic'){
     const restored=preserveUnits(part,out,from,to)
     if(restored!==out)warnings.add('units')
     out=restored

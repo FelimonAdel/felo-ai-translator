@@ -53,6 +53,7 @@ test('one continuous session switches source language on the published site',asy
    expect(result.lang).toBe(lang)
    expect(result.muted).toBe(true)
    expect(result.text).toMatch(index?/ristorante|trattoria/i:/محط/)
+   expect(result.text).toMatch(index?/dov(?:e|['’]\s*[èe])/i:/فين|أين/)
    console.log('End of clip to speech request (ms)',Math.round(result.at-t))
  }
  expect(await p.evaluate(()=>window.opened)).toBe(1)

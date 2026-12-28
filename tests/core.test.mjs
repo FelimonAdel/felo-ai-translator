@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {cases} from './corpus.mjs'
-import {direction,prepare,review,memory,chunks,languages,capRows,makePayload} from '../src/core.js'
+import {cleanHearing,direction,prepare,review,memory,chunks,languages,capRows,makePayload} from '../src/core.js'
 import {translate} from '../src/engine.js'
 import {Detector,resample,segments,Mic} from '../src/audio.js'
 import {esc} from '../src/ui.js'
@@ -113,4 +113,22 @@ test('mixed work requests go to the model as whole sentences',()=>{
  assert.equal(r.clean,'لدي اجتماع اليوم مع المسؤول وأود نقل موعده لأن لدي مكالمة.')
  assert.equal(r.standard,true)
  assert.equal(prepare({...ar,text:'ممكن تبعت العقد؟'}).clean,'هل يمكنك إرسال العقد؟')
+})
+test('a missed logistics concept gets a second Arabic rendering, with regressions rejected',async()=>{
+ const base={...ar,from:'it',to:'eg',text:'È arrivato il camion?'}
+ const replace=await translate(base,async(_,o)=>o.to==='arb_Arab'?'هل وصلت الشاحنة؟':'وصل الكتاب؟')
+ assert.equal(replace.kind,'altArabic')
+ assert.equal(replace.warnings.length,0)
+ const keep=await translate(base,async(_,o)=>o.to==='arb_Arab'?'هل وصلت الشاحنة 54؟':'وصل الكتاب؟')
+ assert.ok(keep.warnings.includes('terms'))
+ assert.equal(keep.text,'وصل الكتاب؟')
+ assert.ok(review('الشحنة في الجمارك','La spedizione è arrivata','eg','it').includes('terms'))
+})
+test('keep the location question in spoken Egyptian and never rewrite a verb after فينا',()=>{
+ assert.equal(cleanHearing('فينا الفندق، لو سمحت؟','eg'),'فين الفندق، لو سمحت؟')
+ assert.equal(cleanHearing('فينا نروح المطعم؟','eg'),'فينا نروح المطعم؟')
+ assert.equal(cleanHearing('فينا المطعم','ar'),'فينا المطعم')
+ assert.ok(review('فين الفندق؟','Possiamo andare in albergo?','eg','it').includes('terms'))
+ assert.deepEqual(review('فين الفندق؟',"Dov'è l'albergo?",'eg','it'),[])
+ assert.deepEqual(review('فين الفندق؟',"Dove si trova l'albergo?",'eg','it'),[])
 })

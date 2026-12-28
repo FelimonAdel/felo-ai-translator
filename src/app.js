@@ -3,7 +3,7 @@ import './style.css'
 import {tutorMessages,coachingNote,validateAnswer} from './coach.js'
 import * as V from './ui.js'
 import {t,m,lang,tabs} from './i18n.js'
-import {languages as L,capRows,direction,prepare,norm,modes,review} from './core.js'
+import {languages as L,cleanHearing,capRows,direction,prepare,norm,modes,review} from './core.js'
 import {translate,run,remote,cancel,unload,cloudAvailable} from './engine.js'
 import {Detector,Mic,segments,hush,play} from './audio.js'
 const {btn,esc,choice,small,name}=V
@@ -130,9 +130,12 @@ async function turn(audio,id){
   }
   if(!text||!from)throw Error('unclear')
   if(lastMsg&&norm(text)===norm(lastMsg.text)&&Date.now()-lastMsg.at<2400)throw Error('unclear')
+  const heard=text
+  text=cleanHearing(heard,from)
   phase('translate')
   const row=await translate({...args(text,from),progress,active:()=>id===generation})
   if(id!==generation)return
+  if(heard!==text)row.heard=heard
   put(row)
   if(p.speak&&p.volume>0&&!row.warnings.length){
    await speak(row,id,true)

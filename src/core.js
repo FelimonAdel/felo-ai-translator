@@ -1,3 +1,4 @@
+import {conceptLost} from './terms.js'
 import {franc} from 'franc-min'
 export const languages=Object.fromEntries([
  ['eg','مصري','ar-EG','arz_Arab','ara','Egyptian Arabic','EG'],['it','Italiano','it-IT','ita_Latn','ita','Italian','IT'],['ar','العربية الفصحى','ar-SA','arb_Arab','ara','Modern Standard Arabic','SA'],
@@ -32,6 +33,13 @@ export function direction(text,pair,hint){
  if(text.length<6)return null
  const iso=franc(text,{only:langs.map(l=>l.iso),minLength:5})
  return langs.find(l=>l.iso===iso)?.key||null
+}
+// In the Egyptian voice mode, Whisper may join the interrogative فين to
+// the article after it. Only normalize a bare location question. In particular
+// keep فينا + verb and references to other people verbatim.
+export function cleanHearing(source,lang){
+ if(lang!=='eg'||!/^فينا (?:ال)?(?:مطعم|محط[ةه]|مترو|شارع|مطار|مستشفى|صيدلي[ةه]|محل|بنك|فندق|جامع[ةه]|قسم|سوبر ماركت|حمام|موقف|اوتوبيس|أوتوبيس|مكتب)(?:[،,]?\s+لو سمحت)?\s*[.؟?]?$/u.test(source.trim()))return source
+ return source.trim().replace(/^فينا /,'فين ')
 }
 const idioms=[
  ['أنا هظبطلك الدنيا','Ci penso io a sistemare tutto.'],['هظبطلك الدنيا','Ci penso io.'],['يا عم فكك','Dai, lascia perdere.'],['فكك','Lascia perdere.'],['إنت على راسي','Ti tengo in grande considerazione.'],['على عيني وراسي','Con molto piacere.'],['أنا مش ناقص','Ci mancava solo questa!'],['حصل خير','Non fa niente.'],['مش مستاهلة','Non ne vale la pena.'],['متشيلش هم','Non ti preoccupare.'],['ولا يهمك','Figurati!'],['واحدة واحدة عليا','Vai piano, per favore.'],['إزيك','Come stai?'],['إزيك يا صاحبي','Come stai, amico mio?'],['بالهنا والشفا','Buon appetito!'],['عن إذنك','Permesso.'],['سلامتك','Rimettiti presto.'],['مش وقته','Non è il momento.'],['معلش اتأخرت شوية','Scusa il ritardo.'],['عندك حق','Hai ragione.'],['أنا معاك','Ci sto.'],['سيبها عليا','Ci penso io.'],['على مهلك','Fai con calma.'],['أنا مش فاهم','Non ho capito.'],['مفيش مشكلة','Nessun problema.'],['الوقت من دهب','Il tempo è denaro.'],['مش كل ما يلمع دهب','Non è tutto oro quel che luccica.'],['أحسن متأخر من مفيش','Meglio tardi che mai.'],['في التأني السلامة','Chi va piano va sano e va lontano.'],['لا أنا كنت بتكلم عن التاني','No, mi riferivo al secondo.'],['خليه زي ما قولنا','Lasciamolo come avevamo detto.'],['أيوه هو ده اللي قصدي عليه','Sì, è proprio quello che intendevo.'],['ده بيشتغلني','Mi sta prendendo in giro.'],['خلاص ماشي',"Va bene, d'accordo."],['تسلم','Grazie mille!'],['تمام','Va bene.'],['اتفقنا','Affare fatto.'],['صباح الخير','Buongiorno!'],['مساء الخير','Buonasera!'],['شكرا','Grazie!'],['عامل إيه','Come va?'],['بكام','Quanto costa?'],['المحطة فين','Dov’è la stazione?'],['عايز أغيّر الميعاد لبكرة',"Vorrei spostare l'appuntamento a domani."],['عايز أأجل الاجتماع لبكرة','Vorrei spostare la riunione a domani.']
@@ -99,7 +107,7 @@ export function needsExpert(mode,...lines){
 export const digits=s=>s.replace(/[٠-٩۰-۹]/g,c=>String(c.charCodeAt(0)%16))
 function quantities(s){return digits(s).match(/\d+(?:[.,٫]\d+)*/g)?.map(x=>x.replace(/[,٫]/g,'.')).join('|')||''}
 const codes=s=>[...s.matchAll(/\b[A-Z]{2,}(?:-?\d+)?\b|[\w.+-]+@[\w.-]+\.\w+|https?:\/\/\S+/gu)].map(x=>x[0])
-const neg={it:/\b(non|senza|nessun[ao]?|mai|né)\b/i,eg:/(?:^|\s)(مش|ما\S*ش|ما\s+\S+ش|لا|مفيش|مانيش|ولا|بدون|لم|لن)(?=\s|[.،!؟]|$)/u,ar:/(^|\s)(ليس|لم|لن|لا|بدون|غير|ما)\s/,en:/\b(no|never|not|without|don't|isn't|can't)\b/i}
+const neg={it:/\b(no|non|senza|nessun[ao]?|mai|né)\b/i,eg:/(?:^|\s)(مش|ما\S*ش|ما\s+\S+ش|لا|مفيش|مانيش|ولا|بدون|لم|لن)(?=\s|[.،!؟]|$)/u,ar:/(^|\s)(ليس|لم|لن|لا|بدون|غير|ما)\s/,en:/\b(no|never|not|without|don't|isn't|can't)\b/i}
 // Compare named weekdays and relative dates in the primary pair.
 const timeWords=[
  ['السبت|سبت','sabato'],['الاحد','domenica'],['الاثنين|الاتنين','lunedi'],['الثلاثاء|التلات|الثلاث','martedi'],['الاربعاء|الاربع','mercoledi'],['الخميس|خميس','giovedi'],['الجمعة|الجمعه','venerdi'],
@@ -127,7 +135,7 @@ export function review(source,out,from,to,terms=[]){
    if(/(?:الجو|جو|الدنيا) (?:ساقع|سقع|بارد)/u.test(compare)&&/\bcald[aoie]\b/i.test(out))warnings.push('meaning')
    if(/^ممكن (تبعت|تديني|تساعدني|تقولي)/.test(compare)&&/^posso /i.test(out))warnings.push('meaning')
  }
- if(terms.some(t=>!norm(out).includes(norm(t.b))))warnings.push('terms')
+ if(conceptLost(source,out,from,to)||terms.some(t=>!norm(out).includes(norm(t.b))))warnings.push('terms')
  if([/€|يورو|\beur[o]?\b/i,/\$|دولار|\b(?:dollar[oi]?|usd)\b/i,/\bmg\b|(?:^|[\s\d٠-٩])(?:مجم|ملغ)(?=\s|[.،]|$)/i,/\bml\b|(?:^|\s)مل(?:\s|[.،]|$)/i].some(r=>r.test(source)!==r.test(out)))warnings.push('units')
  if(source.length>35&&(out.length<source.length/6||out.length>source.length*5)||/[\p{L}]{1,}/u.test(source)&&norm(out)===norm(source))warnings.push('meaning')
  if(!scripts[languages[to].nllb.split('_')[1]].test(out))warnings.push('script')

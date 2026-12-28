@@ -77,9 +77,9 @@
 {"id":77,"auto":"eg","calls":["new"],"text":"Potresti aggiornare il file prima della chiamata?","flags":[],"kind":"mt","exact":false}
 {"id":78,"auto":"it","calls":["replay"],"text":"ممكن تطوير الملف قبل المكالمة؟","flags":[],"kind":"mt","exact":false}
 {"id":79,"auto":"eg","calls":["new","replay"],"text":"L'ultima data è cambiata o ancora?","flags":["negation"],"kind":"mt","exact":false}
-{"id":80,"auto":"it","calls":["replay"],"text":"الموعد التاريخ تغير او مش؟","flags":["negation"],"kind":"mt","exact":false}
+{"id":80,"auto":"it","calls":["replay"],"text":"الموعد التاريخ تغير او مش؟","flags":[],"kind":"mt","exact":false}
 {"id":81,"auto":"eg","calls":["new"],"text":"Ho bisogno di un parere sull'offerta di prezzo.","flags":[],"kind":"mt","exact":false}
-{"id":82,"auto":"it","calls":["replay"],"text":"عايز رد على التسجيل.","flags":[],"kind":"mt","exact":false}
+{"id":82,"auto":"it","calls":["replay","new"],"text":"عايز رد على التسجيل.","flags":["terms"],"kind":"mt","exact":false}
 {"id":83,"auto":"eg","calls":["new"],"text":"Cancellare la prenotazione, per favore.","flags":[],"kind":"mt","exact":false}
 {"id":84,"auto":"it","calls":["replay"],"text":"ارفع الحجز، من فضلك.","flags":[],"kind":"mt","exact":false}
 {"id":85,"auto":"eg","calls":["replay"],"text":"Devo fare il check-in adesso.","flags":[],"kind":"mt","exact":true}
@@ -138,8 +138,8 @@
 {"id":138,"auto":"it","calls":["replay"],"text":"اعذرني، عايز أقدم سؤال.","flags":[],"kind":"mt","exact":false}
 {"id":139,"auto":"eg","calls":["replay"],"text":"Grazie per il tuo tempo.","flags":[],"kind":"mt","exact":false}
 {"id":140,"auto":"it","calls":["replay"],"text":"أشكرك على الوقت اللي قضيت فيه علي.","flags":[],"kind":"mt","exact":false}
-{"id":141,"auto":"eg","calls":[],"text":"No, mi riferivo al secondo.","flags":["negation"],"kind":"idiom","exact":false}
-{"id":142,"auto":"it","calls":["replay"],"text":"لا، أنا كنت أتكلم عن الثاني.","flags":["negation"],"kind":"mt","exact":false}
+{"id":141,"auto":"eg","calls":[],"text":"No, mi riferivo al secondo.","flags":[],"kind":"idiom","exact":false}
+{"id":142,"auto":"it","calls":["replay"],"text":"لا، أنا كنت أتكلم عن الثاني.","flags":[],"kind":"mt","exact":false}
 {"id":143,"auto":"eg","calls":[],"text":"Sì, è proprio quello che intendevo.","flags":[],"kind":"idiom","exact":true}
 {"id":144,"auto":"it","calls":[],"text":"أيوه هو ده اللي قصدي عليه","flags":[],"kind":"idiom","exact":true}
 {"id":145,"auto":"eg","calls":[],"text":"Lasciamolo come avevamo detto.","flags":[],"kind":"idiom","exact":true}
@@ -147,7 +147,7 @@
 {"id":147,"auto":"eg","calls":["replay"],"text":"Sono d'accordo con quello che abbiamo appena concordato.","flags":[],"kind":"mt","exact":false}
 {"id":148,"auto":"it","calls":["replay"],"text":"أنا أوافق على ما اتفقنا عليه مؤخراً.","flags":[],"kind":"mt","exact":false}
 {"id":149,"auto":"eg","calls":["new"],"text":"Lei ha già accettato.","flags":[],"kind":"mt","exact":false}
-{"id":150,"auto":"it","calls":["replay"],"text":"حطمت بالفعل.","flags":[],"kind":"mt","exact":false}
+{"id":150,"auto":"it","calls":["replay","new"],"text":"لقد قبلت بالفعل","flags":[],"kind":"altArabic","exact":false}
 {"id":151,"auto":"eg","calls":["replay"],"text":"Non ho firmato nessuna carta.","flags":["expert"],"kind":"mt","exact":false}
 {"id":152,"auto":"it","calls":["replay"],"text":"مش وقعت اى وثيقة.","flags":["expert"],"kind":"mt","exact":false}
 {"id":153,"auto":"eg","calls":["replay"],"text":"Non firmi prima di aver letto il contratto.","flags":["expert"],"kind":"mt","exact":false}
@@ -159,7 +159,7 @@
 {"id":159,"auto":"eg","calls":["replay"],"text":"Il contratto è valido fino al 15/09/2027.","flags":["expert"],"kind":"mt","exact":true}
 {"id":160,"auto":"it","calls":["replay"],"text":"العقد صالح حتى 15/09/2027.","flags":["expert"],"kind":"mt","exact":false}
 {"id":161,"auto":"eg","calls":["replay"],"text":"Sono allergico alla penicillina.","flags":["expert"],"kind":"mt","exact":true}
-{"id":162,"auto":"it","calls":["replay"],"text":"انا حساس للكنيسين.","flags":["expert"],"kind":"mt","exact":false}
+{"id":162,"auto":"it","calls":["replay","new"],"text":"أنا حساسة من البنسلين.","flags":["expert"],"kind":"altArabic","exact":false}
 {"id":163,"auto":"eg","calls":["replay"],"text":"Non ho preso la medicina oggi.","flags":["expert"],"kind":"mt","exact":false}
 {"id":164,"auto":"it","calls":["replay"],"text":"أنا مش أخذت الدواء اليوم.","flags":["expert"],"kind":"mt","exact":false}
 {"id":165,"auto":"eg","calls":["replay"],"text":"La scheda è di 2,5 mg.","flags":["expert"],"kind":"mt","exact":false}
@@ -168,7 +168,7 @@
 {"id":168,"auto":"it","calls":["replay"],"text":"الألم بدأ قبل ساعتين.","flags":[],"kind":"mt","exact":false}
 {"id":169,"auto":"eg","calls":["replay"],"text":"Mia madre ha bisogno di un dottore che parla arabo.","flags":["expert"],"kind":"mt","exact":false}
 {"id":170,"auto":"it","calls":["replay"],"text":"امي عايز طبيب يتكلم العربية.","flags":["expert"],"kind":"mt","exact":false}
-{"id":171,"auto":"eg","calls":["replay"],"text":"Il prezzo è di 45,50 euro inclusi i tassi.","flags":[],"kind":"mt","exact":false}
+{"id":171,"auto":"eg","calls":["replay"],"text":"Il prezzo è di 45,50 euro inclusi i tassi.","flags":["terms"],"kind":"mt","exact":false}
 {"id":172,"auto":"it","calls":["replay"],"text":"السعر هو 45،50 يورو مع ضريبة القيمة المضافة.","flags":["numbers","names"],"kind":"mt","exact":false}
 {"id":173,"auto":"eg","calls":["replay"],"text":"Il numero del file è AB-2048.","flags":[],"kind":"mt","exact":false}
 {"id":174,"auto":"it","calls":["replay"],"text":"رقم الممارسة هو AB-2048.","flags":[],"kind":"mt","exact":false}
@@ -179,14 +179,14 @@
 {"id":179,"auto":"eg","calls":["replay"],"text":"Il numero di telefono è +39 02 0000 0000.","flags":[],"kind":"mt","exact":true}
 {"id":180,"auto":"it","calls":["replay"],"text":"رقم التليفون هو +39 02 0000 0000.","flags":[],"kind":"mt","exact":false}
 {"id":181,"auto":"eg","calls":["replay"],"text":"Ho bisogno di un'offerta di prezzo per la spedizione refrigerata.","flags":[],"kind":"mt","exact":false}
-{"id":182,"auto":"it","calls":["replay"],"text":"عايز احصاء نقل بارد.","flags":[],"kind":"mt","exact":false}
+{"id":182,"auto":"it","calls":["replay","new"],"text":"عايز احصاء نقل بارد.","flags":["terms"],"kind":"mt","exact":false}
 {"id":183,"auto":"eg","calls":["replay"],"text":"Il prezzo è EXW dalla fabbrica.","flags":[],"kind":"mt","exact":false}
 {"id":184,"auto":"it","calls":["replay"],"text":"السعر هو EXW من المصنع.","flags":[],"kind":"mt","exact":false}
 {"id":185,"auto":"eg","calls":["replay"],"text":"Il carico è di 24 tonnellate di fragole congelate.","flags":[],"kind":"mt","exact":false}
 {"id":186,"auto":"it","calls":["replay"],"text":"الشحنة هي 24 طن من الفراولة المجمدة.","flags":[],"kind":"mt","exact":false}
 {"id":187,"auto":"eg","calls":["new"],"text":"Puoi mandare il certificato di origine?","flags":[],"kind":"mt","exact":true}
-{"id":188,"auto":"it","calls":["replay"],"text":"ممكن ترسل شهادة المأصل؟","flags":[],"kind":"mt","exact":false}
-{"id":189,"auto":"eg","calls":["replay"],"text":"Vorrei una copia della polizza di spedizione.","flags":[],"kind":"mt","exact":false}
+{"id":188,"auto":"it","calls":["replay","new"],"text":"ممكن ترسل شهادة المأصل؟","flags":["terms"],"kind":"mt","exact":false}
+{"id":189,"auto":"eg","calls":["replay"],"text":"Vorrei una copia della polizza di spedizione.","flags":["terms"],"kind":"mt","exact":false}
 {"id":190,"auto":"it","calls":["replay"],"text":"عايز نسخة من بوليسة الشحن.","flags":[],"kind":"mt","exact":false}
 {"id":191,"auto":"eg","calls":["replay"],"text":"Lascialo lì.","flags":[],"kind":"mt","exact":true}
 {"id":192,"auto":"it","calls":["replay"],"text":"اتركيه هناك.","flags":[],"kind":"mt","exact":false}
@@ -227,7 +227,7 @@
 {"id":227,"auto":"eg","calls":["replay"],"text":"Mio fratello vive a Roma.","flags":[],"kind":"mt","exact":true}
 {"id":228,"auto":"it","calls":["replay"],"text":"أخي عايش في روما.","flags":[],"kind":"mt","exact":false}
 {"id":229,"auto":"eg","calls":["replay"],"text":"Il carico non è ancora arrivato a Roma.","flags":[],"kind":"mt","exact":false}
-{"id":230,"auto":"it","calls":["replay"],"text":"الملاحة ما وصلتش لروما بعد.","flags":[],"kind":"mt","exact":false}
+{"id":230,"auto":"it","calls":["replay","new"],"text":"الملاحة ما وصلتش لروما بعد.","flags":["terms"],"kind":"mt","exact":false}
 {"id":231,"auto":"eg","calls":["replay"],"text":"Devo andare al Comune di Roma?","flags":[],"kind":"mt","exact":true}
 {"id":232,"auto":"it","calls":["replay"],"text":"لازم اروح لبلدية روما؟","flags":[],"kind":"mt","exact":false}
 {"id":233,"auto":"eg","calls":["replay"],"text":"Dov'è un buon ristorante a Roma?","flags":[],"kind":"mt","exact":false}
@@ -307,7 +307,7 @@
 {"id":307,"auto":"eg","calls":["replay"],"text":"Mio fratello vive a Firenze.","flags":[],"kind":"mt","exact":true}
 {"id":308,"auto":"it","calls":["replay"],"text":"أخي عايش في فلورنسا.","flags":[],"kind":"mt","exact":false}
 {"id":309,"auto":"eg","calls":["replay"],"text":"Il carico non è ancora arrivato a Firenze.","flags":[],"kind":"mt","exact":false}
-{"id":310,"auto":"it","calls":["replay"],"text":"الشفينة ما وصلتش لفلورنس بعد.","flags":[],"kind":"mt","exact":false}
+{"id":310,"auto":"it","calls":["replay","new"],"text":"الشفينة ما وصلتش لفلورنس بعد.","flags":["terms"],"kind":"mt","exact":false}
 {"id":311,"auto":"eg","calls":["replay"],"text":"Devo andare in Comune di Firenze?","flags":[],"kind":"mt","exact":false}
 {"id":312,"auto":"it","calls":["replay"],"text":"لازم اروح لبلدية فلورنسا؟","flags":[],"kind":"mt","exact":false}
 {"id":313,"auto":"eg","calls":["replay"],"text":"Dov' è un buon ristorante a Firenze?","flags":[],"kind":"mt","exact":false}
@@ -327,7 +327,7 @@
 {"id":327,"auto":"eg","calls":["replay"],"text":"Mio fratello vive in Polonia.","flags":[],"kind":"mt","exact":false}
 {"id":328,"auto":"it","calls":["replay"],"text":"أخي عايش في بولونيا.","flags":[],"kind":"mt","exact":false}
 {"id":329,"auto":"eg","calls":["replay"],"text":"Il carico non è ancora arrivato in Polonia.","flags":[],"kind":"mt","exact":false}
-{"id":330,"auto":"it","calls":["replay"],"text":"الموفد ما وصلش لبلونيا بعد.","flags":[],"kind":"mt","exact":false}
+{"id":330,"auto":"it","calls":["replay","new"],"text":"الموفد ما وصلش لبلونيا بعد.","flags":["terms"],"kind":"mt","exact":false}
 {"id":331,"auto":"eg","calls":["replay"],"text":"Devo andare in Polonia?","flags":[],"kind":"mt","exact":false}
 {"id":332,"auto":"it","calls":["replay"],"text":"لازم اروح لبلدية بولونيا؟","flags":[],"kind":"mt","exact":false}
 {"id":333,"auto":"eg","calls":["replay"],"text":"Dov'è un buon ristorante in Polonia?","flags":[],"kind":"mt","exact":false}
@@ -347,7 +347,7 @@
 {"id":347,"auto":"eg","calls":["replay"],"text":"Mio fratello vive a Verona.","flags":[],"kind":"mt","exact":true}
 {"id":348,"auto":"it","calls":["replay"],"text":"أخي عايش في فيرونا.","flags":[],"kind":"mt","exact":false}
 {"id":349,"auto":"eg","calls":["replay"],"text":"Il carico non è ancora arrivato a Verona.","flags":[],"kind":"mt","exact":false}
-{"id":350,"auto":"it","calls":["replay"],"text":"الموفد ما وصلش لـ (فيرونا) بعد.","flags":[],"kind":"mt","exact":false}
+{"id":350,"auto":"it","calls":["replay","new"],"text":"الموفد ما وصلش لـ (فيرونا) بعد.","flags":["terms"],"kind":"mt","exact":false}
 {"id":351,"auto":"eg","calls":["replay"],"text":"Devo andare in comune di Verona?","flags":[],"kind":"mt","exact":false}
 {"id":352,"auto":"it","calls":["replay"],"text":"لازم اروح للمدينة فيرونا؟","flags":[],"kind":"mt","exact":false}
 {"id":353,"auto":"eg","calls":["replay"],"text":"Dov' è un buon ristorante a Verona?","flags":[],"kind":"mt","exact":false}
@@ -497,7 +497,7 @@
 {"id":497,"auto":"eg","calls":["replay"],"text":"Il sconto è di 230 euro.","flags":[],"kind":"mt","exact":false}
 {"id":498,"auto":"it","calls":["replay"],"text":"تخفيض 230 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":499,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 230 euro.","flags":["expert"],"kind":"mt","exact":false}
-{"id":500,"auto":"it","calls":["replay"],"text":"انا ما حصلتش على ترانسفورت 230 يورو.","flags":["expert"],"kind":"mt","exact":false}
+{"id":500,"auto":"it","calls":["replay","new"],"text":"لم أتلقى تحويل 230 يورو بعد","flags":["expert"],"kind":"altArabic","exact":false}
 {"id":501,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 230 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":502,"auto":"it","calls":["replay"],"text":"على العلبة كتب 230 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":503,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-230 non FE-231.","flags":[],"kind":"mt","exact":false}
@@ -521,7 +521,7 @@
 {"id":521,"auto":"eg","calls":["replay"],"text":"Il sconto è di 525 euro.","flags":[],"kind":"mt","exact":false}
 {"id":522,"auto":"it","calls":["replay"],"text":"تخفيض 525 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":523,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 525 euro.","flags":["expert"],"kind":"mt","exact":false}
-{"id":524,"auto":"it","calls":["replay"],"text":"انا ما حصلتش على ترانسفورت 525 يورو.","flags":["expert"],"kind":"mt","exact":false}
+{"id":524,"auto":"it","calls":["replay","new"],"text":"لم أتلقى تحويل 525 يورو بعد","flags":["expert"],"kind":"altArabic","exact":false}
 {"id":525,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 525 ml.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":526,"auto":"it","calls":["replay"],"text":"على العلبة كتبت 525 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":527,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-525 non FE-526.","flags":[],"kind":"mt","exact":false}
@@ -537,7 +537,7 @@
 {"id":537,"auto":"eg","calls":["replay"],"text":"Il sconto è di 800 euro.","flags":[],"kind":"mt","exact":false}
 {"id":538,"auto":"it","calls":["replay"],"text":"الخصم هو 800 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":539,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il bonifico di 800 euro.","flags":["expert"],"kind":"mt","exact":true}
-{"id":540,"auto":"it","calls":["replay"],"text":"انا ما حصلتش على ترسيف 800 يورو.","flags":["expert"],"kind":"mt","exact":false}
+{"id":540,"auto":"it","calls":["replay","new"],"text":"لم أتلقى تحويل 800 يورو بعد","flags":["expert"],"kind":"altArabic","exact":false}
 {"id":541,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 800 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":542,"auto":"it","calls":["replay"],"text":"على العلبة كتب 800 مل.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":543,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-800 non FE-801.","flags":[],"kind":"mt","exact":false}
@@ -545,7 +545,7 @@
 {"id":545,"auto":"eg","calls":["replay"],"text":"Il sconto è di 910 euro.","flags":[],"kind":"mt","exact":false}
 {"id":546,"auto":"it","calls":["replay"],"text":"خصم 910 يورو.","flags":[],"kind":"mt","exact":false}
 {"id":547,"auto":"eg","calls":["replay"],"text":"Non ho ancora ricevuto il trasferimento di 910 euro.","flags":["expert"],"kind":"mt","exact":false}
-{"id":548,"auto":"it","calls":["replay"],"text":"ما حصلتش على ترسيف 910 يورو.","flags":["expert"],"kind":"mt","exact":false}
+{"id":548,"auto":"it","calls":["replay","new"],"text":"لم أتلقى تحويل 910 يورو بعد","flags":["expert"],"kind":"altArabic","exact":false}
 {"id":549,"auto":"eg","calls":["replay"],"text":"Sul contenitore c'è scritto 910 ml.","flags":["units","expert"],"kind":"mt","exact":false}
 {"id":550,"auto":"it","calls":["replay"],"text":"على العلبة كتب 910 ml.","flags":["expert"],"kind":"mt","exact":false}
 {"id":551,"auto":"eg","calls":["replay"],"text":"Il codice di richiesta FE-910 non FE-911.","flags":[],"kind":"mt","exact":false}

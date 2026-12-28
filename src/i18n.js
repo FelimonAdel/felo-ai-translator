@@ -32,6 +32,6 @@ export const msgs={
  file:'مقدرتش أقرأ الملف. جرّب صورة أو PDF غير محمي أو تسجيل مدعوم.|Cannot read this file. Try a readable PDF, image or audio file.|File illeggibile. Prova un PDF non protetto, una foto o un audio.',
  store:'فشل الحفظ على الجهاز. راجع المساحة المتاحة.|Could not save on this device. Check storage.|Salvataggio non riuscito. Controlla lo spazio.',
  copy:'نسخ|Copy|Copia',edit:'تصحيح النص|Edit original|Modifica originale',replay:'سماع الترجمة|Replay|Ascolta',stop:'إنهاء|End|Termina',save:'حفظ|Save|Salva',close:'إغلاق|Close|Chiudi',del:'حذف|Delete|Elimina',new:'جلسة جديدة|New session|Nuova sessione',cancel:'إلغاء|Cancel|Annulla',
- personal:'قاموسي|My glossary|Glossario',idiom:'تعبير محلي|Local expression|Espressione',mt:'NLLB',cloud:'Cloud AI',manual:'تصحيح شخصي|Your correction|Correzione'
+ altArabic:'NLLB · عربي بديل|NLLB · Arabic retry|NLLB · seconda resa araba',personal:'قاموسي|My glossary|Glossario',idiom:'تعبير محلي|Local expression|Espressione',mt:'NLLB',cloud:'Cloud AI',manual:'تصحيح شخصي|Your correction|Correzione'
 }
 export const m=k=>t(msgs[k]||msgs.model)

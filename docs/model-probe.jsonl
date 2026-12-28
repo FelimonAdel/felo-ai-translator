@@ -1,0 +1,24 @@
+{"model": "NLLB-200 distilled 600M q8", "id": 1, "source": "أنا عايز أغير الميعاد لبكرة", "text": "Voglio cambiare l'appuntamento per domani", "ms": 6095}
+{"model": "NLLB-200 distilled 600M q8", "id": 2, "source": "أنا هظبطلك الدنيا", "text": "Ti faccio il mondo", "ms": 880}
+{"model": "NLLB-200 distilled 600M q8", "id": 3, "source": "ممكن تديني الفاتورة لو سمحت؟", "text": "Potresti prestarmi la fattura, per favore?", "ms": 1639}
+{"model": "NLLB-200 distilled 600M q8", "id": 4, "source": "Vorrei spostare la riunione a domani.", "text": "عايز أترفع الاجتماع لغد.", "ms": 1695}
+{"model": "NLLB-200 distilled 600M q8", "id": 5, "source": "Non devi pagare 25 euro oggi.", "text": "مش لازم تدفع 25 يورو اليوم.", "ms": 1862}
+{"model": "NLLB-200 distilled 600M q8", "id": 6, "source": "خلاص ماشي", "text": "Tutto bene", "ms": 552}
+{"model": "NLLB-200 distilled 600M q8", "id": 7, "source": "أنا عندي meeting بكرة مع الـ manager وعايز أعمل reschedule عشان عندي appointment.", "text": "Ho un incontro con il manager domani e devo riprogrammare perché ho un appuntamento.", "ms": 4465}
+{"model": "NLLB-200 distilled 600M q8", "id": 8, "source": "Dove si trova la stazione?", "text": "فين المحطة؟", "ms": 861}
+{"model": "Qwen3 0.6B q4", "id": 1, "source": "أنا عايز أغير الميعاد لبكرة", "text": "Ho il mio tempo per la vita.", "ms": 1272}
+{"model": "Qwen3 0.6B q4", "id": 2, "source": "أنا هظبطلك الدنيا", "text": "Ho il tuo nome.", "ms": 930}
+{"model": "Qwen3 0.6B q4", "id": 3, "source": "ممكن تديني الفاتورة لو سمحت؟", "text": "Potrebbe controllare la fattura se è disponibile?", "ms": 1613}
+{"model": "Qwen3 0.6B q4", "id": 4, "source": "Vorrei spostare la riunione a domani.", "text": "مغترب مرحبا.", "ms": 1207}
+{"model": "Qwen3 0.6B q4", "id": 5, "source": "Non devi pagare 25 euro oggi.", "text": "لا تدفعي 25 يورو اليوم.", "ms": 1183}
+{"model": "Qwen3 0.6B q4", "id": 6, "source": "خلاص ماشي", "text": "Qual è la tua storia?", "ms": 846}
+{"model": "Qwen3 0.6B q4", "id": 7, "source": "أنا عندي meeting بكرة مع الـ manager وعايز أعمل reschedule عشان عندي appointment.", "text": "Ho un meeting con il manager e posso fare un resscheduling per un appuntamento.", "ms": 2007}
+{"model": "Qwen3 0.6B q4", "id": 8, "source": "Dove si trova la stazione?", "text": "هل تجدت الموقف؟", "ms": 1023}
+{"model": "Qwen3.5 0.8B q4", "id": 1, "source": "أنا عايز أغير الميعاد لبكرة", "text": "Non posso modificare il mio obiettivo per te.", "ms": 1589}
+{"model": "Qwen3.5 0.8B q4", "id": 2, "source": "أنا هظبطلك الدنيا", "text": "Sono il tuo migliore amico.", "ms": 890}
+{"model": "Qwen3.5 0.8B q4", "id": 3, "source": "ممكن تديني الفاتورة لو سمحت؟", "text": "La fattura è disponibile?", "ms": 777}
+{"model": "Qwen3.5 0.8B q4", "id": 4, "source": "Vorrei spostare la riunione a domani.", "text": "Sì, ho spostato la riunione per domani.", "ms": 1335}
+{"model": "Qwen3.5 0.8B q4", "id": 5, "source": "Non devi pagare 25 euro oggi.", "text": "بلا حاجة، لا بد من دفع 25 يورو اليوم، لكن هذا مجرد نصيحة.", "ms": 1636}
+{"model": "Qwen3.5 0.8B q4", "id": 6, "source": "خلاص ماشي", "text": "La versione migliore per il tuo italiano è: \"La versione migliore è: [esempio di cosa vuoi dire]\".", "ms": 2023}
+{"model": "Qwen3.5 0.8B q4", "id": 7, "source": "أنا عندي meeting بكرة مع الـ manager وعايز أعمل reschedule عشان عندي appointment.", "text": "Ho una riunione con il manager e vorrei rescheduling per avere l'orario di appuntamento.", "ms": 1695}
+{"model": "Qwen3.5 0.8B q4", "id": 8, "source": "Dove si trova la stazione?", "text": "Ciao! Dove si trova la stazione?", "ms": 1066}

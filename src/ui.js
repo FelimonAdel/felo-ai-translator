@@ -46,6 +46,7 @@ export function card(r,s,old=false){
  const warnings=r.warnings?.filter(x=>x!=='expert')||[]
  return `<article class="card ${r.from===s.p.pair[1]?'second':''}" data-row="${r.id}">
  <div class="meta">${flag(r.from)} <span>${esc(name(r.from))}</span><small>${r.kind.split('+').map(m).join(' + ')} · ${(r.ms/1000).toFixed(1)} s</small></div>
+ ${r.heard?'<div class="hint">'+t('قبل تصحيح التفريغ|Raw transcript|Trascrizione originale')+' · <bdi>'+esc(r.heard)+'</bdi></div>':''}
  <p dir="auto" class="orig">${esc(r.source)}</p><div class="div"></div>
  <div class="meta">${flag(r.to)} ${esc(name(r.to))}</div>
  <p dir="auto" class="translation ${active?'shine':''}">${esc(r.text)}</p>

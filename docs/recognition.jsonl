@@ -1,0 +1,20 @@
+{"model": "base", "input": "Buongiorno, dove si trova la stazione?", "voice": "it_IT-paola-medium", "code": "it0", "text": "Buongiorno, dove si trova la stazione?", "lang": "it", "ms": 2398}
+{"model": "base", "input": "أنا عايز أغير الميعاد لبكرة", "voice": "ar_JO-kareem-medium", "code": "ar0", "text": "أنا عايز وغير المعادة للبكرة", "lang": "ar", "ms": 2263}
+{"model": "base", "input": "Vorrei spostare la riunione a domani.", "voice": "it_IT-paola-medium", "code": "it1", "text": "vorrei spostare la riunione a domani.", "lang": "it", "ms": 2007}
+{"model": "base", "input": "صباح الخير، فين المحطة؟", "voice": "ar_JO-kareem-medium", "code": "ar1", "text": "صباح الخيل فينا المحطة", "lang": "ar", "ms": 2073}
+{"model": "base", "input": "Non devi pagare oggi.", "voice": "it_IT-paola-medium", "code": "it2", "text": "Non devi pagare oggi.", "lang": "it", "ms": 1968}
+{"model": "base", "input": "ممكن تديني الفاتورة لو سمحت؟", "voice": "ar_JO-kareem-medium", "code": "ar2", "text": "ممكن تدين الفة طورة لو سمحت", "lang": "ar", "ms": 2346}
+{"model": "small", "input": "Buongiorno, dove si trova la stazione?", "voice": "it_IT-paola-medium", "code": "it0", "text": "Buongiorno, dove si trova la stazione?", "lang": "it", "ms": 6623}
+{"model": "small", "input": "أنا عايز أغير الميعاد لبكرة", "voice": "ar_JO-kareem-medium", "code": "ar0", "text": "أنا عايز غير المعاد لبكرت", "lang": "ar", "ms": 7320}
+{"model": "small", "input": "Vorrei spostare la riunione a domani.", "voice": "it_IT-paola-medium", "code": "it1", "text": "vorrei spostare la riunione a domani.", "lang": "it", "ms": 6916}
+{"model": "small", "input": "صباح الخير، فين المحطة؟", "voice": "ar_JO-kareem-medium", "code": "ar1", "text": "صباح الخيل فينا المحطة", "lang": "ar", "ms": 6594}
+{"model": "small", "input": "Non devi pagare oggi.", "voice": "it_IT-paola-medium", "code": "it2", "text": "Non devi pagare oggi.", "lang": "it", "ms": 6894}
+{"model": "small", "input": "ممكن تديني الفاتورة لو سمحت؟", "voice": "ar_JO-kareem-medium", "code": "ar2", "text": "ممكن تدين الفاتورة لو سمحت", "lang": "ar", "ms": 7759}
+{"model": "base", "input": "أنا عايز أروح ميلانو", "voice": "ar_JO-kareem-medium", "code": 0, "text": "أنا عايز أروح ميلان", "lang": "ar", "ms": 1973}
+{"model": "base", "input": "أنا من مصر.", "voice": "ar_JO-kareem-medium", "code": 1, "text": "أنا من ميسة", "lang": "ar", "ms": 1778}
+{"model": "base", "input": "فين المطعم لو سمحت؟", "voice": "ar_JO-kareem-medium", "code": 2, "text": "فين المطعم لو سمحت", "lang": "ar", "ms": 1963}
+{"model": "base", "input": "أنا عايز أروح المحطة.", "voice": "ar_JO-kareem-medium", "code": 3, "text": "أنا عايز أروح المحطة", "lang": "ar", "ms": 1752}
+{"model": "base", "input": "ممكن تغير الميعاد؟", "voice": "ar_JO-kareem-medium", "code": 4, "text": "ممكن تغيير الميا", "lang": "ar", "ms": 2008}
+{"model": "base", "input": "أنا محتاج مساعدة.", "voice": "ar_JO-kareem-medium", "code": 5, "text": "أنا محتاج مصاعدة", "lang": "ar", "ms": 2480}
+{"model": "base", "input": "صباح الخير، أنا من مصر.", "voice": "ar_JO-kareem-medium", "code": 6, "text": "صباح الخيل أنا من مصر", "lang": "ar", "ms": 2203}
+{"model": "base", "input": "أنا عايز أروح البيت.", "voice": "ar_JO-kareem-medium", "code": 7, "text": "أنا عايز أروح البيتة", "lang": "ar", "ms": 1932}
