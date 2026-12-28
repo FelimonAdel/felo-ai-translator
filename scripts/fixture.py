@@ -4,6 +4,7 @@ import sys
 import pathlib
 import tempfile
 import urllib.request
+import shutil
 import wave
 from piper_tts import PiperVoice
 
@@ -16,7 +17,8 @@ def make(url, checksums, out, line, pad=0):
     with tempfile.TemporaryDirectory() as tmp:
         for name, digest in checksums.items():
             dest = pathlib.Path(tmp) / name
-            urllib.request.urlretrieve(url + name, dest, timeout=70)
+            with urllib.request.urlopen(url + name, timeout=70) as src, dest.open("wb") as target:
+                shutil.copyfileobj(src, target)
             if hashlib.sha256(dest.read_bytes()).hexdigest() != digest:
                 raise ValueError("unexpected test fixture")
         voice = PiperVoice.load(pathlib.Path(tmp) / next(iter(checksums)))
