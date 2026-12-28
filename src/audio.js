@@ -68,12 +68,17 @@ export function segments(a){
 }
 export class Mic{
  constructor(){this.generation=0}
- async open(onFrame,onLost){
+ async arm(){
   this.stop()
   const id=this.generation
   if(!navigator.mediaDevices?.getUserMedia||!window.AudioContext)throw Error('mic')
   const ctx=this.ctx=new AudioContext({latencyHint:'interactive'})
-  await ctx.resume()
+  await Promise.race([ctx.resume(),new Promise((_,reject)=>setTimeout(()=>reject(Error('mic')),4500))])
+  if(id!==this.generation)throw Error('cancelled')
+ }
+ async open(onFrame,onLost){
+  const id=this.generation,ctx=this.ctx
+  if(!ctx||ctx.state!=='running')throw Error('mic')
   if(id!==this.generation)throw Error('cancelled')
   const s=await navigator.mediaDevices.getUserMedia({video:false,audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}})
   if(id!==this.generation){s.getTracks().forEach(t=>t.stop());throw Error('cancelled')}

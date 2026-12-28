@@ -25,5 +25,5 @@ test('real ONNX models + fake MediaStream + simulated system voice',async({page:
  await click('mode:1');await click('manual:it')
  await expect.poll(()=>p.evaluate(()=>window.capture.readyState),{timeout:20000}).toBe('live')
  await expect.poll(()=>p.evaluate(()=>window.capture.readyState),{timeout:90000}).toBe('ended')
- await click('tab:text');await expect(p.locator('.card')).toHaveCount(2)
+ await p.locator('nav [data-act="tab:text"]').click();await expect(p.locator('.card')).toHaveCount(2)
 })

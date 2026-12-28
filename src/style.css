@@ -174,3 +174,9 @@ dialog label,.options{display:block;margin:10px 0}
 @media(max-width:385px){.subnav svg,.bar .chip svg{display:none}.side{gap:4px}.side b{font-size:.78rem}.side>svg{display:none}.privacy{font-size:.69rem}.subnav button{font-size:.78rem}.chip{padding:6px 8px}nav button{font-size:.7rem}.bar{margin:0 8px}}
 @media(max-height:760px) and (max-width:860px){main{margin-top:14px}.liveTitle h1{display:none}.art,.manual{height:159px}.surface{padding:13px 0 18px}.status{margin:2px}.privacy{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.stage.compact .surface{padding-block:12px}
+.stage.compact .art{height:138px}
+.stage.compact .mic{--d:90px;box-shadow:0 0 0 8px var(--panel),0 0 0 16px #a689eb22}
+.stage.compact .status{font-size:1.04rem}
+.stage.compact .bar{padding-block:6px}
+@media(max-width:860px){.compact .art,.stage.compact .art{height:102px}.stage.compact .mic{--d:70px}.compact .center{margin-top:5px}.compact #progress:empty{display:none}.stage.compact .manual{height:115px}.compact .dial{padding-block:12px}.stage.compact .surface{padding-block:5px}}

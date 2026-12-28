@@ -70,7 +70,7 @@ export function live(s){
  const block=i=>`<div class="faceBlock ${i===1&&s.rotate?'rotate':''}"><div class="meta">${flag(s.p.pair[i])}${name(s.p.pair[i])}</div><p dir="auto">${row?esc(row.to===s.p.pair[i]?row.text:row.source):'…'}</p></div>`
  const art=manual&&!s.live?`<div class="manual">${s.p.pair.map((k,i)=>btn('manual:'+k,'Mic',name(k),i?'dial alt':'dial')).join('')}</div>`:
  `<div class="art">${ribbon}<button type="button" data-act="primary" class="mic ${wait?'waiting':''}" aria-label="${s.live?(manual?m('stop'):t('إيقاف مؤقت|Pause|Pausa')):label}" ${wait?'disabled':''}>${icon(wait?(state==='speak'?'Volume2':'LoaderCircle'):s.live?(manual?'Square':'Pause'):state==='paused'?'Play':'Mic',48)}</button></div>`
- const main=`<section class="stage ${face?'duo':''} ${s.live?'ongoing':''}" data-phase="${state}">
+ const main=`<section class="stage ${row?"compact":""} ${face?'duo':''} ${s.live?'ongoing':''}" data-phase="${state}">
   ${face?block(1):''}
   <div class="surface">${art}
   <div class="status" role="status">${s.live&&['listen','record'].includes(state)?'<i></i>':''}${manual&&!s.live&&!s.busy?t('مين هيتكلم؟|Who’s speaking?|Chi parla?'):label}</div>
@@ -100,7 +100,7 @@ export const coachModes=['اشرح بالمصري|Explain in Egyptian Arabic|Spi
 export function coach(s){
  return lead(t('مساعد اللغة|Language assistant|Assistente linguistico'),t('مساحة منفصلة عن الترجمة. راجع الاقتراحات قبل استخدامها.|Separate from translation. Check suggestions before use.|Separato dalla traduzione. Controlla i suggerimenti.'))+pairBar(s)+`<div class="composer box">${choice('skill',coachModes.map((a,i)=>[String(i),t(a)]),String(s.skill))}<textarea id="draft" rows="5" dir="auto" maxlength="1200" placeholder="${t('اكتب جملة أو موقف…|Enter a sentence or a situation…|Scrivi una frase o una situazione…')}">${esc(s.drafts.coach)}</textarea>
  <div class="between">${s.rows.length?btn('last','text',t('آخر ترجمة|Last translation|Ultima traduzione'),'link'):'<span></span>'}${s.busy?btn('end','Square',m('cancel'),'soft danger'):btn('ask','coach',t('اسأل|Ask|Chiedi'),'solid')}</div></div>
- ${s.busy?progressBlock(s):''}${s.answer?`<div class="box"><p class="answer" dir="auto">${esc(s.answer)}</p>${small('copycoach','Copy',m('copy'))}</div>`:''}`
+ ${s.busy?progressBlock(s):''}${s.answer?`<div class="box"><div class="meta">${s.note?m("idiom"):s.cloud?"Cloud AI":"Qwen3.5 · "+t("تجريبي|Experimental|Sperimentale")}</div><p class="answer" dir="auto">${esc(s.answer)}</p>${small('copycoach','Copy',m('copy'))}</div>`:''}`
 }
 export function historyList(s){
  const q=s.query.trim().toLowerCase()
