@@ -90,7 +90,7 @@ export function review(source,out,from,to,terms=[]){
  const compare=from==='eg'?source.replace(/[a-z0-9]+/gi,w=>Object.hasOwn(franco,w.toLowerCase())?franco[w.toLowerCase()]:w):source
  if(quantities(compare)!==quantities(out))warnings.push('numbers')
  if(codes(source).some(x=>!out.includes(x)))warnings.push('names')
- if(neg[from]&&neg[to]&&neg[from].test(source)!==neg[to].test(out))warnings.push('negation')
+ if(neg[from]&&neg[to]&&neg[from].test(compare)!==neg[to].test(out))warnings.push('negation')
  if(terms.some(t=>!norm(out).includes(norm(t.b))))warnings.push('terms')
  if([/€|يورو|\beur[o]?\b/i,/\$|دولار|\b(?:dollar[oi]?|usd)\b/i,/\bmg\b|مجم|ملغ/i,/\bml\b|(?:^|\s)مل(?:\s|[.،]|$)/i].some(r=>r.test(source)!==r.test(out)))warnings.push('units')
  if(source.length>35&&(out.length<source.length/6||out.length>source.length*5)||/[\p{L}]{1,}/u.test(source)&&norm(out)===norm(source))warnings.push('meaning')
