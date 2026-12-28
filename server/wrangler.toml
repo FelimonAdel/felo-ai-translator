@@ -1,0 +1,10 @@
+name = "felo-translation"
+main = "worker.js"
+compatibility_date = "2026-03-01"
+[vars]
+APP_ORIGIN = "https://felimonadel.github.io"
+MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+[ai]
+binding = "AI"
+[observability]
+enabled = false
