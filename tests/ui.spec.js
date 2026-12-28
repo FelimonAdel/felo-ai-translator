@@ -95,3 +95,12 @@ test('shell and phrasebook remain usable offline',async({page:p,context})=>{
  await p.fill('#draft','سيبها عليا');await click(p,'submit')
  await expect(p.locator('.translation')).toHaveText('Ci penso io.')
 })
+test('device check handles permission denial without ML downloads or a recording',async({page:p})=>{
+ const requests=[]
+ p.on('request',r=>{if(r.url().includes('huggingface.co'))requests.push(r.url())})
+ await p.addInitScript(()=>{navigator.mediaDevices.getUserMedia=async()=>{throw new DOMException('Denied','NotAllowedError')}})
+ await p.goto('./');await click(p,'tab:settings');await click(p,'testmic')
+ await expect(p.locator('#toast')).toContainText('الميكروفون')
+ await expect(button(p,'testmic')).toBeVisible()
+ expect(requests).toEqual([])
+})

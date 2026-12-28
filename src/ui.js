@@ -53,7 +53,7 @@ export function card(r,s,old=false){
  ${r.warnings?.includes('expert')?`<p class="warn">${m('expert')}</p>`:''}
  <div class="tools">${small('play'+a,active?'Square':'Volume2',active?m('stop'):m('replay'))}${small('copy'+a,'Copy',m('copy'))}${old?'':small('edit'+a,'Pencil',m('edit'))}
  ${small('star'+a,'Star',t('المفضلة|Favorite|Preferiti'),'ico '+(r.star?'gold':''))}
- ${s.p.save||old?small('term'+a,'BookOpen',m('personal')):''}
+ ${small('term'+a,'BookOpen',m('personal'))}
  ${small('remove'+a,'Trash2',m('del'))}</div></article>`
 }
 const liveLabels=['تلقائي|Auto|Auto','يدوي|Manual|Manuale','وجهًا لوجه|Face to face|Faccia a faccia']
@@ -128,15 +128,16 @@ export function settings(s){
  ${field(t('سرعة النطق|Rate|Velocità'),range('speed',.6,1.5,.1))}
  ${field(t('مستوى الصوت|Volume|Volume'),range('volume',0,1,.1))}
  ${field(t('انتظار نهاية الدور (ث)|Pause (s)|Pausa (s)'),range('pause',.7,2.5,.1))}
- ${p.pair.map(k=>field(name(k),choice('voice-'+k,[['',voices(k).length?t(fields[0]):t('مفيش صوت محلي|No local voice|Voce non installata')],...voices(k).map(v=>[v.voiceURI,v.name+' · '+v.lang])],p.voices[k]||''))).join('')}
- <p class="hint">${t('الأصوات من جهازك فقط. الصوت العربي ممكن ينطق بالفصحى حتى مع نص مصري.|Device voices only. Arabic speech may use a standard accent with Egyptian text.|Solo voci locali. Il testo egiziano può avere una pronuncia araba standard.')}</p>
+ ${s.busy?'<div role="status" class="testmic"><span>'+m(s.phase)+'</span>'+(s.phase==='meter'?'<meter id="level" max="1" value="0" aria-label="Mic"></meter>':'')+btn('end','Square',m('stop'),'soft danger')+'</div>':btn('testmic','Mic',m('testmic'),'soft')}
+ ${p.pair.map(k=>'<div class="voicerow">'+field(name(k),choice('voice-'+k,[['',voices(k).length?t(fields[0]):t('مفيش صوت محلي|No local voice|Voce non installata')],...voices(k).map(v=>[v.voiceURI,v.name+' · '+v.lang])],p.voices[k]||''))+small('sample:'+k,s.saying==='demo-'+k?'Square':'Volume2',m('sample')+' · '+name(k),'ico',s.busy||!voices(k).length?'disabled':'')+'</div>').join('')}
+ <p class="hint">${t('الأصوات من جهازك فقط. اضغط علامة السماعة للتجربة. لو مفيش صوت، نزّل لغة النطق في إعدادات جهازك. الصوت العربي ممكن ينطق بالفصحى حتى مع نص مصري.|Tap to test a local voice. Install missing voices in your device settings. Arabic speech may use a standard accent with Egyptian text.|Tocca per provare le voci locali. Installa le voci mancanti nelle impostazioni del dispositivo. Il testo egiziano può avere una pronuncia araba standard.')}</p>
  ${field(t('التعرف على الكلام|Recognition|Riconoscimento'),choice('asr',[['base','Whisper Base · 80 MB'],['small','Whisper Small · 252 MB']],p.asr))}
  </div>
  <div class="box"><h2>${t('النماذج والخصوصية|Models & privacy|Modelli e privacy')}</h2>
  <p class="hint">${t('الترجمة المحلية بـ NLLB للاستخدام الشخصي غير التجاري. فهم السياق محليًا محدود بقواعد للتعبيرات والقاموس. الجودة بتختلف حسب اللغة واللهجة.|NLLB is for personal, non-commercial use. Local context uses expression rules and your glossary. Quality varies by language.|NLLB per uso personale non commerciale. Il contesto locale usa regole e glossario. La qualità varia tra lingue e dialetti.')}</p>
  ${cloudAvailable?btn('cloud','Cloud',s.cloud?t('الرجوع للمحلي|Switch to local|Torna in locale'):t('اتصال بالخادم|Connect server|Connetti server'),'soft'):''}
  ${field(t('حفظ الجلسات الجديدة|Save new sessions|Salva nuove sessioni'),toggle('save',p.save))}
- <p class="hint">${t('السجل والقاموس لو حفظتهم متاحين لأي حد يفتح المتصفح ده. مفيش تسجيلات صوت أو صور بتتحفظ.|Anyone using this browser can read saved history and glossary. No audio or images are saved.|Cronologia e glossario sono leggibili in questo browser. Audio e foto non vengono salvati.')}</p>
+ <p class="hint">${t('السجل والقاموس لو حفظتهم متاحين للمتصفح ده ومواقع تانية على نفس النطاق. تجنّب حفظ البيانات الحساسة. مفيش تسجيلات صوت أو صور بتتحفظ.|Saved text is visible to users of this browser and other apps on this origin. Avoid saving sensitive data. No audio or images are saved.|I testi salvati sono accessibili in questo browser e ad altre app della stessa origine. Evita dati sensibili. Audio e foto non vengono salvati.')}</p>
  ${btn('install','Download',t('تثبيت التطبيق|Install app|Installa app'),'soft')}
  ${btn('erase','Trash2',t('مسح كل بيانات التطبيق|Erase app data|Elimina dati app'),'soft danger')}</div>`
 }

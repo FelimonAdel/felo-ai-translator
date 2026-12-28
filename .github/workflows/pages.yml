@@ -54,3 +54,29 @@ jobs:
       - name: Publish static site
         id: publish
         uses: actions/deploy-pages@v4
+  live-check:
+    needs: deploy
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[voice-test]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium --only-shell
+      - name: Verify the deployed phone layout with two alternating synthetic voices
+        env:
+          FELO_TEST_URL: https://felimonadel.github.io/felo-ai-translator/
+          FELO_SITE_TEST: "1"
+        run: |
+          python3 -m venv "$RUNNER_TEMP/fixture"
+          "$RUNNER_TEMP/fixture/bin/pip" install --quiet piper-tts==1.9.2
+          "$RUNNER_TEMP/fixture/bin/python" scripts/fixture.py --pair
+          npm run test:ui

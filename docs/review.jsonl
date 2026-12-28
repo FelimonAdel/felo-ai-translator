@@ -68,7 +68,7 @@
 {"id":68,"auto":"it","calls":["replay"],"text":"الاتحاد يجعله قوي.","flags":[],"kind":"mt","exact":false}
 {"id":69,"auto":"eg","calls":[],"text":"Il tempo è denaro.","flags":[],"kind":"idiom","exact":true}
 {"id":70,"auto":"it","calls":[],"text":"الوقت من دهب","flags":[],"kind":"idiom","exact":true}
-{"id":71,"auto":"eg","calls":["new"],"text":"Ho un incontro con il direttore domani e vorrei cambiare il programma perché ho un appuntamento.","flags":[],"kind":"mt","exact":false}
+{"id":71,"auto":"eg","calls":["new"],"text":"Ho un incontro con il responsabile domani e vorrei spostarlo perché ho un appuntamento.","flags":[],"kind":"mt","exact":false}
 {"id":72,"auto":"it","calls":["replay"],"text":"أنا عِنْدِي لقاء مع المدير غداً، و عايز أُبْعِد لِأني عِنْدِي مُوعَد.","flags":[],"kind":"mt","exact":false}
 {"id":73,"auto":"eg","calls":["new"],"text":"Mandami la fattura per e-mail.","flags":[],"kind":"mt","exact":false}
 {"id":74,"auto":"it","calls":["replay"],"text":"ابعتلي الفاتورة بالبريد الإلكتروني.","flags":[],"kind":"mt","exact":false}
@@ -84,7 +84,7 @@
 {"id":84,"auto":"it","calls":["replay"],"text":"ارفع الحجز، من فضلك.","flags":[],"kind":"mt","exact":false}
 {"id":85,"auto":"eg","calls":["replay"],"text":"Devo fare il check-in adesso.","flags":[],"kind":"mt","exact":true}
 {"id":86,"auto":"it","calls":["replay"],"text":"لازم أجعلك تفتيش الان.","flags":[],"kind":"mt","exact":false}
-{"id":87,"auto":"eg","calls":["new"],"text":"Ho parlato con il direttore di Milano.","flags":[],"kind":"mt","exact":false}
+{"id":87,"auto":"eg","calls":["new"],"text":"Ho parlato con l'agente di Milano.","flags":[],"kind":"mt","exact":false}
 {"id":88,"auto":"it","calls":["replay"],"text":"اتكلمت مع المدير في ميلانو.","flags":[],"kind":"mt","exact":false}
 {"id":89,"auto":"eg","calls":["new"],"text":"Ho completato il rapporto e l'ho inviato su WhatsApp.","flags":[],"kind":"mt","exact":false}
 {"id":90,"auto":"it","calls":["replay"],"text":"انا خلصت التقرير وشركتها على واتس أب.","flags":[],"kind":"mt","exact":false}
@@ -96,9 +96,9 @@
 {"id":96,"auto":"it","calls":["replay"],"text":"أراك على الشاطئ في ألكسندرية مصر.","flags":[],"kind":"mt","exact":false}
 {"id":97,"auto":"eg","calls":["replay"],"text":"Sono appena tornato da Asyut.","flags":[],"kind":"mt","exact":false}
 {"id":98,"auto":"it","calls":["replay"],"text":"أنا عاد من أسويت بس.","flags":[],"kind":"mt","exact":false}
-{"id":99,"auto":"eg","calls":["replay"],"text":"Oggi è molto caldo.","flags":[],"kind":"mt","exact":false}
+{"id":99,"auto":"eg","calls":["new"],"text":"Oggi fa freddo.","flags":[],"kind":"mt","exact":true}
 {"id":100,"auto":"it","calls":["replay"],"text":"هلو الجو بارد اليوم.","flags":[],"kind":"mt","exact":false}
-{"id":101,"auto":"eg","calls":["replay"],"text":"Il dottore mi dice come andare?","flags":[],"kind":"mt","exact":false}
+{"id":101,"auto":"eg","calls":["new"],"text":"Per favore, dimmi come posso andare.","flags":[],"kind":"mt","exact":false}
 {"id":102,"auto":"it","calls":["replay"],"text":"إذاً، إخبرني كيف أصل إلى هناك.","flags":[],"kind":"mt","exact":false}
 {"id":103,"auto":"eg","calls":["replay"],"text":"Guardalo, voglio dire non sono sicuro.","flags":[],"kind":"mt","exact":false}
 {"id":104,"auto":"it","calls":["replay"],"text":"اسمع، أنا مش متأكد.","flags":[],"kind":"mt","exact":false}
@@ -146,7 +146,7 @@
 {"id":146,"auto":"it","calls":[],"text":"خليه زي ما قولنا","flags":[],"kind":"idiom","exact":true}
 {"id":147,"auto":"eg","calls":["replay"],"text":"Sono d'accordo con quello che abbiamo appena concordato.","flags":[],"kind":"mt","exact":false}
 {"id":148,"auto":"it","calls":["replay"],"text":"أنا أوافق على ما اتفقنا عليه مؤخراً.","flags":[],"kind":"mt","exact":false}
-{"id":149,"auto":"eg","calls":["replay"],"text":"Lei ha accettato di andare.","flags":[],"kind":"mt","exact":false}
+{"id":149,"auto":"eg","calls":["new"],"text":"Lei ha già accettato.","flags":[],"kind":"mt","exact":false}
 {"id":150,"auto":"it","calls":["replay"],"text":"حطمت بالفعل.","flags":[],"kind":"mt","exact":false}
 {"id":151,"auto":"eg","calls":["replay"],"text":"Non ho firmato nessuna carta.","flags":["expert"],"kind":"mt","exact":false}
 {"id":152,"auto":"it","calls":["replay"],"text":"مش وقعت اى وثيقة.","flags":["expert"],"kind":"mt","exact":false}
@@ -158,16 +158,16 @@
 {"id":158,"auto":"it","calls":["replay"],"text":"عايز مترجم قبل ان اجيب.","flags":["expert"],"kind":"mt","exact":false}
 {"id":159,"auto":"eg","calls":["replay"],"text":"Il contratto è valido fino al 15/09/2027.","flags":["expert"],"kind":"mt","exact":true}
 {"id":160,"auto":"it","calls":["replay"],"text":"العقد صالح حتى 15/09/2027.","flags":["expert"],"kind":"mt","exact":false}
-{"id":161,"auto":"eg","calls":["replay"],"text":"Sono allergico alla penicillina.","flags":[],"kind":"mt","exact":true}
-{"id":162,"auto":"it","calls":["replay"],"text":"انا حساس للكنيسين.","flags":[],"kind":"mt","exact":false}
-{"id":163,"auto":"eg","calls":["replay"],"text":"Non ho preso la medicina oggi.","flags":[],"kind":"mt","exact":false}
+{"id":161,"auto":"eg","calls":["replay"],"text":"Sono allergico alla penicillina.","flags":["expert"],"kind":"mt","exact":true}
+{"id":162,"auto":"it","calls":["replay"],"text":"انا حساس للكنيسين.","flags":["expert"],"kind":"mt","exact":false}
+{"id":163,"auto":"eg","calls":["replay"],"text":"Non ho preso la medicina oggi.","flags":["expert"],"kind":"mt","exact":false}
 {"id":164,"auto":"it","calls":["replay"],"text":"أنا مش أخذت الدواء اليوم.","flags":["expert"],"kind":"mt","exact":false}
-{"id":165,"auto":"eg","calls":["replay"],"text":"La scheda è di 2,5 mg.","flags":[],"kind":"mt","exact":false}
+{"id":165,"auto":"eg","calls":["replay"],"text":"La scheda è di 2,5 mg.","flags":["expert"],"kind":"mt","exact":false}
 {"id":166,"auto":"it","calls":["replay"],"text":"كتب على الوصفة 2.5 ملغ.","flags":["expert"],"kind":"mt","exact":false}
 {"id":167,"auto":"eg","calls":["replay"],"text":"Il dolore è iniziato da due ore.","flags":[],"kind":"mt","exact":false}
 {"id":168,"auto":"it","calls":["replay"],"text":"الألم بدأ قبل ساعتين.","flags":[],"kind":"mt","exact":false}
-{"id":169,"auto":"eg","calls":["replay"],"text":"Mia madre ha bisogno di un dottore che parla arabo.","flags":[],"kind":"mt","exact":false}
-{"id":170,"auto":"it","calls":["replay"],"text":"امي عايز طبيب يتكلم العربية.","flags":[],"kind":"mt","exact":false}
+{"id":169,"auto":"eg","calls":["replay"],"text":"Mia madre ha bisogno di un dottore che parla arabo.","flags":["expert"],"kind":"mt","exact":false}
+{"id":170,"auto":"it","calls":["replay"],"text":"امي عايز طبيب يتكلم العربية.","flags":["expert"],"kind":"mt","exact":false}
 {"id":171,"auto":"eg","calls":["replay"],"text":"Il prezzo è di 45,50 euro inclusi i tassi.","flags":[],"kind":"mt","exact":false}
 {"id":172,"auto":"it","calls":["replay"],"text":"السعر هو 45،50 يورو مع ضريبة القيمة المضافة.","flags":["numbers","names"],"kind":"mt","exact":false}
 {"id":173,"auto":"eg","calls":["replay"],"text":"Il numero del file è AB-2048.","flags":[],"kind":"mt","exact":false}
@@ -184,7 +184,7 @@
 {"id":184,"auto":"it","calls":["replay"],"text":"السعر هو EXW من المصنع.","flags":[],"kind":"mt","exact":false}
 {"id":185,"auto":"eg","calls":["replay"],"text":"Il carico è di 24 tonnellate di fragole congelate.","flags":[],"kind":"mt","exact":false}
 {"id":186,"auto":"it","calls":["replay"],"text":"الشحنة هي 24 طن من الفراولة المجمدة.","flags":[],"kind":"mt","exact":false}
-{"id":187,"auto":"eg","calls":["replay"],"text":"Posso mandarti il certificato di origine?","flags":[],"kind":"mt","exact":false}
+{"id":187,"auto":"eg","calls":["new"],"text":"Puoi mandare il certificato di origine?","flags":[],"kind":"mt","exact":true}
 {"id":188,"auto":"it","calls":["replay"],"text":"ممكن ترسل شهادة المأصل؟","flags":[],"kind":"mt","exact":false}
 {"id":189,"auto":"eg","calls":["replay"],"text":"Vorrei una copia della polizza di spedizione.","flags":[],"kind":"mt","exact":false}
 {"id":190,"auto":"it","calls":["replay"],"text":"عايز نسخة من بوليسة الشحن.","flags":[],"kind":"mt","exact":false}
@@ -196,7 +196,7 @@
 {"id":196,"auto":"it","calls":["replay"],"text":"هلو ده كويس؟","flags":[],"kind":"mt","exact":false}
 {"id":197,"auto":"eg","calls":["replay"],"text":"Non è questo.","flags":[],"kind":"mt","exact":false}
 {"id":198,"auto":"it","calls":["replay"],"text":"مش ده.","flags":[],"kind":"mt","exact":false}
-{"id":199,"auto":"eg","calls":["replay"],"text":"Un medico e poi?","flags":[],"kind":"mt","exact":false}
+{"id":199,"auto":"eg","calls":["new"],"text":"Bene, e poi?","flags":[],"kind":"mt","exact":false}
 {"id":200,"auto":"it","calls":["replay"],"text":"و بعد كده؟","flags":[],"kind":"mt","exact":false}
 {"id":201,"auto":"eg","calls":["replay"],"text":"C' è un treno diretto per Milano?","flags":[],"kind":"mt","exact":true}
 {"id":202,"auto":"it","calls":["replay"],"text":"فيه قطار مباشر لميلان؟","flags":[],"kind":"mt","exact":false}

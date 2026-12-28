@@ -95,3 +95,22 @@ test('restore ml only on exact quantity, keep review flag and ignore food terms'
  assert.ok(other.text.endsWith('25 mil.'));assert.ok(other.warnings.includes('numbers'))
  assert.deepEqual(review('فراولة مجمدة','Fragole surgelate','eg','it'),[])
 })
+test('a different sequence of dates, times or payment amounts cannot pass silently',()=>{
+ assert.ok(review('يوم السبت مش الجمعة','Venerdì, non sabato.','eg','it').includes('dates'))
+ assert.ok(review('١٤:٣٠ مش ١٦:٠٠','16:00 non 14:30','eg','it').includes('numbers'))
+})
+test('unmarked allergies and medicines demand review even in everyday mode',async()=>{
+ for(const raw of ['Sono allergico alla penicillina.','La dose è 2 mg.','اسم الدوا إيه؟','ممكن تيجي الصيدلية معايا؟']){
+  const row=await translate({...ar,text:raw,mode:'auto'},async()=>'Va bene.')
+  assert.ok(row.warnings.includes('expert'))
+ }
+ const food=await translate({...ar,text:'فراولة مجمدة'},async()=>'Fragole surgelate.')
+ assert.ok(!food.warnings.includes('expert'))
+})
+test('mixed work requests go to the model as whole sentences',()=>{
+ const r=prepare({...ar,text:'عندي meeting النهاردة مع الـ manager وعايز أعمل reschedule عشان عندي مكالمة.'})
+ assert.equal(r.direct,undefined)
+ assert.equal(r.clean,'لدي اجتماع اليوم مع المسؤول وأود نقل موعده لأن لدي مكالمة.')
+ assert.equal(r.standard,true)
+ assert.equal(prepare({...ar,text:'ممكن تبعت العقد؟'}).clean,'هل يمكنك إرسال العقد؟')
+})

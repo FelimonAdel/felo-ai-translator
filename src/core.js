@@ -9,7 +9,7 @@ export const sensitive=mode=>['hospital','pharmacy','legal','contracts','police'
 export const norm=s=>s.toLowerCase().normalize('NFKC').replace(/[إأآ]/g,'ا').replace(/[ـً-ْ]/g,'').replace(/[\p{P}\p{Z}\s]+/gu,' ').trim()
 const scripts={Arab:/\p{Script=Arabic}/gu,Latn:/\p{Script=Latin}/gu,Cyrl:/\p{Script=Cyrillic}/gu,Hans:/\p{Script=Han}/gu,Jpan:/[\p{Script=Katakana}\p{Script=Hiragana}\p{Script=Han}]/gu,Hang:/\p{Script=Hangul}/gu,Deva:/\p{Script=Devanagari}/gu,Grek:/\p{Script=Greek}/gu,Beng:/\p{Script=Bengali}/gu,Hebr:/\p{Script=Hebrew}/gu,Thai:/\p{Script=Thai}/gu}
 const franco={ana:'أنا',enta:'انت',enty:'انتي','3ayez':'عايز','3awez':'عاوز',ayez:'عايز','3andi':'عندي',andy:'عندي',ezayak:'إزيك',ezayek:'إزيك',ezay:'ازاي',ya:'يا','sa7by':'صاحبي',sa7bi:'صاحبي',mesh:'مش',msh:'مش',fahim:'فاهم',fahem:'فاهم',momken:'ممكن',momkn:'ممكن',bokra:'بكرة',bokraaa:'بكرة',el:'ال',elnharda:'النهاردة',naharda:'نهاردة',aroo7:'اروح',aro7:'اروح',ma7atta:'محطة',khalas:'خلاص',mashy:'ماشي',fein:'فين',fen:'فين',keda:'كده',shokran:'شكرا',law:'لو',sama7t:'سمحت',delwa2ty:'دلوقتي',la2:'لأ',aywa:'أيوه'}
-const mixed={invoice:'فاتورة',meeting:'اجتماع',manager:'مدير',reschedule:'تغيير الموعد',appointment:'موعد',deadline:'آخر موعد',report:'تقرير',call:'مكالمة',feedback:'رأي',colloquio:'مقابلة',preventivo:'عرض سعر',cancel:'إلغاء',update:'تحديث',email:'بريد إلكتروني',shipping:'شحن',order:'طلب',delivery:'توصيل',ميتينج:'اجتماع',مانجر:'مدير',ريسكيدول:'تغيير الموعد',ابوينتمنت:'موعد'}
+const mixed={invoice:'فاتورة',meeting:'اجتماع',manager:'مسؤول',reschedule:'تغيير الموعد',appointment:'موعد',deadline:'آخر موعد',report:'تقرير',call:'مكالمة',feedback:'رأي',colloquio:'مقابلة',preventivo:'عرض سعر',cancel:'إلغاء',update:'تحديث',email:'بريد إلكتروني',shipping:'شحن',order:'طلب',delivery:'توصيل',ميتينج:'اجتماع',مانجر:'مسؤول',ريسكيدول:'تغيير الموعد',ابوينتمنت:'موعد'}
 const vocab={it:'ciao come stai grazie non sì sono vorrei domani posso buongiorno buonasera dove quanto per favore questo che bene oggi euro si mi dai lascia vado scusi prego aspetta cosa va niente ecco arrivederci ho voglio',en:'hi hello please what how yes where tomorrow i thank thanks you not',fr:'bonjour merci demain vous je oui non salut',es:'hola gracias sí dónde mañana',de:'hallo danke wie bitte ja nein ich'}
 const count=(words,bank)=>words.filter(w=>Object.hasOwn(bank,w)).length
 export function direction(text,pair,hint){
@@ -69,13 +69,19 @@ export function prepare({text,from,to,history=[],terms=[],mode='auto',tone='auto
   clean=text.replace(/الـ+\s*/gu,'ال ').replace(/[\p{L}\d]+/gu,w=>{
     const v=w.toLowerCase()
     return (isFranco&&Object.hasOwn(franco,v)?franco[v]:null)??(Object.hasOwn(mixed,v)?mixed[v]:w)
-  }).replace(/ال (مدير|فاتورة|اجتماع|تقرير|محطة|نهاردة|طلب|شحن|مكالمة)/gu,'ال$1')
+  }).replace(/ال (مسؤول|مدير|فاتورة|اجتماع|تقرير|محطة|نهاردة|طلب|شحن|مكالمة)/gu,'ال$1')
    .replace(/(?:عايز|عاوز) (?:اعمل|أعمل) تغيير الموعد/g,'أريد تغيير موعده').replace(/(?:عشان|علشان) عندي/g,'لأن لدي').replace(/انا عاوز اغر المعاد لبكره/g,'أريد تأجيل الموعد إلى الغد')
  }
  if(from==='eg'&&to==='it'){
    if(formal)clean=clean.replace(/^(?:لو سمحت )?حضرتك ممكن /,'هل يمكنك ').replace(/^ممكن حضرتك /,'هل يمكنك ')
-   clean=clean.replace(/^(?:أنا )?عندي (اجتماع|موعد|مقابلة) (بكرة|النهاردة)/,(_,what,when)=>'لدي '+what+(when==='بكرة'?' غداً':' اليوم'))
-     .replace(/وأريد تغيير موعده/,'وأود تغيير موعده')
+   clean=clean.replace(/^ممكن (?:تبعتلي|تبعت لي) /,'هل يمكنك أن ترسل لي ')
+     .replace(/^ممكن تبعت /,'هل يمكنك إرسال ')
+     .replace(/^ممكن تديني /,'هل يمكنك إعطائي ')
+     .replace(/الجو (?:سقعة|ساقعة|ساقع|سقعان)(?=\s|[.!،؟]|$)/g,'الجو بارد')
+     .replace(/^(هو|هي|هما) (وافق(?:ت|وا)?|رفض(?:ت|وا)?) خلاص(?=[.!،؟]|$)/,'$1 $2 بالفعل')
+     .replace(/^طب (قولي|وبعدين|بعدين|ممكن|ازاي|إزاي)(?=[\s،.؟]|$)/,'طيب $1')
+     .replace(/^(?:أنا |انا )?عندي (اجتماع|موعد|مقابلة) (بكرة|النهاردة)/,(_,what,when)=>'لدي '+what+(when==='بكرة'?' غداً':' اليوم'))
+     .replace(/وأريد تغيير موعده/,'وأود نقل موعده')
  }
  if(from==='eg'&&to==='it'&&clean!==text){
    const resolved=idioms.find(x=>norm(x[0])===norm(clean))
@@ -83,21 +89,30 @@ export function prepare({text,from,to,history=[],terms=[],mode='auto',tone='auto
    if(norm(clean)==='مش فاهم')return {kind:'idiom',direct:'Non capisco.'}
    if(norm(clean)==='انا عايز اروح المحطة')return {kind:'idiom',direct:'Vorrei andare alla stazione.'}
  }
- return {clean,matches,formal,standard:from==='eg'&&/^(لدي |هل يمكنك )/.test(clean)}
+ return {clean,matches,formal,standard:from==='eg'&&/^(لدي |هل يمكنك |(?:هو|هي|هما) .+ بالفعل)/.test(clean)}
+}
+// Highlight common high-impact terms even when the user has left mode on auto.
+export function needsExpert(mode,...lines){
+ const s=norm(lines.join(' '))
+ return sensitive(mode)||/دواء|ادوية|دوا |الدوا|وصفة|روشتة|حساسي|جرع|حبوب|مستشفى|عقد|طبيب|دكتور|طواري|اسعاف|محام|بنسلين|(?:^| )مجم |ملغ|قانون|شرطة|صيدل/.test(s+' ')||/\b(?:allerg\w*|penicillin\w*|insulin\w*|polizia|medicin\w*|medic[oa]|farmac\w*|dos[ei]|dosaggio|prescrizione|ricetta medica|ospedale|ambulanza|pronto soccorso|contratt\w*|avvocat\w*|mg|ml|doctor|hospital|lawyer|contract)\b/i.test(s)
 }
 export const digits=s=>s.replace(/[٠-٩۰-۹]/g,c=>String(c.charCodeAt(0)%16))
-function quantities(s){return digits(s).match(/\d+(?:[.,٫]\d+)*/g)?.map(x=>x.replace(/[,٫]/g,'.')).sort().join('|')||''}
+function quantities(s){return digits(s).match(/\d+(?:[.,٫]\d+)*/g)?.map(x=>x.replace(/[,٫]/g,'.')).join('|')||''}
 const codes=s=>[...s.matchAll(/\b[A-Z]{2,}(?:-?\d+)?\b|[\w.+-]+@[\w.-]+\.\w+|https?:\/\/\S+/gu)].map(x=>x[0])
 const neg={it:/\b(non|senza|nessun[ao]?|mai|né)\b/i,eg:/(?:^|\s)(مش|ما\S*ش|ما\s+\S+ش|لا|مفيش|مانيش|ولا|بدون|لم|لن)(?=\s|[.،!؟]|$)/u,ar:/(^|\s)(ليس|لم|لن|لا|بدون|غير|ما)\s/,en:/\b(no|never|not|without|don't|isn't|can't)\b/i}
 // Compare named weekdays and relative dates in the primary pair.
 const timeWords=[
  ['السبت|سبت','sabato'],['الاحد','domenica'],['الاثنين|الاتنين','lunedi'],['الثلاثاء|التلات|الثلاث','martedi'],['الاربعاء|الاربع','mercoledi'],['الخميس|خميس','giovedi'],['الجمعة|الجمعه','venerdi'],
- ['بكره|بكرة|لبكرة|لبكره|غدا|لغد|لغدا','domani'],['النهاردة|النهارده|اليوم|نهاردة|نهارده','oggi'],['امبارح|امس','ieri']]
+ ['بكره|بكرة|لبكرة|لبكره|غدا|غد|لغد|لغدا','domani|domattina'],['النهاردة|النهارده|اليوم|نهاردة|نهارده','oggi'],['امبارح|امس','ieri']]
 function dates(text,code){
  const it=code==='it'
  const v=norm(text).normalize('NFD').replace(/[\u0300-\u036f]/gu,'').replace(/بعد (بكره|بكرة|غد)/g,'dopodomani')
- const found=timeWords.map((pair,i)=>new RegExp('(?:^| )('+pair[it?1:0]+')(?= |$)','u').test(v)?i:-1).filter(i=>i>=0)
- if(v.includes('dopodomani'))found.push(10)
+ const found=[]
+ for(const word of v.split(' ')){
+   if(word==='dopodomani'){found.push(10);continue}
+   const day=timeWords.findIndex(pair=>pair[it?1:0].split('|').includes(word))
+   if(day>=0)found.push(day)
+ }
  return found.join('|')
 }
 export function review(source,out,from,to,terms=[]){
@@ -108,6 +123,10 @@ export function review(source,out,from,to,terms=[]){
  if(quantities(compare)!==quantities(out))warnings.push('numbers')
  if(codes(source).some(x=>!out.includes(x)))warnings.push('names')
  if(neg[from]&&neg[to]&&neg[from].test(compare)!==neg[to].test(out))warnings.push('negation')
+ if((from==='eg' || from==='ar') && to==='it'){
+   if(/(?:الجو|جو|الدنيا) (?:ساقع|سقع|بارد)/u.test(compare)&&/\bcald[aoie]\b/i.test(out))warnings.push('meaning')
+   if(/^ممكن (تبعت|تديني|تساعدني|تقولي)/.test(compare)&&/^posso /i.test(out))warnings.push('meaning')
+ }
  if(terms.some(t=>!norm(out).includes(norm(t.b))))warnings.push('terms')
  if([/€|يورو|\beur[o]?\b/i,/\$|دولار|\b(?:dollar[oi]?|usd)\b/i,/\bmg\b|(?:^|[\s\d٠-٩])(?:مجم|ملغ)(?=\s|[.،]|$)/i,/\bml\b|(?:^|\s)مل(?:\s|[.،]|$)/i].some(r=>r.test(source)!==r.test(out)))warnings.push('units')
  if(source.length>35&&(out.length<source.length/6||out.length>source.length*5)||/[\p{L}]{1,}/u.test(source)&&norm(out)===norm(source))warnings.push('meaning')

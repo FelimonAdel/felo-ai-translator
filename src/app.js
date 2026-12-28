@@ -15,7 +15,7 @@ const p={pair:['eg','it'],locale:'ar',arabic:'eg',dark:false,speak:true,save:fal
 if(!p.pair.every(k=>Object.hasOwn(L,k)))p.pair=['eg','it']
 const s={p,page:'live',style:0,from:'auto',phase:'idle',drafts:{text:'',files:'',coach:''},skill:0,answer:'',rows:[],query:'',stars:false,terms:read('terms',[]),history:read('history',[]),session:crypto.randomUUID(),rotate:true}
 const pages={live:V.live,text:V.textPage,files:V.textPage,coach:V.coach,history:V.history,settings:V.settings}
-let generation=0,detector,toastTimer,installPrompt,abort,pass='',lastMsg=null
+let generation=0,testTimer,detector,toastTimer,installPrompt,abort,pass='',lastMsg=null
 const allowed=new Set()
 function toast(msg){const e=$('#toast');e.textContent=msg;e.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.hidden=true,5500)}
 function render(){
@@ -64,7 +64,7 @@ function put(row,index=-1){
 }
 const find=id=>s.rows.find(r=>r.id===id)||s.history.flatMap(g=>g.rows).find(r=>r.id===id)
 function stop(paused=false){
- generation++;abort?.abort();abort=null;mic.stop();cancel();hush();detector=null
+ clearTimeout(testTimer);generation++;abort?.abort();abort=null;mic.stop();cancel();hush();detector=null
  Object.assign(s,{busy:false,paused,live:false,saying:null,forced:null})
  phase(paused?'paused':'idle')
 }
@@ -149,6 +149,31 @@ async function turn(audio,id){
   if(id===generation){if(s.forced)stop();else if(s.live)listen()}
  }
 }
+// Live level check runs without loading a model or retaining the microphone signal.
+async function testMic(){
+ const id=newJob('permission')
+ const fail=e=>{if(id===generation){stop();problem(e)}}
+ try{
+   await mic.arm()
+   if(id!==generation)return
+   let audible=0
+   await mic.open(block=>{
+     if(id!==generation)return
+     const rms=Math.sqrt(block.reduce((sum,x)=>sum+x*x,0)/block.length)
+     if(rms>.009)audible++
+     const el=$('#level')
+     if(el)el.value=Math.min(1,rms*8)
+   },()=>fail(Error('mic')))
+   if(id!==generation)return
+   phase('meter')
+   mic.enable(true)
+   testTimer=setTimeout(()=>{
+     if(id!==generation)return
+     stop()
+     toast(audible>=6?m('signal'):m('nosignal'))
+   },5000)
+ }catch(e){fail(e)}
+}
 async function start(forced=null){
  if(s.busy||s.live)return
  const keys=s.cloud?[p.asr]:['mt',p.asr]
@@ -219,6 +244,7 @@ function options(){
 function persist(){write('prefs',p);render()}
 function setting(el){
  const k=el.dataset.set,value=el.type==='checkbox'?el.checked:el.value
+ if(s.phase==='meter'||s.phase==='permission')stop()
  if(k==='from'){s.from=value;return}
  if(k==='skill'){s.skill=Number(value);s.answer='';render();return}
  if(k==='save'){
@@ -277,6 +303,13 @@ function refreshSaved(){
  s.history=s.history.filter(g=>g.rows.length)
  write('history',s.history);render()
 }
+document.addEventListener('keydown',e=>{
+ if(e.target.id==='draft'&&(e.ctrlKey||e.metaKey)&&e.key==='Enter'&&!s.busy&&!e.isComposing){
+  e.preventDefault()
+  const b=document.querySelector('[data-act="submit"],[data-act="ask"]')
+  b?.click()
+ }
+})
 document.addEventListener('change',e=>{
  const el=e.target
  if(el.type==='file')readFile(el.files[0])
@@ -302,6 +335,16 @@ document.addEventListener('click',async e=>{
   case 'context':return options()
   case 'close':return dialog.close('cancel')
   case 'primary':return s.live?(s.forced?finish():stop(true)):start()
+  case 'testmic':return testMic()
+  case 'sample':{
+   if(s.saying==='demo-'+id)return stop()
+   hold()
+   const text=({eg:'أهلاً، إزيّك؟ النهارده هنتكلم بالمصري.',it:'Buongiorno! Come posso aiutarti?',ar:'مرحبا، كيف يمكنني مساعدتك؟',en:'Hello, how can I help?',fr:'Bonjour, comment puis-je vous aider ?'})[id]||name(id)
+   const token=++generation
+   await speak({id:'demo-'+id,text,to:id},token)
+   if(token===generation)phase('idle')
+   return
+  }
   case 'manual':return start(id)
   case 'finish':return finish()
   case 'end':return stop()
@@ -364,7 +407,7 @@ document.addEventListener('click',async e=>{
  }
  }catch(e){if(e.name!=='AbortError')problem(e)}
 })
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&(s.live||s.phase==='permission'||s.saying||s.page==='live'&&s.busy))stop(true)})
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&(s.live||s.phase==='permission'||s.phase==='meter'||s.saying||s.page==='live'&&s.busy))stop(true)})
 window.addEventListener('pagehide',()=>{stop();unload();pass='';s.cloud=false})
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e})
 window.speechSynthesis?.addEventListener('voiceschanged',()=>{if(s.page==='settings'&&!dialog.open)render()})

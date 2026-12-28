@@ -1,4 +1,4 @@
-import {languages,prepare,review,chunks,sensitive,makePayload,preserveUnits} from './core.js'
+import {languages,prepare,review,chunks,needsExpert,makePayload,preserveUnits} from './core.js'
 let worker,seq=0,controller
 const pending=new Map()
 const endpoint=import.meta.env?.VITE_FELO_ENDPOINT||''
@@ -78,7 +78,7 @@ export async function translate(args,engine=run){
     out=restored
    }
    for(const flag of review(part,out,from,to,prep.matches))warnings.add(flag)
-   if(sensitive(mode)||/دواء|جرع|حبوب|عقد|طبيب|محام|polizia|medicin|farmac|dose|contratto|avvocat|\bmg\b/i.test(part))warnings.add('expert')
+   if(needsExpert(mode,part,out))warnings.add('expert')
    outputs.push(out);origins.add(kind)
  }
  return {id:crypto.randomUUID(),source:text,text:outputs.join('\n'),from,to,warnings:[...warnings],kind:[...origins].join('+'),time:Date.now(),ms:Math.round(performance.now()-start)}

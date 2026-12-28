@@ -38,3 +38,17 @@ test('local OCR of a generated, non-personal receipt',async({page:p,context})=>{
  await expect(p.locator('#draft')).toHaveValue(/2048/,{timeout:75000})
  console.log('OCR result',await p.locator('#draft').inputValue())
 })
+test('mic check uses the synthetic stream, then releases it without loading models',async({page:p})=>{
+ await p.addInitScript(()=>{
+   const gum=navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices)
+   navigator.mediaDevices.getUserMedia=async opts=>{
+     const stream=await gum(opts);window.track=stream.getAudioTracks()[0];return stream
+   }
+ })
+ await p.goto('./')
+ await p.locator('[data-act="tab:settings"]').click()
+ await p.locator('[data-act="testmic"]').click()
+ await expect(p.locator('#level')).toBeVisible()
+ await expect(p.locator('#toast')).toContainText('استقبل صوت',{timeout:8500})
+ expect(await p.evaluate(()=>window.track.readyState)).toBe('ended')
+})
