@@ -14,3 +14,8 @@ test-results/
 .dev.vars
 *.log
 .DS_Store
+__pycache__/
+*.pyc
+.local*.mjs
+.openai/
+*.raw
