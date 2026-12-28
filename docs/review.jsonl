@@ -68,7 +68,7 @@
 {"id":68,"auto":"it","calls":["replay"],"text":"الاتحاد يجعله قوي.","flags":[],"kind":"mt","exact":false}
 {"id":69,"auto":"eg","calls":[],"text":"Il tempo è denaro.","flags":[],"kind":"idiom","exact":true}
 {"id":70,"auto":"it","calls":[],"text":"الوقت من دهب","flags":[],"kind":"idiom","exact":true}
-{"id":71,"auto":"eg","calls":["new"],"text":"Ho un incontro con il direttore domani e voglio cambiare il programma perché ho un appuntamento.","flags":[],"kind":"mt","exact":false}
+{"id":71,"auto":"eg","calls":["new"],"text":"Ho un incontro con il direttore domani e vorrei cambiare il programma perché ho un appuntamento.","flags":[],"kind":"mt","exact":false}
 {"id":72,"auto":"it","calls":["replay"],"text":"أنا عِنْدِي لقاء مع المدير غداً، و عايز أُبْعِد لِأني عِنْدِي مُوعَد.","flags":[],"kind":"mt","exact":false}
 {"id":73,"auto":"eg","calls":["new"],"text":"Mandami la fattura per e-mail.","flags":[],"kind":"mt","exact":false}
 {"id":74,"auto":"it","calls":["replay"],"text":"ابعتلي الفاتورة بالبريد الإلكتروني.","flags":[],"kind":"mt","exact":false}
@@ -108,8 +108,8 @@
 {"id":108,"auto":"it","calls":["replay"],"text":"عايز اروح للمحطة.","flags":[],"kind":"mt","exact":false}
 {"id":109,"auto":"eg","calls":["replay"],"text":"Potresti ripetere l'altro?","flags":[],"kind":"mt","exact":false}
 {"id":110,"auto":"it","calls":["replay"],"text":"ممكن تكرر الجزء الأخير؟","flags":[],"kind":"mt","exact":false}
-{"id":111,"auto":"eg","calls":["new"],"text":"Voglio rinviare l'appuntamento a domani","flags":[],"kind":"mt","exact":false}
-{"id":112,"auto":"it","calls":[],"text":"عايز أغيّر الميعاد لبكرة","flags":[],"kind":"idiom","exact":false}
+{"id":111,"auto":"eg","calls":["new","replay"],"text":"Voglio cambiare il retro alla bicicletta","flags":[],"kind":"mt","exact":false}
+{"id":112,"auto":"it","calls":[],"text":"عايز أغيّر الميعاد لبكرة","flags":["dates"],"kind":"idiom","exact":false}
 {"id":113,"auto":"eg","calls":["replay"],"text":"Dov'è la stazione, per favore?","flags":[],"kind":"mt","exact":true}
 {"id":114,"auto":"it","calls":["replay"],"text":"فين المحطة، لو سمحت؟","flags":[],"kind":"mt","exact":false}
 {"id":115,"auto":"eg","calls":["replay"],"text":"Potrebbe essere il periodo","flags":[],"kind":"mt","exact":false}
@@ -122,17 +122,17 @@
 {"id":122,"auto":"it","calls":["replay"],"text":"عايز أصل للمحطة.","flags":[],"kind":"mt","exact":false}
 {"id":123,"auto":"eg","calls":["new"],"text":"Forse domani?","flags":[],"kind":"mt","exact":false}
 {"id":124,"auto":"it","calls":["replay"],"text":"ممكن نفعلها غدا؟","flags":[],"kind":"mt","exact":false}
-{"id":125,"auto":"eg","calls":[],"text":"Non capisco.","flags":["negation"],"kind":"idiom","exact":true}
+{"id":125,"auto":"eg","calls":[],"text":"Non capisco.","flags":[],"kind":"idiom","exact":true}
 {"id":126,"auto":"it","calls":["replay"],"text":"مش فهمت.","flags":[],"kind":"mt","exact":false}
 {"id":127,"auto":"eg","calls":[],"text":"Come stai, amico mio?","flags":[],"kind":"idiom","exact":false}
 {"id":128,"auto":"it","calls":["replay"],"text":"كيف حالك يا صاح؟","flags":[],"kind":"mt","exact":false}
-{"id":129,"auto":"eg","calls":["new"],"text":"Ho una riunione oggi","flags":[],"kind":"mt","exact":false}
+{"id":129,"auto":"eg","calls":["new","replay"],"text":"Ho un incontro oggi.","flags":["dates"],"kind":"mt","exact":false}
 {"id":130,"auto":"it","calls":["replay"],"text":"عندي اجتماع اليوم.","flags":[],"kind":"mt","exact":false}
-{"id":131,"auto":"eg","calls":["replay"],"text":"La sua onestà può indicare i documenti richiesti?","flags":[],"kind":"mt","exact":false}
+{"id":131,"auto":"eg","calls":["new"],"text":"Potrebbe spiegare i documenti necessari?","flags":[],"kind":"mt","exact":false}
 {"id":132,"auto":"it","calls":["replay"],"text":"ممكن تدلني على الوثائق اللي لازمة؟","flags":[],"kind":"mt","exact":false}
 {"id":133,"auto":"eg","calls":["replay"],"text":"È un onore incontrare la vostra signora.","flags":[],"kind":"mt","exact":false}
 {"id":134,"auto":"it","calls":["replay"],"text":"من دواعي سروري مقابلتك.","flags":[],"kind":"mt","exact":false}
-{"id":135,"auto":"eg","calls":["replay"],"text":"Potresti mandarmi la conferma in forma scritta?","flags":[],"kind":"mt","exact":false}
+{"id":135,"auto":"eg","calls":["replay"],"text":"Potrebbe mandarmi la conferma in forma scritta?","flags":[],"kind":"mt","exact":false}
 {"id":136,"auto":"it","calls":["replay"],"text":"ممكن ترسل لي تأكيد مكتوب؟","flags":[],"kind":"mt","exact":false}
 {"id":137,"auto":"eg","calls":["replay"],"text":"Per favore, ho bisogno di un'offerta più avanzata.","flags":[],"kind":"mt","exact":false}
 {"id":138,"auto":"it","calls":["replay"],"text":"اعذرني، عايز أقدم سؤال.","flags":[],"kind":"mt","exact":false}

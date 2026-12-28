@@ -62,11 +62,12 @@ export async function translate(args,engine=run){
       out=await remote({op:'translate',...makePayload(data)},pass)
       kind='cloud'
     }else{
-      const opt={text:prep.clean,from:languages[from].nllb,to:languages[to].nllb}
+      const opt={text:prep.clean,from:prep.standard?'arb_Arab':languages[from].nllb,to:languages[to].nllb}
       out=await engine('mt',opt,progress)
       kind='mt'
+      if(prep.formal&&to==='it')out=out.replace(/^(Puoi|Potresti) /i,'Potrebbe ').replace(/^Scusa([, !])/i,'Scusi$1')
       if(review(part,out,from,to,prep.matches).length&&prep.clean!==part&&active()){
-        const retry=await engine('mt',{...opt,text:part},progress)
+        const retry=await engine('mt',{...opt,text:part,from:languages[from].nllb},progress)
         if(review(part,retry,from,to,prep.matches).length<review(part,out,from,to,prep.matches).length)out=retry
       }
     }

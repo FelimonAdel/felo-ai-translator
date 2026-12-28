@@ -72,22 +72,39 @@ export function prepare({text,from,to,history=[],terms=[],mode='auto',tone='auto
   }).replace(/ال (مدير|فاتورة|اجتماع|تقرير|محطة|نهاردة|طلب|شحن|مكالمة)/gu,'ال$1')
    .replace(/(?:عايز|عاوز) (?:اعمل|أعمل) تغيير الموعد/g,'أريد تغيير موعده').replace(/(?:عشان|علشان) عندي/g,'لأن لدي').replace(/انا عاوز اغر المعاد لبكره/g,'أريد تأجيل الموعد إلى الغد')
  }
+ if(from==='eg'&&to==='it'){
+   if(formal)clean=clean.replace(/^(?:لو سمحت )?حضرتك ممكن /,'هل يمكنك ').replace(/^ممكن حضرتك /,'هل يمكنك ')
+   clean=clean.replace(/^(?:أنا )?عندي (اجتماع|موعد|مقابلة) (بكرة|النهاردة)/,(_,what,when)=>'لدي '+what+(when==='بكرة'?' غداً':' اليوم'))
+     .replace(/وأريد تغيير موعده/,'وأود تغيير موعده')
+ }
  if(from==='eg'&&to==='it'&&clean!==text){
    const resolved=idioms.find(x=>norm(x[0])===norm(clean))
    if(resolved)return {kind:'idiom',direct:resolved[1]}
    if(norm(clean)==='مش فاهم')return {kind:'idiom',direct:'Non capisco.'}
    if(norm(clean)==='انا عايز اروح المحطة')return {kind:'idiom',direct:'Vorrei andare alla stazione.'}
  }
- return {clean,matches,formal}
+ return {clean,matches,formal,standard:from==='eg'&&/^(لدي |هل يمكنك )/.test(clean)}
 }
 export const digits=s=>s.replace(/[٠-٩۰-۹]/g,c=>String(c.charCodeAt(0)%16))
 function quantities(s){return digits(s).match(/\d+(?:[.,٫]\d+)*/g)?.map(x=>x.replace(/[,٫]/g,'.')).sort().join('|')||''}
 const codes=s=>[...s.matchAll(/\b[A-Z]{2,}(?:-?\d+)?\b|[\w.+-]+@[\w.-]+\.\w+|https?:\/\/\S+/gu)].map(x=>x[0])
 const neg={it:/\b(non|senza|nessun[ao]?|mai|né)\b/i,eg:/(?:^|\s)(مش|ما\S*ش|ما\s+\S+ش|لا|مفيش|مانيش|ولا|بدون|لم|لن)(?=\s|[.،!؟]|$)/u,ar:/(^|\s)(ليس|لم|لن|لا|بدون|غير|ما)\s/,en:/\b(no|never|not|without|don't|isn't|can't)\b/i}
+// Compare named weekdays and relative dates in the primary pair.
+const timeWords=[
+ ['السبت|سبت','sabato'],['الاحد','domenica'],['الاثنين|الاتنين','lunedi'],['الثلاثاء|التلات|الثلاث','martedi'],['الاربعاء|الاربع','mercoledi'],['الخميس|خميس','giovedi'],['الجمعة|الجمعه','venerdi'],
+ ['بكره|بكرة|غدا','domani'],['النهاردة|النهارده|اليوم','oggi'],['امبارح|امس','ieri']]
+function dates(text,code){
+ const it=code==='it'
+ const v=norm(text).normalize('NFD').replace(/[\u0300-\u036f]/gu,'').replace(/بعد (بكره|بكرة|غد)/g,'dopodomani')
+ const found=timeWords.map((pair,i)=>new RegExp('(?:^| )('+pair[it?1:0]+')(?= |$)','u').test(v)?i:-1).filter(i=>i>=0)
+ if(v.includes('dopodomani'))found.push(10)
+ return found.join('|')
+}
 export function review(source,out,from,to,terms=[]){
  const warnings=[]
  if(!out?.trim()||!/\p{L}|\p{N}/u.test(out))throw Error('empty')
  const compare=from==='eg'?source.replace(/[a-z0-9]+/gi,w=>Object.hasOwn(franco,w.toLowerCase())?franco[w.toLowerCase()]:w):source
+ if([from,to].every(k=>['eg','ar','it'].includes(k))&&dates(compare,from)!==dates(out,to))warnings.push('dates')
  if(quantities(compare)!==quantities(out))warnings.push('numbers')
  if(codes(source).some(x=>!out.includes(x)))warnings.push('names')
  if(neg[from]&&neg[to]&&neg[from].test(compare)!==neg[to].test(out))warnings.push('negation')

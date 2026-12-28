@@ -82,3 +82,9 @@ test('playback gate disables all tracks and stop releases them',()=>{
  mic.enable(true);assert.equal(t.enabled,true)
  mic.stop();assert.equal(t.stopped,true);assert.equal(t.enabled,false);assert.equal(mic.stream,null)
 })
+
+test('weekdays added in speech or moved between days are flagged before playback',()=>{
+ assert.ok(review('Dove si trova la stazione?','يوم الجمعة بتجد المحطة','it','eg').includes('dates'))
+ assert.ok(review('بكرة','Oggi','eg','it').includes('dates'))
+ assert.ok(!review('يوم الاتنين','Lunedì','eg','it').includes('dates'))
+})

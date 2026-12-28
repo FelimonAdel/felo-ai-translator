@@ -20,7 +20,7 @@ export const msgs={
  kindness:'تقصد شكر ولا دعوة ولا طلب؟ كمّل الجملة.|Thanks, a blessing or a request? Add context.|Ringraziamento, augurio o richiesta? Completa la frase.',
  quota:'حصّة الخدمة خلصت. جرّب الترجمة المحلية.|Quota reached. Try local translation.|Quota esaurita. Prova la traduzione locale.',
  locked:'راجع رمز الوصول للخادم.|Check the server access code.|Controlla il codice di accesso.',
- numbers:'الأرقام أو التواريخ|numbers or dates|numeri o date',names:'الأسماء والأكواد|names or codes|nomi o codici',terms:'المصطلحات|terms|termini',units:'الوحدات أو العملة|units or currency|unità o valuta',negation:'النفي والإثبات|negation|negazione',meaning:'اكتمال المعنى|completeness|completezza',script:'لغة الناتج|output language|lingua di arrivo',
+ dates:'اليوم أو الموعد|weekday or date|giorno o data',numbers:'الأرقام أو التواريخ|numbers or dates|numeri o date',names:'الأسماء والأكواد|names or codes|nomi o codici',terms:'المصطلحات|terms|termini',units:'الوحدات أو العملة|units or currency|unità o valuta',negation:'النفي والإثبات|negation|negazione',meaning:'اكتمال المعنى|completeness|completezza',script:'لغة الناتج|output language|lingua di arrivo',
  expert:'راجع الكلام مع مترجم متخصص قبل الاعتماد عليه.|Consult a qualified interpreter before relying on this.|Verifica con un interprete qualificato prima di fare affidamento sulla traduzione.',
  size:'الحد 25 ميجا و30 صفحة أو 10 دقايق صوت و30 ألف حرف.|Limit 25 MB, 30 pages, 10 minutes or 30,000 characters.|Limite 25 MB, 30 pagine, 10 minuti o 30.000 caratteri.',
  long:'الدور أطول من دقيقتين. قسم الكلام لأجزاء أقصر.|Turn exceeds 2 minutes. Try shorter turns.|Turno oltre 2 minuti. Usa frasi più brevi.',

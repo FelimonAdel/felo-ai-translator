@@ -35,10 +35,9 @@ jobs:
       - name: On-device models and generated microphone input
         if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[voice-test]')
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends espeak-ng sox
-          espeak-ng -v it -s 140 -w line.wav 'Buongiorno, dove si trova la stazione?'
-          sox line.wav -r 48000 -b 16 voice.wav pad 0.6 3.2
+          python3 -m venv "$RUNNER_TEMP/fixture"
+          "$RUNNER_TEMP/fixture/bin/pip" install --quiet piper-tts==1.9.2
+          "$RUNNER_TEMP/fixture/bin/python" scripts/fixture.py
           FELO_MODEL_TEST=1 npm run test:ui
   deploy:
     needs: verify
